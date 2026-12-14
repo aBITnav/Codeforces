@@ -5,9 +5,18 @@ Submissions
 ## Introduction
 
 A repository to keep track of problem solving practice, containing solutions from platforms:
-* Codeforces &nbsp; [![Codeforces](https://run.kaist.ac.kr/badges/codeforces/abitnav.svg)](https://codeforces.com/profile/abitnav)
-* AtCoder &nbsp; [![AtCoder](https://run.kaist.ac.kr/badges/atcoder/abitnav.svg)](https://atcoder.jp/users/abitnav)
+* Codeforces &nbsp; [![Codeforces](https://img.shields.io/badge/Codeforces-abitnav-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/abitnav)
+* AtCoder &nbsp; [![AtCoder](https://img.shields.io/badge/AtCoder-abitnav-222222?style=flat-square)](https://atcoder.jp/users/abitnav)
 
+## Summary & Quick Stats
+
+| Metric | Count / Details |
+| :--- | :--- |
+| **Total Solutions** | **796** (`Sep 2018 – Oct 2021`) |
+| **Codeforces** | **612** solutions across **312** contests ([`./codeforces`](./codeforces)) |
+| **AtCoder** | **184** solutions across **41** contests ([`./atcoder`](./atcoder)) |
+| **Languages** | **795** C++ (`.cpp`), **1** Python (`.py` — [`atcoder/abc185/C.py`](./atcoder/abc185/C.py)) |
+| **Submission Metadata** | **808** records tracked in [`submissions.json`](./submissions.json) |
 
 ## Contents
 
