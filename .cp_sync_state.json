@@ -18,6 +18,48 @@
       "unique_solved": 86
     },
     "hackerrank": {
+      "badges": [
+        {
+          "name": "Problem Solving",
+          "solved": 169,
+          "stars": 6
+        },
+        {
+          "name": "C++",
+          "solved": 26,
+          "stars": 5
+        },
+        {
+          "name": "Python",
+          "solved": 22,
+          "stars": 4
+        },
+        {
+          "name": "30 Days of Code",
+          "solved": 10,
+          "stars": 2
+        },
+        {
+          "name": "10 Days of JS",
+          "solved": 19,
+          "stars": 4
+        },
+        {
+          "name": "10 Days of Statistics",
+          "solved": 26,
+          "stars": 5
+        },
+        {
+          "name": "Sql",
+          "solved": 20,
+          "stars": 2
+        },
+        {
+          "name": "C",
+          "solved": 7,
+          "stars": 3
+        }
+      ],
       "unique_solved": 319
     },
     "leetcode": {
@@ -2173,6 +2215,5429 @@
       "title": "Xsquare And Two Arrays",
       "track": "algorithms-dynamic-programming",
       "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/xsquare-and-two-arrays/"
+    },
+    "hackerrank:2d-array": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:2d-array",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "2d-array",
+      "rel_path": "hackerrank/arrays/2d-array.c",
+      "submission_id": "62382477",
+      "tags": [
+        "Arrays"
+      ],
+      "timestamp": 1515014213,
+      "title": "2D Array - DS",
+      "track": "Arrays",
+      "url": "https://www.hackerrank.com/challenges/2d-array/problem"
+    },
+    "hackerrank:30-2d-arrays": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:30-2d-arrays",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "30-2d-arrays",
+      "rel_path": "hackerrank/30-days-of-code/30-2d-arrays.c",
+      "submission_id": "56551726",
+      "tags": [
+        "30 Days of Code"
+      ],
+      "timestamp": 1507787949,
+      "title": "Day 11: 2D Arrays",
+      "track": "30 Days of Code",
+      "url": "https://www.hackerrank.com/challenges/30-2d-arrays/problem"
+    },
+    "hackerrank:30-arrays": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:30-arrays",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "30-arrays",
+      "rel_path": "hackerrank/30-days-of-code/30-arrays.c",
+      "submission_id": "56526200",
+      "tags": [
+        "30 Days of Code"
+      ],
+      "timestamp": 1507752352,
+      "title": "Day 7: Arrays",
+      "track": "30 Days of Code",
+      "url": "https://www.hackerrank.com/challenges/30-arrays/problem"
+    },
+    "hackerrank:30-binary-numbers": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:30-binary-numbers",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "30-binary-numbers",
+      "rel_path": "hackerrank/30-days-of-code/30-binary-numbers.c",
+      "submission_id": "56582716",
+      "tags": [
+        "30 Days of Code"
+      ],
+      "timestamp": 1507820371,
+      "title": "Day 10: Binary Numbers",
+      "track": "30 Days of Code",
+      "url": "https://www.hackerrank.com/challenges/30-binary-numbers/problem"
+    },
+    "hackerrank:30-conditional-statements": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:30-conditional-statements",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "30-conditional-statements",
+      "rel_path": "hackerrank/30-days-of-code/30-conditional-statements.c",
+      "submission_id": "56522250",
+      "tags": [
+        "30 Days of Code"
+      ],
+      "timestamp": 1507748672,
+      "title": "Day 3: Intro to Conditional Statements",
+      "track": "30 Days of Code",
+      "url": "https://www.hackerrank.com/challenges/30-conditional-statements/problem"
+    },
+    "hackerrank:30-data-types": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:30-data-types",
+      "language": "java",
+      "platform": "HackerRank",
+      "problem_id": "30-data-types",
+      "rel_path": "hackerrank/30-days-of-code/30-data-types.java",
+      "submission_id": "52636989",
+      "tags": [
+        "30 Days of Code"
+      ],
+      "timestamp": 1503512617,
+      "title": "Day 1: Data Types",
+      "track": "30 Days of Code",
+      "url": "https://www.hackerrank.com/challenges/30-data-types/problem"
+    },
+    "hackerrank:30-hello-world": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:30-hello-world",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "30-hello-world",
+      "rel_path": "hackerrank/30-days-of-code/30-hello-world.c",
+      "submission_id": "52546179",
+      "tags": [
+        "30 Days of Code"
+      ],
+      "timestamp": 1503425854,
+      "title": "Day 0: Hello, World.",
+      "track": "30 Days of Code",
+      "url": "https://www.hackerrank.com/challenges/30-hello-world/problem"
+    },
+    "hackerrank:30-loops": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:30-loops",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "30-loops",
+      "rel_path": "hackerrank/30-days-of-code/30-loops.c",
+      "submission_id": "56522621",
+      "tags": [
+        "30 Days of Code"
+      ],
+      "timestamp": 1507749022,
+      "title": "Day 5: Loops",
+      "track": "30 Days of Code",
+      "url": "https://www.hackerrank.com/challenges/30-loops/problem"
+    },
+    "hackerrank:30-operators": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:30-operators",
+      "language": "java",
+      "platform": "HackerRank",
+      "problem_id": "30-operators",
+      "rel_path": "hackerrank/30-days-of-code/30-operators.java",
+      "submission_id": "52735173",
+      "tags": [
+        "30 Days of Code"
+      ],
+      "timestamp": 1503606678,
+      "title": "Day 2: Operators",
+      "track": "30 Days of Code",
+      "url": "https://www.hackerrank.com/challenges/30-operators/problem"
+    },
+    "hackerrank:30-recursion": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:30-recursion",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "30-recursion",
+      "rel_path": "hackerrank/30-days-of-code/30-recursion.c",
+      "submission_id": "56528806",
+      "tags": [
+        "30 Days of Code"
+      ],
+      "timestamp": 1507755038,
+      "title": "Day 9: Recursion 3  ",
+      "track": "30 Days of Code",
+      "url": "https://www.hackerrank.com/challenges/30-recursion/problem"
+    },
+    "hackerrank:30-review-loop": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:30-review-loop",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "30-review-loop",
+      "rel_path": "hackerrank/30-days-of-code/30-review-loop.c",
+      "submission_id": "56525580",
+      "tags": [
+        "30 Days of Code"
+      ],
+      "timestamp": 1507751758,
+      "title": "Day 6: Let's Review",
+      "track": "30 Days of Code",
+      "url": "https://www.hackerrank.com/challenges/30-review-loop/problem"
+    },
+    "hackerrank:3d-surface-area": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:3d-surface-area",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "3d-surface-area",
+      "rel_path": "hackerrank/implementation/3d-surface-area.py",
+      "submission_id": "83134286",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1535691646,
+      "title": "3D Surface Area",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/3d-surface-area/problem"
+    },
+    "hackerrank:a-very-big-sum": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:a-very-big-sum",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "a-very-big-sum",
+      "rel_path": "hackerrank/warmup/a-very-big-sum.c",
+      "submission_id": "56799305",
+      "tags": [
+        "Warmup"
+      ],
+      "timestamp": 1508094282,
+      "title": "A Very Big Sum",
+      "track": "Warmup",
+      "url": "https://www.hackerrank.com/challenges/a-very-big-sum/problem"
+    },
+    "hackerrank:abbr": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:abbr",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "abbr",
+      "rel_path": "hackerrank/dynamic-programming/abbr.cpp",
+      "submission_id": "137983221",
+      "tags": [
+        "Dynamic Programming"
+      ],
+      "timestamp": 1578942111,
+      "title": "Abbreviation",
+      "track": "Dynamic Programming",
+      "url": "https://www.hackerrank.com/challenges/abbr/problem"
+    },
+    "hackerrank:acm-icpc-team": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:acm-icpc-team",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "acm-icpc-team",
+      "rel_path": "hackerrank/implementation/acm-icpc-team.c",
+      "submission_id": "60914926",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1513225276,
+      "title": "ACM ICPC Team",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/acm-icpc-team/problem"
+    },
+    "hackerrank:alternating-characters": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:alternating-characters",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "alternating-characters",
+      "rel_path": "hackerrank/strings/alternating-characters.c",
+      "submission_id": "61759111",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1514264112,
+      "title": "Alternating Characters ",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/alternating-characters/problem"
+    },
+    "hackerrank:anagram": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:anagram",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "anagram",
+      "rel_path": "hackerrank/strings/anagram.c",
+      "submission_id": "63162763",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1515879143,
+      "title": "Anagram",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/anagram/problem"
+    },
+    "hackerrank:and-product": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:and-product",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "and-product",
+      "rel_path": "hackerrank/bit-manipulation/and-product.c",
+      "submission_id": "67302925",
+      "tags": [
+        "Bit Manipulation"
+      ],
+      "timestamp": 1520064103,
+      "title": "AND Product",
+      "track": "Bit Manipulation",
+      "url": "https://www.hackerrank.com/challenges/and-product/problem"
+    },
+    "hackerrank:angry-children": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:angry-children",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "angry-children",
+      "rel_path": "hackerrank/greedy/angry-children.cpp",
+      "submission_id": "137813178",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1578839415,
+      "title": "Max Min",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/angry-children/problem"
+    },
+    "hackerrank:angry-professor": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:angry-professor",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "angry-professor",
+      "rel_path": "hackerrank/implementation/angry-professor.c",
+      "submission_id": "58214000",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509758856,
+      "title": "Angry Professor",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/angry-professor/problem"
+    },
+    "hackerrank:append-and-delete": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:append-and-delete",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "append-and-delete",
+      "rel_path": "hackerrank/implementation/append-and-delete.c",
+      "submission_id": "64043615",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1516806579,
+      "title": "Append and Delete",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/append-and-delete/problem"
+    },
+    "hackerrank:apple-and-orange": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:apple-and-orange",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "apple-and-orange",
+      "rel_path": "hackerrank/implementation/apple-and-orange.c",
+      "submission_id": "57775612",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509263388,
+      "title": "Apple and Orange",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/apple-and-orange/problem"
+    },
+    "hackerrank:array-left-rotation": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:array-left-rotation",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "array-left-rotation",
+      "rel_path": "hackerrank/arrays/array-left-rotation.cpp",
+      "submission_id": "65002022",
+      "tags": [
+        "Arrays"
+      ],
+      "timestamp": 1517776788,
+      "title": "Left Rotation",
+      "track": "Arrays",
+      "url": "https://www.hackerrank.com/challenges/array-left-rotation/problem"
+    },
+    "hackerrank:arrays-ds": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:arrays-ds",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "arrays-ds",
+      "rel_path": "hackerrank/arrays/arrays-ds.js",
+      "submission_id": "272621395",
+      "tags": [
+        "Arrays"
+      ],
+      "timestamp": 1515013792,
+      "title": "Arrays - DS",
+      "track": "Arrays",
+      "url": "https://www.hackerrank.com/challenges/arrays-ds/problem"
+    },
+    "hackerrank:arrays-introduction": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:arrays-introduction",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "arrays-introduction",
+      "rel_path": "hackerrank/cpp-introduction/arrays-introduction.cpp",
+      "submission_id": "64332601",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1517117983,
+      "title": "Arrays Introduction",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/arrays-introduction/problem"
+    },
+    "hackerrank:balanced-brackets": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:balanced-brackets",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "balanced-brackets",
+      "rel_path": "hackerrank/stacks/balanced-brackets.cpp",
+      "submission_id": "64919263",
+      "tags": [
+        "Stacks"
+      ],
+      "timestamp": 1517682063,
+      "title": "Balanced Brackets",
+      "track": "Stacks",
+      "url": "https://www.hackerrank.com/challenges/balanced-brackets/problem"
+    },
+    "hackerrank:beautiful-binary-string": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:beautiful-binary-string",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "beautiful-binary-string",
+      "rel_path": "hackerrank/strings/beautiful-binary-string.c",
+      "submission_id": "61759606",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1514264637,
+      "title": "Beautiful Binary String",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/beautiful-binary-string/problem"
+    },
+    "hackerrank:beautiful-days-at-the-movies": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:beautiful-days-at-the-movies",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "beautiful-days-at-the-movies",
+      "rel_path": "hackerrank/implementation/beautiful-days-at-the-movies.c",
+      "submission_id": "58212719",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509755809,
+      "title": "Beautiful Days at the Movies",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/beautiful-days-at-the-movies/problem"
+    },
+    "hackerrank:beautiful-pairs": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:beautiful-pairs",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "beautiful-pairs",
+      "rel_path": "hackerrank/greedy/beautiful-pairs.cpp",
+      "submission_id": "153237744",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1586935817,
+      "title": "Beautiful Pairs",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/beautiful-pairs/problem"
+    },
+    "hackerrank:beautiful-triplets": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:beautiful-triplets",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "beautiful-triplets",
+      "rel_path": "hackerrank/implementation/beautiful-triplets.c",
+      "submission_id": "59957269",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511990308,
+      "title": "Beautiful Triplets",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/beautiful-triplets/problem"
+    },
+    "hackerrank:between-two-sets": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:between-two-sets",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "between-two-sets",
+      "rel_path": "hackerrank/implementation/between-two-sets.c",
+      "submission_id": "58100576",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509630927,
+      "title": "Between Two Sets",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/between-two-sets/problem"
+    },
+    "hackerrank:big-sorting": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:big-sorting",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "big-sorting",
+      "rel_path": "hackerrank/arrays-and-sorting/big-sorting.cpp",
+      "submission_id": "64372285",
+      "tags": [
+        "Sorting"
+      ],
+      "timestamp": 1517162851,
+      "title": "Big Sorting",
+      "track": "Sorting",
+      "url": "https://www.hackerrank.com/challenges/big-sorting/problem"
+    },
+    "hackerrank:bigger-is-greater": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:bigger-is-greater",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "bigger-is-greater",
+      "rel_path": "hackerrank/implementation/bigger-is-greater.cpp",
+      "submission_id": "59959368",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511993573,
+      "title": "Bigger is Greater",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/bigger-is-greater/problem"
+    },
+    "hackerrank:binary-search-tree-insertion": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:binary-search-tree-insertion",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "binary-search-tree-insertion",
+      "rel_path": "hackerrank/trees/binary-search-tree-insertion.cpp",
+      "submission_id": "150886924",
+      "tags": [
+        "Trees"
+      ],
+      "timestamp": 1585851794,
+      "title": "Binary Search Tree : Insertion",
+      "track": "Trees",
+      "url": "https://www.hackerrank.com/challenges/binary-search-tree-insertion/problem"
+    },
+    "hackerrank:binary-search-tree-lowest-common-ancestor": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:binary-search-tree-lowest-common-ancestor",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "binary-search-tree-lowest-common-ancestor",
+      "rel_path": "hackerrank/trees/binary-search-tree-lowest-common-ancestor.cpp",
+      "submission_id": "150910834",
+      "tags": [
+        "Trees"
+      ],
+      "timestamp": 1585862579,
+      "title": "Binary Search Tree : Lowest Common Ancestor",
+      "track": "Trees",
+      "url": "https://www.hackerrank.com/challenges/binary-search-tree-lowest-common-ancestor/problem"
+    },
+    "hackerrank:birthday-cake-candles": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:birthday-cake-candles",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "birthday-cake-candles",
+      "rel_path": "hackerrank/warmup/birthday-cake-candles.c",
+      "submission_id": "56799507",
+      "tags": [
+        "Warmup"
+      ],
+      "timestamp": 1508094473,
+      "title": "Birthday Cake Candles",
+      "track": "Warmup",
+      "url": "https://www.hackerrank.com/challenges/birthday-cake-candles/problem"
+    },
+    "hackerrank:bomber-man": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:bomber-man",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "bomber-man",
+      "rel_path": "hackerrank/implementation/bomber-man.cpp",
+      "submission_id": "83160142",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1535711871,
+      "title": "The Bomberman Game",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/bomber-man/problem"
+    },
+    "hackerrank:bon-appetit": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:bon-appetit",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "bon-appetit",
+      "rel_path": "hackerrank/implementation/bon-appetit.c",
+      "submission_id": "58145631",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509679428,
+      "title": "Bill Division",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/bon-appetit/problem"
+    },
+    "hackerrank:box-it": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:box-it",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "box-it",
+      "rel_path": "hackerrank/classes/box-it.cpp",
+      "submission_id": "84584615",
+      "tags": [
+        "Classes"
+      ],
+      "timestamp": 1536917117,
+      "title": "Box It!",
+      "track": "Classes",
+      "url": "https://www.hackerrank.com/challenges/box-it/problem"
+    },
+    "hackerrank:breaking-best-and-worst-records": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:breaking-best-and-worst-records",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "breaking-best-and-worst-records",
+      "rel_path": "hackerrank/implementation/breaking-best-and-worst-records.c",
+      "submission_id": "57818431",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509313297,
+      "title": "Breaking the Records",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/breaking-best-and-worst-records/problem"
+    },
+    "hackerrank:c-tutorial-basic-data-types": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:c-tutorial-basic-data-types",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "c-tutorial-basic-data-types",
+      "rel_path": "hackerrank/cpp-introduction/c-tutorial-basic-data-types.c",
+      "submission_id": "64068085",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1516824822,
+      "title": "Basic Data Types",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/c-tutorial-basic-data-types/problem"
+    },
+    "hackerrank:c-tutorial-class": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:c-tutorial-class",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "c-tutorial-class",
+      "rel_path": "hackerrank/classes/c-tutorial-class.cpp",
+      "submission_id": "81235222",
+      "tags": [
+        "Classes"
+      ],
+      "timestamp": 1534152123,
+      "title": "Class",
+      "track": "Classes",
+      "url": "https://www.hackerrank.com/challenges/c-tutorial-class/problem"
+    },
+    "hackerrank:c-tutorial-conditional-if-else": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:c-tutorial-conditional-if-else",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "c-tutorial-conditional-if-else",
+      "rel_path": "hackerrank/cpp-introduction/c-tutorial-conditional-if-else.cpp",
+      "submission_id": "64068325",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1516825069,
+      "title": "Conditional Statements",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/c-tutorial-conditional-if-else/problem"
+    },
+    "hackerrank:c-tutorial-for-loop": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:c-tutorial-for-loop",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "c-tutorial-for-loop",
+      "rel_path": "hackerrank/cpp-introduction/c-tutorial-for-loop.cpp",
+      "submission_id": "64068412",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1516825167,
+      "title": "For Loop",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/c-tutorial-for-loop/problem"
+    },
+    "hackerrank:c-tutorial-functions": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:c-tutorial-functions",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "c-tutorial-functions",
+      "rel_path": "hackerrank/cpp-introduction/c-tutorial-functions.cpp",
+      "submission_id": "64332163",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1517117441,
+      "title": "Functions",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/c-tutorial-functions/problem"
+    },
+    "hackerrank:c-tutorial-pointer": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:c-tutorial-pointer",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "c-tutorial-pointer",
+      "rel_path": "hackerrank/cpp-introduction/c-tutorial-pointer.cpp",
+      "submission_id": "64332387",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1517117737,
+      "title": "Pointer",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/c-tutorial-pointer/problem"
+    },
+    "hackerrank:c-tutorial-strings": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:c-tutorial-strings",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "c-tutorial-strings",
+      "rel_path": "hackerrank/cpp-strings/c-tutorial-strings.cpp",
+      "submission_id": "64333544",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1517119142,
+      "title": "Strings",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/c-tutorial-strings/problem"
+    },
+    "hackerrank:c-tutorial-stringstream": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:c-tutorial-stringstream",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "c-tutorial-stringstream",
+      "rel_path": "hackerrank/cpp-strings/c-tutorial-stringstream.cpp",
+      "submission_id": "64754648",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1517512542,
+      "title": "StringStream",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/c-tutorial-stringstream/problem"
+    },
+    "hackerrank:c-tutorial-struct": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:c-tutorial-struct",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "c-tutorial-struct",
+      "rel_path": "hackerrank/classes/c-tutorial-struct.cpp",
+      "submission_id": "64754909",
+      "tags": [
+        "Classes"
+      ],
+      "timestamp": 1517512735,
+      "title": "Structs",
+      "track": "Classes",
+      "url": "https://www.hackerrank.com/challenges/c-tutorial-struct/problem"
+    },
+    "hackerrank:caesar-cipher-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:caesar-cipher-1",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "caesar-cipher-1",
+      "rel_path": "hackerrank/strings/caesar-cipher-1.c",
+      "submission_id": "61729207",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1514215555,
+      "title": "Caesar Cipher",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/caesar-cipher-1/problem"
+    },
+    "hackerrank:calendar-module": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:calendar-module",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "calendar-module",
+      "rel_path": "hackerrank/py-date-time/calendar-module.py",
+      "submission_id": "80289337",
+      "tags": [
+        "Date and Time"
+      ],
+      "timestamp": 1533381508,
+      "title": "Calendar Module",
+      "track": "Date and Time",
+      "url": "https://www.hackerrank.com/challenges/calendar-module/problem"
+    },
+    "hackerrank:camelcase": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:camelcase",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "camelcase",
+      "rel_path": "hackerrank/strings/camelcase.c",
+      "submission_id": "57819001",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1509314118,
+      "title": "CamelCase",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/camelcase/problem"
+    },
+    "hackerrank:candies": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:candies",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "candies",
+      "rel_path": "hackerrank/greedy/candies.cpp",
+      "submission_id": "136671969",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1578135083,
+      "title": "Candies",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/candies/problem"
+    },
+    "hackerrank:cats-and-a-mouse": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:cats-and-a-mouse",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "cats-and-a-mouse",
+      "rel_path": "hackerrank/implementation/cats-and-a-mouse.c",
+      "submission_id": "58151404",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509687601,
+      "title": "Cats and a Mouse",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/cats-and-a-mouse/problem"
+    },
+    "hackerrank:cavity-map": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:cavity-map",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "cavity-map",
+      "rel_path": "hackerrank/implementation/cavity-map.c",
+      "submission_id": "60961141",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1513266454,
+      "title": "Cavity Map",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/cavity-map/problem"
+    },
+    "hackerrank:chocolate-feast": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:chocolate-feast",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "chocolate-feast",
+      "rel_path": "hackerrank/implementation/chocolate-feast.c",
+      "submission_id": "60013618",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1512065117,
+      "title": "Chocolate Feast ",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/chocolate-feast/problem"
+    },
+    "hackerrank:circular-array-rotation": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:circular-array-rotation",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "circular-array-rotation",
+      "rel_path": "hackerrank/implementation/circular-array-rotation.c",
+      "submission_id": "63117409",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1512857220,
+      "title": "Circular Array Rotation",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/circular-array-rotation/problem"
+    },
+    "hackerrank:classes-objects": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:classes-objects",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "classes-objects",
+      "rel_path": "hackerrank/classes/classes-objects.cpp",
+      "submission_id": "80644177",
+      "tags": [
+        "Classes"
+      ],
+      "timestamp": 1533666073,
+      "title": "Classes and Objects",
+      "track": "Classes",
+      "url": "https://www.hackerrank.com/challenges/classes-objects/problem"
+    },
+    "hackerrank:climbing-the-leaderboard": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:climbing-the-leaderboard",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "climbing-the-leaderboard",
+      "rel_path": "hackerrank/implementation/climbing-the-leaderboard.c",
+      "submission_id": "60677640",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1512966247,
+      "title": "Climbing the Leaderboard",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/climbing-the-leaderboard/problem"
+    },
+    "hackerrank:closest-numbers": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:closest-numbers",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "closest-numbers",
+      "rel_path": "hackerrank/arrays-and-sorting/closest-numbers.cpp",
+      "submission_id": "82625209",
+      "tags": [
+        "Sorting"
+      ],
+      "timestamp": 1535285228,
+      "title": "Closest Numbers",
+      "track": "Sorting",
+      "url": "https://www.hackerrank.com/challenges/closest-numbers/problem"
+    },
+    "hackerrank:coin-change": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:coin-change",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "coin-change",
+      "rel_path": "hackerrank/dynamic-programming/coin-change.cpp",
+      "submission_id": "83482730",
+      "tags": [
+        "Dynamic Programming"
+      ],
+      "timestamp": 1536004010,
+      "title": "The Coin Change Problem",
+      "track": "Dynamic Programming",
+      "url": "https://www.hackerrank.com/challenges/coin-change/problem"
+    },
+    "hackerrank:common-child": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:common-child",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "common-child",
+      "rel_path": "hackerrank/strings/common-child.cpp",
+      "submission_id": "137740760",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1578783941,
+      "title": "Common Child",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/common-child/problem"
+    },
+    "hackerrank:compare-the-triplets": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:compare-the-triplets",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "compare-the-triplets",
+      "rel_path": "hackerrank/warmup/compare-the-triplets.c",
+      "submission_id": "56797717",
+      "tags": [
+        "Warmup"
+      ],
+      "timestamp": 1508092642,
+      "title": "Compare the Triplets",
+      "track": "Warmup",
+      "url": "https://www.hackerrank.com/challenges/compare-the-triplets/problem"
+    },
+    "hackerrank:compare-two-linked-lists": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:compare-two-linked-lists",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "compare-two-linked-lists",
+      "rel_path": "hackerrank/linked-lists/compare-two-linked-lists.cpp",
+      "submission_id": "81512838",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1534357012,
+      "title": "Compare two linked lists",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/compare-two-linked-lists/problem"
+    },
+    "hackerrank:connecting-towns": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:connecting-towns",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "connecting-towns",
+      "rel_path": "hackerrank/fundamentals/connecting-towns.c",
+      "submission_id": "62753081",
+      "tags": [
+        "Fundamentals"
+      ],
+      "timestamp": 1515435193,
+      "title": "Connecting Towns",
+      "track": "Fundamentals",
+      "url": "https://www.hackerrank.com/challenges/connecting-towns/problem"
+    },
+    "hackerrank:construct-the-array": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:construct-the-array",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "construct-the-array",
+      "rel_path": "hackerrank/dynamic-programming/construct-the-array.cpp",
+      "submission_id": "93316015",
+      "tags": [
+        "Dynamic Programming"
+      ],
+      "timestamp": 1545145753,
+      "title": "Construct the Array",
+      "track": "Dynamic Programming",
+      "url": "https://www.hackerrank.com/challenges/construct-the-array/problem"
+    },
+    "hackerrank:correctness-invariant": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:correctness-invariant",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "correctness-invariant",
+      "rel_path": "hackerrank/arrays-and-sorting/correctness-invariant.c",
+      "submission_id": "60080636",
+      "tags": [
+        "Sorting"
+      ],
+      "timestamp": 1512157443,
+      "title": "Correctness and the Loop Invariant",
+      "track": "Sorting",
+      "url": "https://www.hackerrank.com/challenges/correctness-invariant/problem"
+    },
+    "hackerrank:count-triplets-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:count-triplets-1",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "count-triplets-1",
+      "rel_path": "hackerrank/general/count-triplets-1.cpp",
+      "submission_id": "137739823",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1578782844,
+      "title": "Count Triplets",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/count-triplets-1/problem"
+    },
+    "hackerrank:counting-valleys": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:counting-valleys",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "counting-valleys",
+      "rel_path": "hackerrank/implementation/counting-valleys.cpp",
+      "submission_id": "59837556",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511847648,
+      "title": "Counting Valleys",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/counting-valleys/problem"
+    },
+    "hackerrank:countingsort1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:countingsort1",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "countingsort1",
+      "rel_path": "hackerrank/arrays-and-sorting/countingsort1.cpp",
+      "submission_id": "64374622",
+      "tags": [
+        "Sorting"
+      ],
+      "timestamp": 1517164938,
+      "title": "Counting Sort 1",
+      "track": "Sorting",
+      "url": "https://www.hackerrank.com/challenges/countingsort1/problem"
+    },
+    "hackerrank:countingsort2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:countingsort2",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "countingsort2",
+      "rel_path": "hackerrank/arrays-and-sorting/countingsort2.py",
+      "submission_id": "60809303",
+      "tags": [
+        "Sorting"
+      ],
+      "timestamp": 1513108716,
+      "title": "Counting Sort 2",
+      "track": "Sorting",
+      "url": "https://www.hackerrank.com/challenges/countingsort2/problem"
+    },
+    "hackerrank:cpp-hello-world": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:cpp-hello-world",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "cpp-hello-world",
+      "rel_path": "hackerrank/cpp-introduction/cpp-hello-world.cpp",
+      "submission_id": "63779666",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1516559915,
+      "title": "Say \"Hello, World!\" With C++",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/cpp-hello-world/problem"
+    },
+    "hackerrank:cpp-input-and-output": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:cpp-input-and-output",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "cpp-input-and-output",
+      "rel_path": "hackerrank/cpp-introduction/cpp-input-and-output.cpp",
+      "submission_id": "64067543",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1516824208,
+      "title": "Input and Output",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/cpp-input-and-output/problem"
+    },
+    "hackerrank:cpp-lower-bound": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:cpp-lower-bound",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "cpp-lower-bound",
+      "rel_path": "hackerrank/stl/cpp-lower-bound.cpp",
+      "submission_id": "63738559",
+      "tags": [
+        "STL"
+      ],
+      "timestamp": 1516520048,
+      "title": "Lower Bound-STL",
+      "track": "STL",
+      "url": "https://www.hackerrank.com/challenges/cpp-lower-bound/problem"
+    },
+    "hackerrank:cpp-maps": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:cpp-maps",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "cpp-maps",
+      "rel_path": "hackerrank/stl/cpp-maps.cpp",
+      "submission_id": "64335494",
+      "tags": [
+        "STL"
+      ],
+      "timestamp": 1517121297,
+      "title": "Maps-STL",
+      "track": "STL",
+      "url": "https://www.hackerrank.com/challenges/cpp-maps/problem"
+    },
+    "hackerrank:cpp-sets": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:cpp-sets",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "cpp-sets",
+      "rel_path": "hackerrank/stl/cpp-sets.cpp",
+      "submission_id": "63739682",
+      "tags": [
+        "STL"
+      ],
+      "timestamp": 1516521151,
+      "title": "Sets-STL",
+      "track": "STL",
+      "url": "https://www.hackerrank.com/challenges/cpp-sets/problem"
+    },
+    "hackerrank:crush": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:crush",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "crush",
+      "rel_path": "hackerrank/arrays/crush.cpp",
+      "submission_id": "137712293",
+      "tags": [
+        "Arrays"
+      ],
+      "timestamp": 1578763327,
+      "title": "Array Manipulation",
+      "track": "Arrays",
+      "url": "https://www.hackerrank.com/challenges/crush/problem"
+    },
+    "hackerrank:ctci-array-left-rotation": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ctci-array-left-rotation",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "ctci-array-left-rotation",
+      "rel_path": "hackerrank/general/ctci-array-left-rotation.cpp",
+      "submission_id": "136412961",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1577975893,
+      "title": "Arrays: Left Rotation",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/ctci-array-left-rotation/problem"
+    },
+    "hackerrank:ctci-bfs-shortest-reach": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ctci-bfs-shortest-reach",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "ctci-bfs-shortest-reach",
+      "rel_path": "hackerrank/general/ctci-bfs-shortest-reach.cpp",
+      "submission_id": "154724563",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1587581225,
+      "title": "BFS: Shortest Reach in a Graph",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/ctci-bfs-shortest-reach/problem"
+    },
+    "hackerrank:ctci-big-o": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ctci-big-o",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "ctci-big-o",
+      "rel_path": "hackerrank/general/ctci-big-o.cpp",
+      "submission_id": "137993085",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1578947681,
+      "title": "Time Complexity: Primality",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/ctci-big-o/problem"
+    },
+    "hackerrank:ctci-bubble-sort": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ctci-bubble-sort",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "ctci-bubble-sort",
+      "rel_path": "hackerrank/general/ctci-bubble-sort.cpp",
+      "submission_id": "137740048",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1578783107,
+      "title": "Sorting: Bubble Sort",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/ctci-bubble-sort/problem"
+    },
+    "hackerrank:ctci-comparator-sorting": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ctci-comparator-sorting",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "ctci-comparator-sorting",
+      "rel_path": "hackerrank/general/ctci-comparator-sorting.cpp",
+      "submission_id": "136991059",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1578338538,
+      "title": "Sorting: Comparator",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/ctci-comparator-sorting/problem"
+    },
+    "hackerrank:ctci-connected-cell-in-a-grid": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ctci-connected-cell-in-a-grid",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "ctci-connected-cell-in-a-grid",
+      "rel_path": "hackerrank/general/ctci-connected-cell-in-a-grid.cpp",
+      "submission_id": "154745986",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1587593017,
+      "title": "DFS: Connected Cell in a Grid",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/ctci-connected-cell-in-a-grid/problem"
+    },
+    "hackerrank:ctci-ice-cream-parlor": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ctci-ice-cream-parlor",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "ctci-ice-cream-parlor",
+      "rel_path": "hackerrank/general/ctci-ice-cream-parlor.cpp",
+      "submission_id": "137816619",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1578841145,
+      "title": "Hash Tables: Ice Cream Parlor",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/ctci-ice-cream-parlor/problem"
+    },
+    "hackerrank:ctci-is-binary-search-tree": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ctci-is-binary-search-tree",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "ctci-is-binary-search-tree",
+      "rel_path": "hackerrank/general/ctci-is-binary-search-tree.cpp",
+      "submission_id": "151408108",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1586100298,
+      "title": "Trees: Is This a Binary Search Tree?",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/ctci-is-binary-search-tree/problem"
+    },
+    "hackerrank:ctci-linked-list-cycle": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ctci-linked-list-cycle",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "ctci-linked-list-cycle",
+      "rel_path": "hackerrank/general/ctci-linked-list-cycle.cpp",
+      "submission_id": "151378104",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1586090999,
+      "title": "Linked Lists: Detect a Cycle",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/ctci-linked-list-cycle/problem"
+    },
+    "hackerrank:ctci-making-anagrams": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ctci-making-anagrams",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "ctci-making-anagrams",
+      "rel_path": "hackerrank/general/ctci-making-anagrams.cpp",
+      "submission_id": "136992299",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1578339232,
+      "title": "Strings: Making Anagrams",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/ctci-making-anagrams/problem"
+    },
+    "hackerrank:ctci-queue-using-two-stacks": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ctci-queue-using-two-stacks",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "ctci-queue-using-two-stacks",
+      "rel_path": "hackerrank/general/ctci-queue-using-two-stacks.cpp",
+      "submission_id": "146431115",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1583672958,
+      "title": "Queues: A Tale of Two Stacks",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/ctci-queue-using-two-stacks/problem"
+    },
+    "hackerrank:ctci-ransom-note": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ctci-ransom-note",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "ctci-ransom-note",
+      "rel_path": "hackerrank/general/ctci-ransom-note.cpp",
+      "submission_id": "136432547",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1577984427,
+      "title": "Hash Tables: Ransom Note",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/ctci-ransom-note/problem"
+    },
+    "hackerrank:cut-the-sticks": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:cut-the-sticks",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "cut-the-sticks",
+      "rel_path": "hackerrank/implementation/cut-the-sticks.c",
+      "submission_id": "59706560",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511651747,
+      "title": "Cut the sticks",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/cut-the-sticks/problem"
+    },
+    "hackerrank:day-of-the-programmer": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:day-of-the-programmer",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "day-of-the-programmer",
+      "rel_path": "hackerrank/implementation/day-of-the-programmer.c",
+      "submission_id": "59790341",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511784063,
+      "title": "Day of the Programmer",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/day-of-the-programmer/problem"
+    },
+    "hackerrank:delete-a-node-from-a-linked-list": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:delete-a-node-from-a-linked-list",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "delete-a-node-from-a-linked-list",
+      "rel_path": "hackerrank/linked-lists/delete-a-node-from-a-linked-list.cpp",
+      "submission_id": "81022336",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1533964517,
+      "title": "Delete a Node",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/delete-a-node-from-a-linked-list/problem"
+    },
+    "hackerrank:delete-duplicate-value-nodes-from-a-sorted-linked-list": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:delete-duplicate-value-nodes-from-a-sorted-linked-list",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "delete-duplicate-value-nodes-from-a-sorted-linked-list",
+      "rel_path": "hackerrank/linked-lists/delete-duplicate-value-nodes-from-a-sorted-linked-list.cpp",
+      "submission_id": "84405273",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1536765812,
+      "title": "Delete duplicate-value nodes from a sorted linked list",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/delete-duplicate-value-nodes-from-a-sorted-linked-list/problem"
+    },
+    "hackerrank:deque-stl": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:deque-stl",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "deque-stl",
+      "rel_path": "hackerrank/stl/deque-stl.cpp",
+      "submission_id": "86838115",
+      "tags": [
+        "STL"
+      ],
+      "timestamp": 1538721612,
+      "title": "Deque-STL",
+      "track": "STL",
+      "url": "https://www.hackerrank.com/challenges/deque-stl/problem"
+    },
+    "hackerrank:designer-door-mat": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:designer-door-mat",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "designer-door-mat",
+      "rel_path": "hackerrank/py-strings/designer-door-mat.py",
+      "submission_id": "80284756",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1533377890,
+      "title": "Designer Door Mat",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/designer-door-mat/problem"
+    },
+    "hackerrank:designer-pdf-viewer": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:designer-pdf-viewer",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "designer-pdf-viewer",
+      "rel_path": "hackerrank/implementation/designer-pdf-viewer.c",
+      "submission_id": "58150135",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509685988,
+      "title": "Designer PDF Viewer",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/designer-pdf-viewer/problem"
+    },
+    "hackerrank:detect-whether-a-linked-list-contains-a-cycle": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:detect-whether-a-linked-list-contains-a-cycle",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "detect-whether-a-linked-list-contains-a-cycle",
+      "rel_path": "hackerrank/linked-lists/detect-whether-a-linked-list-contains-a-cycle.cpp",
+      "submission_id": "150679547",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1585761572,
+      "title": "Cycle Detection",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/detect-whether-a-linked-list-contains-a-cycle/problem"
+    },
+    "hackerrank:diagonal-difference": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:diagonal-difference",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "diagonal-difference",
+      "rel_path": "hackerrank/warmup/diagonal-difference.c",
+      "submission_id": "56770100",
+      "tags": [
+        "Warmup"
+      ],
+      "timestamp": 1508063367,
+      "title": "Diagonal Difference",
+      "track": "Warmup",
+      "url": "https://www.hackerrank.com/challenges/diagonal-difference/problem"
+    },
+    "hackerrank:divisible-sum-pairs": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:divisible-sum-pairs",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "divisible-sum-pairs",
+      "rel_path": "hackerrank/implementation/divisible-sum-pairs.c",
+      "submission_id": "58108036",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509637096,
+      "title": "Divisible Sum Pairs",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/divisible-sum-pairs/problem"
+    },
+    "hackerrank:drawing-book": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:drawing-book",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "drawing-book",
+      "rel_path": "hackerrank/implementation/drawing-book.c",
+      "submission_id": "58211015",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509752501,
+      "title": "Drawing Book ",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/drawing-book/problem"
+    },
+    "hackerrank:electronics-shop": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:electronics-shop",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "electronics-shop",
+      "rel_path": "hackerrank/implementation/electronics-shop.cpp",
+      "submission_id": "59262903",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511037441,
+      "title": "Electronics Shop",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/electronics-shop/problem"
+    },
+    "hackerrank:encryption": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:encryption",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "encryption",
+      "rel_path": "hackerrank/implementation/encryption.cpp",
+      "submission_id": "59958976",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511992959,
+      "title": "Encryption",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/encryption/problem"
+    },
+    "hackerrank:equality-in-a-array": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:equality-in-a-array",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "equality-in-a-array",
+      "rel_path": "hackerrank/implementation/equality-in-a-array.c",
+      "submission_id": "59749153",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511722452,
+      "title": "Equalize the Array",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/equality-in-a-array/problem"
+    },
+    "hackerrank:exceptional-server": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:exceptional-server",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "exceptional-server",
+      "rel_path": "hackerrank/classes/exceptional-server.cpp",
+      "submission_id": "84587063",
+      "tags": [
+        "Classes"
+      ],
+      "timestamp": 1536918695,
+      "title": "Exceptional Server",
+      "track": "Classes",
+      "url": "https://www.hackerrank.com/challenges/exceptional-server/problem"
+    },
+    "hackerrank:extra-long-factorials": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:extra-long-factorials",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "extra-long-factorials",
+      "rel_path": "hackerrank/implementation/extra-long-factorials.py",
+      "submission_id": "60720297",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1513010800,
+      "title": "Extra Long Factorials",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/extra-long-factorials/problem"
+    },
+    "hackerrank:fair-rations": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:fair-rations",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "fair-rations",
+      "rel_path": "hackerrank/implementation/fair-rations.c",
+      "submission_id": "60081399",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1512158371,
+      "title": "Fair Rations",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/fair-rations/problem"
+    },
+    "hackerrank:fibonacci-modified": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:fibonacci-modified",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "fibonacci-modified",
+      "rel_path": "hackerrank/dynamic-programming/fibonacci-modified.py",
+      "submission_id": "82970941",
+      "tags": [
+        "Dynamic Programming"
+      ],
+      "timestamp": 1535557859,
+      "title": "Fibonacci Modified",
+      "track": "Dynamic Programming",
+      "url": "https://www.hackerrank.com/challenges/fibonacci-modified/problem"
+    },
+    "hackerrank:find-a-string": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:find-a-string",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "find-a-string",
+      "rel_path": "hackerrank/py-strings/find-a-string.py",
+      "submission_id": "80286392",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1533379171,
+      "title": "Find a string",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/find-a-string/problem"
+    },
+    "hackerrank:find-digits": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:find-digits",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "find-digits",
+      "rel_path": "hackerrank/implementation/find-digits.cpp",
+      "submission_id": "58209597",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509749779,
+      "title": "Find Digits",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/find-digits/problem"
+    },
+    "hackerrank:find-second-maximum-number-in-a-list": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:find-second-maximum-number-in-a-list",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "find-second-maximum-number-in-a-list",
+      "rel_path": "hackerrank/py-basic-data-types/find-second-maximum-number-in-a-list.py",
+      "submission_id": "60806617",
+      "tags": [
+        "Basic Data Types"
+      ],
+      "timestamp": 1513106162,
+      "title": "Find the Runner-Up Score!  ",
+      "track": "Basic Data Types",
+      "url": "https://www.hackerrank.com/challenges/find-second-maximum-number-in-a-list/problem"
+    },
+    "hackerrank:find-the-median": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:find-the-median",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "find-the-median",
+      "rel_path": "hackerrank/arrays-and-sorting/find-the-median.cpp",
+      "submission_id": "64567013",
+      "tags": [
+        "Sorting"
+      ],
+      "timestamp": 1517339828,
+      "title": "Find the Median",
+      "track": "Sorting",
+      "url": "https://www.hackerrank.com/challenges/find-the-median/problem"
+    },
+    "hackerrank:find-the-merge-point-of-two-joined-linked-lists": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:find-the-merge-point-of-two-joined-linked-lists",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "find-the-merge-point-of-two-joined-linked-lists",
+      "rel_path": "hackerrank/linked-lists/find-the-merge-point-of-two-joined-linked-lists.cpp",
+      "submission_id": "150678028",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1585761053,
+      "title": "Find Merge Point of Two Lists",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/find-the-merge-point-of-two-joined-linked-lists/problem"
+    },
+    "hackerrank:find-the-nearest-clone": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:find-the-nearest-clone",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "find-the-nearest-clone",
+      "rel_path": "hackerrank/general/find-the-nearest-clone.cpp",
+      "submission_id": "154716716",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1587578348,
+      "title": "Find the nearest clone",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/find-the-nearest-clone/problem"
+    },
+    "hackerrank:finding-the-percentage": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:finding-the-percentage",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "finding-the-percentage",
+      "rel_path": "hackerrank/py-basic-data-types/finding-the-percentage.py",
+      "submission_id": "80284510",
+      "tags": [
+        "Basic Data Types"
+      ],
+      "timestamp": 1533377690,
+      "title": "Finding the percentage",
+      "track": "Basic Data Types",
+      "url": "https://www.hackerrank.com/challenges/finding-the-percentage/problem"
+    },
+    "hackerrank:flatland-space-stations": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:flatland-space-stations",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "flatland-space-stations",
+      "rel_path": "hackerrank/implementation/flatland-space-stations.py",
+      "submission_id": "62381909",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1515013509,
+      "title": "Flatland Space Stations",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/flatland-space-stations/problem"
+    },
+    "hackerrank:flipping-bits": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:flipping-bits",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "flipping-bits",
+      "rel_path": "hackerrank/bit-manipulation/flipping-bits.cpp",
+      "submission_id": "66675895",
+      "tags": [
+        "Bit Manipulation"
+      ],
+      "timestamp": 1519425950,
+      "title": "Flipping bits",
+      "track": "Bit Manipulation",
+      "url": "https://www.hackerrank.com/challenges/flipping-bits/problem"
+    },
+    "hackerrank:frequency-queries": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:frequency-queries",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "frequency-queries",
+      "rel_path": "hackerrank/general/frequency-queries.cpp",
+      "submission_id": "137738712",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1578781654,
+      "title": "Frequency Queries",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/frequency-queries/problem"
+    },
+    "hackerrank:functions-in-c": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:functions-in-c",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "functions-in-c",
+      "rel_path": "hackerrank/c-introduction/functions-in-c.c",
+      "submission_id": "76102813",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1529780344,
+      "title": "Functions in C",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/functions-in-c/problem"
+    },
+    "hackerrank:funny-string": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:funny-string",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "funny-string",
+      "rel_path": "hackerrank/strings/funny-string.c",
+      "submission_id": "59934937",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1511965784,
+      "title": "Funny String",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/funny-string/problem"
+    },
+    "hackerrank:game-of-thrones": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:game-of-thrones",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "game-of-thrones",
+      "rel_path": "hackerrank/strings/game-of-thrones.c",
+      "submission_id": "61764410",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1514269169,
+      "title": "Game of Thrones - I",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/game-of-thrones/problem"
+    },
+    "hackerrank:game-with-cells": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:game-with-cells",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "game-with-cells",
+      "rel_path": "hackerrank/fundamentals/game-with-cells.c",
+      "submission_id": "62751881",
+      "tags": [
+        "Fundamentals"
+      ],
+      "timestamp": 1515434244,
+      "title": "Army Game",
+      "track": "Fundamentals",
+      "url": "https://www.hackerrank.com/challenges/game-with-cells/problem"
+    },
+    "hackerrank:gem-stones": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:gem-stones",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "gem-stones",
+      "rel_path": "hackerrank/strings/gem-stones.c",
+      "submission_id": "63015285",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1515700362,
+      "title": "Gemstones",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/gem-stones/problem"
+    },
+    "hackerrank:get-the-value-of-the-node-at-a-specific-position-from-the-tail": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:get-the-value-of-the-node-at-a-specific-position-from-the-tail",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "get-the-value-of-the-node-at-a-specific-position-from-the-tail",
+      "rel_path": "hackerrank/linked-lists/get-the-value-of-the-node-at-a-specific-position-from-the-tail.cpp",
+      "submission_id": "81723437",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1534519367,
+      "title": "Get Node Value",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/get-the-value-of-the-node-at-a-specific-position-from-the-tail/problem"
+    },
+    "hackerrank:grading": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:grading",
+      "language": "java8",
+      "platform": "HackerRank",
+      "problem_id": "grading",
+      "rel_path": "hackerrank/implementation/grading.java",
+      "submission_id": "57007775",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1508329926,
+      "title": "Grading Students",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/grading/problem"
+    },
+    "hackerrank:greedy-florist": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:greedy-florist",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "greedy-florist",
+      "rel_path": "hackerrank/greedy/greedy-florist.cpp",
+      "submission_id": "88399454",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1540060954,
+      "title": "Greedy Florist",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/greedy-florist/problem"
+    },
+    "hackerrank:grid-challenge": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:grid-challenge",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "grid-challenge",
+      "rel_path": "hackerrank/greedy/grid-challenge.cpp",
+      "submission_id": "81786107",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1534578383,
+      "title": "Grid Challenge",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/grid-challenge/problem"
+    },
+    "hackerrank:hackerrank-in-a-string": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:hackerrank-in-a-string",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "hackerrank-in-a-string",
+      "rel_path": "hackerrank/strings/hackerrank-in-a-string.c",
+      "submission_id": "59955186",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1511987586,
+      "title": "HackerRank in a String!",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/hackerrank-in-a-string/problem"
+    },
+    "hackerrank:halloween-sale": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:halloween-sale",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "halloween-sale",
+      "rel_path": "hackerrank/implementation/halloween-sale.cpp",
+      "submission_id": "67898886",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1520695345,
+      "title": "Halloween Sale",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/halloween-sale/problem"
+    },
+    "hackerrank:handshake": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:handshake",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "handshake",
+      "rel_path": "hackerrank/fundamentals/handshake.c",
+      "submission_id": "62383978",
+      "tags": [
+        "Fundamentals"
+      ],
+      "timestamp": 1515016033,
+      "title": "Handshake",
+      "track": "Fundamentals",
+      "url": "https://www.hackerrank.com/challenges/handshake/problem"
+    },
+    "hackerrank:happy-ladybugs": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:happy-ladybugs",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "happy-ladybugs",
+      "rel_path": "hackerrank/implementation/happy-ladybugs.c",
+      "submission_id": "62371794",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1515002584,
+      "title": "Happy Ladybugs",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/happy-ladybugs/problem"
+    },
+    "hackerrank:hello-world-c": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:hello-world-c",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "hello-world-c",
+      "rel_path": "hackerrank/c-introduction/hello-world-c.c",
+      "submission_id": "75757881",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1529444885,
+      "title": "\"Hello World!\" in C",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/hello-world-c/problem"
+    },
+    "hackerrank:inheritance-introduction": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:inheritance-introduction",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "inheritance-introduction",
+      "rel_path": "hackerrank/inheritance/inheritance-introduction.cpp",
+      "submission_id": "81195419",
+      "tags": [
+        "Inheritance"
+      ],
+      "timestamp": 1534106746,
+      "title": "Inheritance Introduction",
+      "track": "Inheritance",
+      "url": "https://www.hackerrank.com/challenges/inheritance-introduction/problem"
+    },
+    "hackerrank:inherited-code": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:inherited-code",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "inherited-code",
+      "rel_path": "hackerrank/classes/inherited-code.cpp",
+      "submission_id": "84585578",
+      "tags": [
+        "Classes"
+      ],
+      "timestamp": 1536917780,
+      "title": "Inherited Code",
+      "track": "Classes",
+      "url": "https://www.hackerrank.com/challenges/inherited-code/problem"
+    },
+    "hackerrank:insert-a-node-at-a-specific-position-in-a-linked-list": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:insert-a-node-at-a-specific-position-in-a-linked-list",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "insert-a-node-at-a-specific-position-in-a-linked-list",
+      "rel_path": "hackerrank/linked-lists/insert-a-node-at-a-specific-position-in-a-linked-list.cpp",
+      "submission_id": "150417292",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1533962205,
+      "title": "Insert a node at a specific position in a linked list",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/insert-a-node-at-a-specific-position-in-a-linked-list/problem"
+    },
+    "hackerrank:insert-a-node-at-the-head-of-a-linked-list": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:insert-a-node-at-the-head-of-a-linked-list",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "insert-a-node-at-the-head-of-a-linked-list",
+      "rel_path": "hackerrank/linked-lists/insert-a-node-at-the-head-of-a-linked-list.cpp",
+      "submission_id": "81016068",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1533957486,
+      "title": "Insert a node at the head of a linked list",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/insert-a-node-at-the-head-of-a-linked-list/problem"
+    },
+    "hackerrank:insert-a-node-at-the-tail-of-a-linked-list": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:insert-a-node-at-the-tail-of-a-linked-list",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "insert-a-node-at-the-tail-of-a-linked-list",
+      "rel_path": "hackerrank/linked-lists/insert-a-node-at-the-tail-of-a-linked-list.c",
+      "submission_id": "81015453",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1533956676,
+      "title": "Insert a Node at the Tail of a Linked List",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/insert-a-node-at-the-tail-of-a-linked-list/problem"
+    },
+    "hackerrank:insert-a-node-into-a-sorted-doubly-linked-list": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:insert-a-node-into-a-sorted-doubly-linked-list",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "insert-a-node-into-a-sorted-doubly-linked-list",
+      "rel_path": "hackerrank/linked-lists/insert-a-node-into-a-sorted-doubly-linked-list.cpp",
+      "submission_id": "151392640",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1586095651,
+      "title": "Inserting a Node Into a Sorted Doubly Linked List",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/insert-a-node-into-a-sorted-doubly-linked-list/problem"
+    },
+    "hackerrank:insertionsort1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:insertionsort1",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "insertionsort1",
+      "rel_path": "hackerrank/arrays-and-sorting/insertionsort1.py",
+      "submission_id": "64567642",
+      "tags": [
+        "Sorting"
+      ],
+      "timestamp": 1517340362,
+      "title": "Insertion Sort - Part 1",
+      "track": "Sorting",
+      "url": "https://www.hackerrank.com/challenges/insertionsort1/problem"
+    },
+    "hackerrank:insertionsort2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:insertionsort2",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "insertionsort2",
+      "rel_path": "hackerrank/arrays-and-sorting/insertionsort2.cpp",
+      "submission_id": "64374124",
+      "tags": [
+        "Sorting"
+      ],
+      "timestamp": 1517164461,
+      "title": "Insertion Sort - Part 2",
+      "track": "Sorting",
+      "url": "https://www.hackerrank.com/challenges/insertionsort2/problem"
+    },
+    "hackerrank:japanese-cities-attributes": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:japanese-cities-attributes",
+      "language": "oracle",
+      "platform": "HackerRank",
+      "problem_id": "japanese-cities-attributes",
+      "rel_path": "hackerrank/select/japanese-cities-attributes.sql",
+      "submission_id": "144239946",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582487690,
+      "title": "Japanese Cities' Attributes",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/japanese-cities-attributes/problem"
+    },
+    "hackerrank:japanese-cities-name": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:japanese-cities-name",
+      "language": "oracle",
+      "platform": "HackerRank",
+      "problem_id": "japanese-cities-name",
+      "rel_path": "hackerrank/select/japanese-cities-name.sql",
+      "submission_id": "144240080",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582487771,
+      "title": "Japanese Cities' Names",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/japanese-cities-name/problem"
+    },
+    "hackerrank:jim-and-the-orders": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:jim-and-the-orders",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "jim-and-the-orders",
+      "rel_path": "hackerrank/greedy/jim-and-the-orders.cpp",
+      "submission_id": "88216169",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1539884398,
+      "title": "Jim and the Orders",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/jim-and-the-orders/problem"
+    },
+    "hackerrank:journey-to-the-moon": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:journey-to-the-moon",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "journey-to-the-moon",
+      "rel_path": "hackerrank/graph-theory/journey-to-the-moon.cpp",
+      "submission_id": "154046093",
+      "tags": [
+        "Graph Theory"
+      ],
+      "timestamp": 1587295515,
+      "title": "Journey to the Moon",
+      "track": "Graph Theory",
+      "url": "https://www.hackerrank.com/challenges/journey-to-the-moon/problem"
+    },
+    "hackerrank:js10-arithmetic-operators": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-arithmetic-operators",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-arithmetic-operators",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-arithmetic-operators.js",
+      "submission_id": "185764621",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1586873800,
+      "title": "Day 1: Arithmetic Operators",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-arithmetic-operators/problem"
+    },
+    "hackerrank:js10-arrays": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-arrays",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-arrays",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-arrays.js",
+      "submission_id": "185768854",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603892378,
+      "title": "Day 3: Arrays",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-arrays/problem"
+    },
+    "hackerrank:js10-arrows": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-arrows",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-arrows",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-arrows.js",
+      "submission_id": "185912798",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603981173,
+      "title": "Day 5: Arrow Functions",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-arrows/problem"
+    },
+    "hackerrank:js10-bitwise": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-bitwise",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-bitwise",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-bitwise.js",
+      "submission_id": "185783667",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603898529,
+      "title": "Day 6: Bitwise Operators",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-bitwise/problem"
+    },
+    "hackerrank:js10-class": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-class",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-class",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-class.js",
+      "submission_id": "185792935",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603902871,
+      "title": "Day 4: Classes",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-class/problem"
+    },
+    "hackerrank:js10-count-objects": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-count-objects",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-count-objects",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-count-objects.js",
+      "submission_id": "185781434",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603897592,
+      "title": "Day 4: Count Objects",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-count-objects/problem"
+    },
+    "hackerrank:js10-data-types": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-data-types",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-data-types",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-data-types.js",
+      "submission_id": "153110608",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1586874645,
+      "title": "Day 0: Data Types",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-data-types/problem"
+    },
+    "hackerrank:js10-date": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-date",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-date",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-date.js",
+      "submission_id": "185782805",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603898166,
+      "title": "Day 6: JavaScript Dates",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-date/problem"
+    },
+    "hackerrank:js10-function": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-function",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-function",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-function.js",
+      "submission_id": "185763312",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603889995,
+      "title": "Day 1: Functions",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-function/problem"
+    },
+    "hackerrank:js10-hello-world": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-hello-world",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-hello-world",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-hello-world.js",
+      "submission_id": "153107144",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1586873691,
+      "title": "Day 0: Hello, World!",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-hello-world/problem"
+    },
+    "hackerrank:js10-if-else": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-if-else",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-if-else",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-if-else.js",
+      "submission_id": "185766284",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603891316,
+      "title": "Day 2: Conditional Statements: If-Else",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-if-else/problem"
+    },
+    "hackerrank:js10-inheritance": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-inheritance",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-inheritance",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-inheritance.js",
+      "submission_id": "185794079",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603903430,
+      "title": "Day 5: Inheritance",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-inheritance/problem"
+    },
+    "hackerrank:js10-let-and-const": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-let-and-const",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-let-and-const",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-let-and-const.js",
+      "submission_id": "185765914",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603891172,
+      "title": "Day 1: Let and Const",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-let-and-const/problem"
+    },
+    "hackerrank:js10-loops": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-loops",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-loops",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-loops.js",
+      "submission_id": "185764115",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603890367,
+      "title": "Day 2: Loops",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-loops/problem"
+    },
+    "hackerrank:js10-objects": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-objects",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-objects",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-objects.js",
+      "submission_id": "185778843",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603896443,
+      "title": "Day 4: Create a Rectangle Object",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-objects/problem"
+    },
+    "hackerrank:js10-switch": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-switch",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-switch",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-switch.js",
+      "submission_id": "185767087",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603891677,
+      "title": "Day 2: Conditional Statements: Switch",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-switch/problem"
+    },
+    "hackerrank:js10-template-literals": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-template-literals",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-template-literals",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-template-literals.js",
+      "submission_id": "185911674",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603980716,
+      "title": "Day 5: Template Literals",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-template-literals/problem"
+    },
+    "hackerrank:js10-throw": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-throw",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-throw",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-throw.js",
+      "submission_id": "185775825",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603895143,
+      "title": "Day 3: Throw",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-throw/problem"
+    },
+    "hackerrank:js10-try-catch-and-finally": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:js10-try-catch-and-finally",
+      "language": "javascript",
+      "platform": "HackerRank",
+      "problem_id": "js10-try-catch-and-finally",
+      "rel_path": "hackerrank/10-days-of-javascript/js10-try-catch-and-finally.js",
+      "submission_id": "185771398",
+      "tags": [
+        "10 Days of Javascript"
+      ],
+      "timestamp": 1603893520,
+      "title": "Day 3: Try, Catch, and Finally",
+      "track": "10 Days of Javascript",
+      "url": "https://www.hackerrank.com/challenges/js10-try-catch-and-finally/problem"
+    },
+    "hackerrank:jumping-on-the-clouds": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:jumping-on-the-clouds",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "jumping-on-the-clouds",
+      "rel_path": "hackerrank/implementation/jumping-on-the-clouds.py",
+      "submission_id": "60841374",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1513148614,
+      "title": "Jumping on the Clouds",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/jumping-on-the-clouds/problem"
+    },
+    "hackerrank:jumping-on-the-clouds-revisited": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:jumping-on-the-clouds-revisited",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "jumping-on-the-clouds-revisited",
+      "rel_path": "hackerrank/implementation/jumping-on-the-clouds-revisited.c",
+      "submission_id": "59264291",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511039598,
+      "title": "Jumping on the Clouds: Revisited",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/jumping-on-the-clouds-revisited/problem"
+    },
+    "hackerrank:kangaroo": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:kangaroo",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "kangaroo",
+      "rel_path": "hackerrank/implementation/kangaroo.c",
+      "submission_id": "57782672",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509273526,
+      "title": "Number Line Jumps",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/kangaroo/problem"
+    },
+    "hackerrank:largest-permutation": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:largest-permutation",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "largest-permutation",
+      "rel_path": "hackerrank/greedy/largest-permutation.cpp",
+      "submission_id": "88209700",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1539880187,
+      "title": "Largest Permutation",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/largest-permutation/problem"
+    },
+    "hackerrank:largest-rectangle": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:largest-rectangle",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "largest-rectangle",
+      "rel_path": "hackerrank/stacks/largest-rectangle.cpp",
+      "submission_id": "153105437",
+      "tags": [
+        "Stacks"
+      ],
+      "timestamp": 1586873214,
+      "title": "Largest Rectangle ",
+      "track": "Stacks",
+      "url": "https://www.hackerrank.com/challenges/largest-rectangle/problem"
+    },
+    "hackerrank:leonardo-and-prime": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:leonardo-and-prime",
+      "language": "java8",
+      "platform": "HackerRank",
+      "problem_id": "leonardo-and-prime",
+      "rel_path": "hackerrank/fundamentals/leonardo-and-prime.java",
+      "submission_id": "62780579",
+      "tags": [
+        "Fundamentals"
+      ],
+      "timestamp": 1515469852,
+      "title": "Leonardo's Prime Factors",
+      "track": "Fundamentals",
+      "url": "https://www.hackerrank.com/challenges/leonardo-and-prime/problem"
+    },
+    "hackerrank:library-fine": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:library-fine",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "library-fine",
+      "rel_path": "hackerrank/implementation/library-fine.c",
+      "submission_id": "60839728",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511649380,
+      "title": "Library Fine",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/library-fine/problem"
+    },
+    "hackerrank:lisa-workbook": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:lisa-workbook",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "lisa-workbook",
+      "rel_path": "hackerrank/implementation/lisa-workbook.c",
+      "submission_id": "60403028",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1512585433,
+      "title": "Lisa's Workbook",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/lisa-workbook/problem"
+    },
+    "hackerrank:list-comprehensions": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:list-comprehensions",
+      "language": "python",
+      "platform": "HackerRank",
+      "problem_id": "list-comprehensions",
+      "rel_path": "hackerrank/py-basic-data-types/list-comprehensions.py",
+      "submission_id": "81239194",
+      "tags": [
+        "Basic Data Types"
+      ],
+      "timestamp": 1534154939,
+      "title": "List Comprehensions",
+      "track": "Basic Data Types",
+      "url": "https://www.hackerrank.com/challenges/list-comprehensions/problem"
+    },
+    "hackerrank:lonely-integer": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:lonely-integer",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "lonely-integer",
+      "rel_path": "hackerrank/bit-manipulation/lonely-integer.cpp",
+      "submission_id": "65674912",
+      "tags": [
+        "Bit Manipulation"
+      ],
+      "timestamp": 1518447949,
+      "title": "Lonely Integer",
+      "track": "Bit Manipulation",
+      "url": "https://www.hackerrank.com/challenges/lonely-integer/problem"
+    },
+    "hackerrank:lowest-triangle": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:lowest-triangle",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "lowest-triangle",
+      "rel_path": "hackerrank/fundamentals/lowest-triangle.c",
+      "submission_id": "62753587",
+      "tags": [
+        "Fundamentals"
+      ],
+      "timestamp": 1515435625,
+      "title": "Minimum Height Triangle",
+      "track": "Fundamentals",
+      "url": "https://www.hackerrank.com/challenges/lowest-triangle/problem"
+    },
+    "hackerrank:luck-balance": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:luck-balance",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "luck-balance",
+      "rel_path": "hackerrank/greedy/luck-balance.cpp",
+      "submission_id": "79652594",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1532876215,
+      "title": "Luck Balance",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/luck-balance/problem"
+    },
+    "hackerrank:making-anagrams": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:making-anagrams",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "making-anagrams",
+      "rel_path": "hackerrank/strings/making-anagrams.cpp",
+      "submission_id": "63163584",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1515880384,
+      "title": "Making Anagrams",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/making-anagrams/problem"
+    },
+    "hackerrank:manasa-and-stones": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:manasa-and-stones",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "manasa-and-stones",
+      "rel_path": "hackerrank/implementation/manasa-and-stones.c",
+      "submission_id": "60794049",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1513095401,
+      "title": "Manasa and Stones",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/manasa-and-stones/problem"
+    },
+    "hackerrank:marcs-cakewalk": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:marcs-cakewalk",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "marcs-cakewalk",
+      "rel_path": "hackerrank/greedy/marcs-cakewalk.py",
+      "submission_id": "66675720",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1519425708,
+      "title": "Marc's Cakewalk",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/marcs-cakewalk/problem"
+    },
+    "hackerrank:mark-and-toys": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:mark-and-toys",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "mark-and-toys",
+      "rel_path": "hackerrank/greedy/mark-and-toys.cpp",
+      "submission_id": "81780525",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1534574265,
+      "title": "Mark and Toys",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/mark-and-toys/problem"
+    },
+    "hackerrank:mars-exploration": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:mars-exploration",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "mars-exploration",
+      "rel_path": "hackerrank/strings/mars-exploration.c",
+      "submission_id": "59953823",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1511985825,
+      "title": "Mars Exploration",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/mars-exploration/problem"
+    },
+    "hackerrank:matrix-rotation-algo": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:matrix-rotation-algo",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "matrix-rotation-algo",
+      "rel_path": "hackerrank/implementation/matrix-rotation-algo.c",
+      "submission_id": "57819319",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509314562,
+      "title": "Matrix Layer Rotation ",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/matrix-rotation-algo/problem"
+    },
+    "hackerrank:max-array-sum": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:max-array-sum",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "max-array-sum",
+      "rel_path": "hackerrank/general/max-array-sum.cpp",
+      "submission_id": "136669018",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1578133575,
+      "title": "Max Array Sum ",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/max-array-sum/problem"
+    },
+    "hackerrank:maximizing-xor": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:maximizing-xor",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "maximizing-xor",
+      "rel_path": "hackerrank/bit-manipulation/maximizing-xor.cpp",
+      "submission_id": "66676211",
+      "tags": [
+        "Bit Manipulation"
+      ],
+      "timestamp": 1519426420,
+      "title": "Maximizing XOR",
+      "track": "Bit Manipulation",
+      "url": "https://www.hackerrank.com/challenges/maximizing-xor/problem"
+    },
+    "hackerrank:maximum-element": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:maximum-element",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "maximum-element",
+      "rel_path": "hackerrank/stacks/maximum-element.cpp",
+      "submission_id": "64917285",
+      "tags": [
+        "Stacks"
+      ],
+      "timestamp": 1517680639,
+      "title": "Maximum Element",
+      "track": "Stacks",
+      "url": "https://www.hackerrank.com/challenges/maximum-element/problem"
+    },
+    "hackerrank:maximum-perimeter-triangle": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:maximum-perimeter-triangle",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "maximum-perimeter-triangle",
+      "rel_path": "hackerrank/greedy/maximum-perimeter-triangle.cpp",
+      "submission_id": "81776669",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1534571188,
+      "title": "Maximum Perimeter Triangle",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/maximum-perimeter-triangle/problem"
+    },
+    "hackerrank:maxsubarray": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:maxsubarray",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "maxsubarray",
+      "rel_path": "hackerrank/dynamic-programming/maxsubarray.cpp",
+      "submission_id": "83582967",
+      "tags": [
+        "Dynamic Programming"
+      ],
+      "timestamp": 1536082679,
+      "title": "The Maximum Subarray",
+      "track": "Dynamic Programming",
+      "url": "https://www.hackerrank.com/challenges/maxsubarray/problem"
+    },
+    "hackerrank:merge-two-sorted-linked-lists": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:merge-two-sorted-linked-lists",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "merge-two-sorted-linked-lists",
+      "rel_path": "hackerrank/linked-lists/merge-two-sorted-linked-lists.cpp",
+      "submission_id": "150639079",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1585749155,
+      "title": "Merge two sorted linked lists",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/merge-two-sorted-linked-lists/problem"
+    },
+    "hackerrank:migratory-birds": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:migratory-birds",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "migratory-birds",
+      "rel_path": "hackerrank/implementation/migratory-birds.c",
+      "submission_id": "59235239",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511002001,
+      "title": "Migratory Birds",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/migratory-birds/problem"
+    },
+    "hackerrank:min-max-riddle": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:min-max-riddle",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "min-max-riddle",
+      "rel_path": "hackerrank/general/min-max-riddle.cpp",
+      "submission_id": "193852000",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1609572842,
+      "title": "Min Max Riddle",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/min-max-riddle/problem"
+    },
+    "hackerrank:mini-max-sum": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:mini-max-sum",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "mini-max-sum",
+      "rel_path": "hackerrank/warmup/mini-max-sum.c",
+      "submission_id": "56797984",
+      "tags": [
+        "Warmup"
+      ],
+      "timestamp": 1508092920,
+      "title": "Mini-Max Sum",
+      "track": "Warmup",
+      "url": "https://www.hackerrank.com/challenges/mini-max-sum/problem"
+    },
+    "hackerrank:minimum-absolute-difference-in-an-array": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:minimum-absolute-difference-in-an-array",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "minimum-absolute-difference-in-an-array",
+      "rel_path": "hackerrank/greedy/minimum-absolute-difference-in-an-array.cpp",
+      "submission_id": "81774980",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1534569695,
+      "title": "Minimum Absolute Difference in an Array",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/minimum-absolute-difference-in-an-array/problem"
+    },
+    "hackerrank:minimum-distances": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:minimum-distances",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "minimum-distances",
+      "rel_path": "hackerrank/implementation/minimum-distances.cpp",
+      "submission_id": "59952513",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511984228,
+      "title": "Minimum Distances",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/minimum-distances/problem"
+    },
+    "hackerrank:minimum-swaps-2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:minimum-swaps-2",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "minimum-swaps-2",
+      "rel_path": "hackerrank/general/minimum-swaps-2.cpp",
+      "submission_id": "154691705",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1587569966,
+      "title": "Minimum Swaps 2",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/minimum-swaps-2/problem"
+    },
+    "hackerrank:minimum-time-required": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:minimum-time-required",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "minimum-time-required",
+      "rel_path": "hackerrank/general/minimum-time-required.cpp",
+      "submission_id": "138394770",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1579192966,
+      "title": "Minimum Time Required",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/minimum-time-required/problem"
+    },
+    "hackerrank:missing-numbers": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:missing-numbers",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "missing-numbers",
+      "rel_path": "hackerrank/search/missing-numbers.cpp",
+      "submission_id": "153559111",
+      "tags": [
+        "Search"
+      ],
+      "timestamp": 1587067814,
+      "title": "Missing Numbers",
+      "track": "Search",
+      "url": "https://www.hackerrank.com/challenges/missing-numbers/problem"
+    },
+    "hackerrank:multi-level-inheritance-cpp": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:multi-level-inheritance-cpp",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "multi-level-inheritance-cpp",
+      "rel_path": "hackerrank/inheritance/multi-level-inheritance-cpp.cpp",
+      "submission_id": "81238283",
+      "tags": [
+        "Inheritance"
+      ],
+      "timestamp": 1534154295,
+      "title": "Multi Level Inheritance ",
+      "track": "Inheritance",
+      "url": "https://www.hackerrank.com/challenges/multi-level-inheritance-cpp/problem"
+    },
+    "hackerrank:name-of-employees": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:name-of-employees",
+      "language": "mysql",
+      "platform": "HackerRank",
+      "problem_id": "name-of-employees",
+      "rel_path": "hackerrank/select/name-of-employees.sql",
+      "submission_id": "144242984",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582489800,
+      "title": "Employee Names",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/name-of-employees/problem"
+    },
+    "hackerrank:ncr-table": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:ncr-table",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "ncr-table",
+      "rel_path": "hackerrank/combinatorics/ncr-table.cpp",
+      "submission_id": "62754700",
+      "tags": [
+        "Combinatorics"
+      ],
+      "timestamp": 1515436575,
+      "title": "nCr table",
+      "track": "Combinatorics",
+      "url": "https://www.hackerrank.com/challenges/ncr-table/problem"
+    },
+    "hackerrank:nested-list": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:nested-list",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "nested-list",
+      "rel_path": "hackerrank/py-basic-data-types/nested-list.py",
+      "submission_id": "81240509",
+      "tags": [
+        "Basic Data Types"
+      ],
+      "timestamp": 1534155853,
+      "title": "Nested Lists",
+      "track": "Basic Data Types",
+      "url": "https://www.hackerrank.com/challenges/nested-list/problem"
+    },
+    "hackerrank:new-year-chaos": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:new-year-chaos",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "new-year-chaos",
+      "rel_path": "hackerrank/constructive-algorithms/new-year-chaos.cpp",
+      "submission_id": "154684589",
+      "tags": [
+        "Constructive Algorithms"
+      ],
+      "timestamp": 1587567923,
+      "title": "New Year Chaos",
+      "track": "Constructive Algorithms",
+      "url": "https://www.hackerrank.com/challenges/new-year-chaos/problem"
+    },
+    "hackerrank:pairs": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:pairs",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "pairs",
+      "rel_path": "hackerrank/search/pairs.cpp",
+      "submission_id": "137984260",
+      "tags": [
+        "Search"
+      ],
+      "timestamp": 1578942638,
+      "title": "Pairs",
+      "track": "Search",
+      "url": "https://www.hackerrank.com/challenges/pairs/problem"
+    },
+    "hackerrank:pangrams": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:pangrams",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "pangrams",
+      "rel_path": "hackerrank/strings/pangrams.c",
+      "submission_id": "59949425",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1511980387,
+      "title": "Pangrams",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/pangrams/problem"
+    },
+    "hackerrank:permutation-equation": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:permutation-equation",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "permutation-equation",
+      "rel_path": "hackerrank/implementation/permutation-equation.c",
+      "submission_id": "59546138",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511412711,
+      "title": "Sequence Equation",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/permutation-equation/problem"
+    },
+    "hackerrank:picking-numbers": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:picking-numbers",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "picking-numbers",
+      "rel_path": "hackerrank/implementation/picking-numbers.cpp",
+      "submission_id": "59294776",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511094489,
+      "title": "Picking Numbers",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/picking-numbers/problem"
+    },
+    "hackerrank:plus-minus": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:plus-minus",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "plus-minus",
+      "rel_path": "hackerrank/warmup/plus-minus.c",
+      "submission_id": "56775144",
+      "tags": [
+        "Warmup"
+      ],
+      "timestamp": 1508069687,
+      "title": "Plus Minus",
+      "track": "Warmup",
+      "url": "https://www.hackerrank.com/challenges/plus-minus/problem"
+    },
+    "hackerrank:pointer-in-c": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:pointer-in-c",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "pointer-in-c",
+      "rel_path": "hackerrank/c-introduction/pointer-in-c.c",
+      "submission_id": "76105576",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1529783458,
+      "title": "Pointers in C",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/pointer-in-c/problem"
+    },
+    "hackerrank:possible-path": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:possible-path",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "possible-path",
+      "rel_path": "hackerrank/fundamentals/possible-path.cpp",
+      "submission_id": "62849944",
+      "tags": [
+        "Fundamentals"
+      ],
+      "timestamp": 1515529140,
+      "title": "Possible Path",
+      "track": "Fundamentals",
+      "url": "https://www.hackerrank.com/challenges/possible-path/problem"
+    },
+    "hackerrank:print-the-elements-of-a-linked-list": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:print-the-elements-of-a-linked-list",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "print-the-elements-of-a-linked-list",
+      "rel_path": "hackerrank/linked-lists/print-the-elements-of-a-linked-list.cpp",
+      "submission_id": "150414223",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1533952899,
+      "title": "Print the Elements of a Linked List",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/print-the-elements-of-a-linked-list/problem"
+    },
+    "hackerrank:print-the-elements-of-a-linked-list-in-reverse": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:print-the-elements-of-a-linked-list-in-reverse",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "print-the-elements-of-a-linked-list-in-reverse",
+      "rel_path": "hackerrank/linked-lists/print-the-elements-of-a-linked-list-in-reverse.cpp",
+      "submission_id": "81034044",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1533973364,
+      "title": "Print in Reverse",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/print-the-elements-of-a-linked-list-in-reverse/problem"
+    },
+    "hackerrank:printing-pattern-2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:printing-pattern-2",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "printing-pattern-2",
+      "rel_path": "hackerrank/c-conditionals-and-loops/printing-pattern-2.c",
+      "submission_id": "144243486",
+      "tags": [
+        "Conditionals and Loops"
+      ],
+      "timestamp": 1582490170,
+      "title": "Printing Pattern Using Loops",
+      "track": "Conditionals and Loops",
+      "url": "https://www.hackerrank.com/challenges/printing-pattern-2/problem"
+    },
+    "hackerrank:priyanka-and-toys": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:priyanka-and-toys",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "priyanka-and-toys",
+      "rel_path": "hackerrank/greedy/priyanka-and-toys.cpp",
+      "submission_id": "81779926",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1534573785,
+      "title": "Priyanka and Toys",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/priyanka-and-toys/problem"
+    },
+    "hackerrank:pseudo-isomorphic-substrings": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:pseudo-isomorphic-substrings",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "pseudo-isomorphic-substrings",
+      "rel_path": "hackerrank/strings/pseudo-isomorphic-substrings.cpp",
+      "submission_id": "57819743",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1509315193,
+      "title": "Pseudo-Isomorphic Substrings",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/pseudo-isomorphic-substrings/problem"
+    },
+    "hackerrank:py-hello-world": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:py-hello-world",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "py-hello-world",
+      "rel_path": "hackerrank/py-introduction/py-hello-world.py",
+      "submission_id": "60750193",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1513051116,
+      "title": "Say \"Hello, World!\" With Python",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/py-hello-world/problem"
+    },
+    "hackerrank:py-if-else": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:py-if-else",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "py-if-else",
+      "rel_path": "hackerrank/py-introduction/py-if-else.py",
+      "submission_id": "60776894",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1513080416,
+      "title": "Python If-Else",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/py-if-else/problem"
+    },
+    "hackerrank:python-arithmetic-operators": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:python-arithmetic-operators",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "python-arithmetic-operators",
+      "rel_path": "hackerrank/py-introduction/python-arithmetic-operators.py",
+      "submission_id": "60777086",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1513080633,
+      "title": "Arithmetic Operators",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/python-arithmetic-operators/problem"
+    },
+    "hackerrank:python-division": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:python-division",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "python-division",
+      "rel_path": "hackerrank/py-introduction/python-division.py",
+      "submission_id": "60777145",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1513080698,
+      "title": "Python: Division",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/python-division/problem"
+    },
+    "hackerrank:python-loops": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:python-loops",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "python-loops",
+      "rel_path": "hackerrank/py-introduction/python-loops.py",
+      "submission_id": "60777501",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1513081070,
+      "title": "Loops",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/python-loops/problem"
+    },
+    "hackerrank:python-mutations": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:python-mutations",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "python-mutations",
+      "rel_path": "hackerrank/py-strings/python-mutations.py",
+      "submission_id": "81242110",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1534156928,
+      "title": "Mutations",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/python-mutations/problem"
+    },
+    "hackerrank:python-print": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:python-print",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "python-print",
+      "rel_path": "hackerrank/py-introduction/python-print.py",
+      "submission_id": "60778355",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1513081900,
+      "title": "Print Function",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/python-print/problem"
+    },
+    "hackerrank:python-string-formatting": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:python-string-formatting",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "python-string-formatting",
+      "rel_path": "hackerrank/py-strings/python-string-formatting.py",
+      "submission_id": "81243746",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1534158001,
+      "title": "String Formatting",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/python-string-formatting/problem"
+    },
+    "hackerrank:python-string-split-and-join": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:python-string-split-and-join",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "python-string-split-and-join",
+      "rel_path": "hackerrank/py-strings/python-string-split-and-join.py",
+      "submission_id": "60786148",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1513088684,
+      "title": "String Split and Join",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/python-string-split-and-join/problem"
+    },
+    "hackerrank:python-tuples": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:python-tuples",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "python-tuples",
+      "rel_path": "hackerrank/py-basic-data-types/python-tuples.py",
+      "submission_id": "60784063",
+      "tags": [
+        "Basic Data Types"
+      ],
+      "timestamp": 1513087012,
+      "title": "Tuples ",
+      "track": "Basic Data Types",
+      "url": "https://www.hackerrank.com/challenges/python-tuples/problem"
+    },
+    "hackerrank:querying-the-document": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:querying-the-document",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "querying-the-document",
+      "rel_path": "hackerrank/c-functions/querying-the-document.c",
+      "submission_id": "144243687",
+      "tags": [
+        "Functions"
+      ],
+      "timestamp": 1582490313,
+      "title": "Querying the Document",
+      "track": "Functions",
+      "url": "https://www.hackerrank.com/challenges/querying-the-document/problem"
+    },
+    "hackerrank:quicksort1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:quicksort1",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "quicksort1",
+      "rel_path": "hackerrank/arrays-and-sorting/quicksort1.cpp",
+      "submission_id": "64566745",
+      "tags": [
+        "Sorting"
+      ],
+      "timestamp": 1517339590,
+      "title": "Quicksort 1 - Partition",
+      "track": "Sorting",
+      "url": "https://www.hackerrank.com/challenges/quicksort1/problem"
+    },
+    "hackerrank:recursive-digit-sum": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:recursive-digit-sum",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "recursive-digit-sum",
+      "rel_path": "hackerrank/recursion/recursive-digit-sum.cpp",
+      "submission_id": "124966588",
+      "tags": [
+        "Recursion"
+      ],
+      "timestamp": 1569592985,
+      "title": "Recursive Digit Sum",
+      "track": "Recursion",
+      "url": "https://www.hackerrank.com/challenges/recursive-digit-sum/problem"
+    },
+    "hackerrank:reduced-string": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:reduced-string",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "reduced-string",
+      "rel_path": "hackerrank/strings/reduced-string.cpp",
+      "submission_id": "64566425",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1517339323,
+      "title": "Super Reduced String",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/reduced-string/problem"
+    },
+    "hackerrank:repeated-string": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:repeated-string",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "repeated-string",
+      "rel_path": "hackerrank/implementation/repeated-string.c",
+      "submission_id": "59748085",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511720869,
+      "title": "Repeated String",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/repeated-string/problem"
+    },
+    "hackerrank:reverse-a-doubly-linked-list": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:reverse-a-doubly-linked-list",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "reverse-a-doubly-linked-list",
+      "rel_path": "hackerrank/linked-lists/reverse-a-doubly-linked-list.cpp",
+      "submission_id": "84666821",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1536988152,
+      "title": "Reverse a doubly linked list",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/reverse-a-doubly-linked-list/problem"
+    },
+    "hackerrank:reverse-a-linked-list": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:reverse-a-linked-list",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "reverse-a-linked-list",
+      "rel_path": "hackerrank/linked-lists/reverse-a-linked-list.cpp",
+      "submission_id": "150431411",
+      "tags": [
+        "Linked Lists"
+      ],
+      "timestamp": 1534349884,
+      "title": "Reverse a linked list",
+      "track": "Linked Lists",
+      "url": "https://www.hackerrank.com/challenges/reverse-a-linked-list/problem"
+    },
+    "hackerrank:revising-aggregations-the-average-function": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:revising-aggregations-the-average-function",
+      "language": "oracle",
+      "platform": "HackerRank",
+      "problem_id": "revising-aggregations-the-average-function",
+      "rel_path": "hackerrank/aggregation/revising-aggregations-the-average-function.sql",
+      "submission_id": "144706666",
+      "tags": [
+        "Aggregation"
+      ],
+      "timestamp": 1582729223,
+      "title": "Revising Aggregations - Averages",
+      "track": "Aggregation",
+      "url": "https://www.hackerrank.com/challenges/revising-aggregations-the-average-function/problem"
+    },
+    "hackerrank:revising-the-select-query": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:revising-the-select-query",
+      "language": "mysql",
+      "platform": "HackerRank",
+      "problem_id": "revising-the-select-query",
+      "rel_path": "hackerrank/select/revising-the-select-query.sql",
+      "submission_id": "144238821",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582486995,
+      "title": "Revising the Select Query I",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/revising-the-select-query/problem"
+    },
+    "hackerrank:revising-the-select-query-2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:revising-the-select-query-2",
+      "language": "mysql",
+      "platform": "HackerRank",
+      "problem_id": "revising-the-select-query-2",
+      "rel_path": "hackerrank/select/revising-the-select-query-2.sql",
+      "submission_id": "144238993",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582487097,
+      "title": "Revising the Select Query II",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/revising-the-select-query-2/problem"
+    },
+    "hackerrank:runningtime": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:runningtime",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "runningtime",
+      "rel_path": "hackerrank/arrays-and-sorting/runningtime.cpp",
+      "submission_id": "64374323",
+      "tags": [
+        "Sorting"
+      ],
+      "timestamp": 1517164642,
+      "title": "Running Time of Algorithms",
+      "track": "Sorting",
+      "url": "https://www.hackerrank.com/challenges/runningtime/problem"
+    },
+    "hackerrank:s10-basic-statistics": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-basic-statistics",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-basic-statistics",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-basic-statistics.cpp",
+      "submission_id": "185985059",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604032066,
+      "title": "Day 0: Mean, Median, and Mode",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-basic-statistics/problem"
+    },
+    "hackerrank:s10-binomial-distribution-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-binomial-distribution-1",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-binomial-distribution-1",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-binomial-distribution-1.cpp",
+      "submission_id": "186023042",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604053480,
+      "title": "Day 4: Binomial Distribution I",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-binomial-distribution-1/problem"
+    },
+    "hackerrank:s10-binomial-distribution-2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-binomial-distribution-2",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-binomial-distribution-2",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-binomial-distribution-2.cpp",
+      "submission_id": "186025407",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604054779,
+      "title": "Day 4: Binomial Distribution II",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-binomial-distribution-2/problem"
+    },
+    "hackerrank:s10-geometric-distribution-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-geometric-distribution-1",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-geometric-distribution-1",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-geometric-distribution-1.cpp",
+      "submission_id": "186028495",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604056511,
+      "title": "Day 4: Geometric Distribution I",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-geometric-distribution-1/problem"
+    },
+    "hackerrank:s10-geometric-distribution-2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-geometric-distribution-2",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-geometric-distribution-2",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-geometric-distribution-2.cpp",
+      "submission_id": "186029135",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604056870,
+      "title": "Day 4: Geometric Distribution II",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-geometric-distribution-2/problem"
+    },
+    "hackerrank:s10-interquartile-range": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-interquartile-range",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-interquartile-range",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-interquartile-range.cpp",
+      "submission_id": "186018931",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604051124,
+      "title": "Day 1: Interquartile Range",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-interquartile-range/problem"
+    },
+    "hackerrank:s10-least-square-regression-line": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-least-square-regression-line",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-least-square-regression-line",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-least-square-regression-line.cpp",
+      "submission_id": "186068357",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604075873,
+      "title": "Day 8: Least Square Regression Line",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-least-square-regression-line/problem"
+    },
+    "hackerrank:s10-normal-distribution-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-normal-distribution-1",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "s10-normal-distribution-1",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-normal-distribution-1.py",
+      "submission_id": "186034377",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604060019,
+      "title": "Day 5: Normal Distribution I",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-normal-distribution-1/problem"
+    },
+    "hackerrank:s10-normal-distribution-2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-normal-distribution-2",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "s10-normal-distribution-2",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-normal-distribution-2.py",
+      "submission_id": "186035181",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604060452,
+      "title": "Day 5: Normal Distribution II",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-normal-distribution-2/problem"
+    },
+    "hackerrank:s10-pearson-correlation-coefficient": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-pearson-correlation-coefficient",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-pearson-correlation-coefficient",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-pearson-correlation-coefficient.cpp",
+      "submission_id": "186061067",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604072398,
+      "title": "Day 7: Pearson Correlation Coefficient I",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-pearson-correlation-coefficient/problem"
+    },
+    "hackerrank:s10-poisson-distribution-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-poisson-distribution-1",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-poisson-distribution-1",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-poisson-distribution-1.cpp",
+      "submission_id": "186030865",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604057858,
+      "title": "Day 5: Poisson Distribution I",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-poisson-distribution-1/problem"
+    },
+    "hackerrank:s10-poisson-distribution-2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-poisson-distribution-2",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-poisson-distribution-2",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-poisson-distribution-2.cpp",
+      "submission_id": "186031953",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604058541,
+      "title": "Day 5: Poisson Distribution II",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-poisson-distribution-2/problem"
+    },
+    "hackerrank:s10-quartiles": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-quartiles",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-quartiles",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-quartiles.cpp",
+      "submission_id": "185988344",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604034199,
+      "title": "Day 1: Quartiles",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-quartiles/problem"
+    },
+    "hackerrank:s10-spearman-rank-correlation-coefficient": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-spearman-rank-correlation-coefficient",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-spearman-rank-correlation-coefficient",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-spearman-rank-correlation-coefficient.cpp",
+      "submission_id": "186065657",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604074575,
+      "title": "Day 7: Spearman's Rank Correlation Coefficient",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-spearman-rank-correlation-coefficient/problem"
+    },
+    "hackerrank:s10-standard-deviation": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-standard-deviation",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-standard-deviation",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-standard-deviation.cpp",
+      "submission_id": "186020128",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604051774,
+      "title": "Day 1: Standard Deviation",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-standard-deviation/problem"
+    },
+    "hackerrank:s10-the-central-limit-theorem-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-the-central-limit-theorem-1",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-the-central-limit-theorem-1",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-the-central-limit-theorem-1.cpp",
+      "submission_id": "186036206",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604061025,
+      "title": "Day 6: The Central Limit Theorem I",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-the-central-limit-theorem-1/problem"
+    },
+    "hackerrank:s10-the-central-limit-theorem-2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-the-central-limit-theorem-2",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-the-central-limit-theorem-2",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-the-central-limit-theorem-2.cpp",
+      "submission_id": "186037293",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604061606,
+      "title": "Day 6: The Central Limit Theorem II",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-the-central-limit-theorem-2/problem"
+    },
+    "hackerrank:s10-the-central-limit-theorem-3": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-the-central-limit-theorem-3",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-the-central-limit-theorem-3",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-the-central-limit-theorem-3.cpp",
+      "submission_id": "186040118",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604063125,
+      "title": "Day 6: The Central Limit Theorem III",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-the-central-limit-theorem-3/problem"
+    },
+    "hackerrank:s10-weighted-mean": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:s10-weighted-mean",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "s10-weighted-mean",
+      "rel_path": "hackerrank/10-days-of-statistics/s10-weighted-mean.cpp",
+      "submission_id": "185985577",
+      "tags": [
+        "10 Days of Statistics"
+      ],
+      "timestamp": 1604032423,
+      "title": "Day 0: Weighted Mean",
+      "track": "10 Days of Statistics",
+      "url": "https://www.hackerrank.com/challenges/s10-weighted-mean/problem"
+    },
+    "hackerrank:salary-of-employees": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:salary-of-employees",
+      "language": "mysql",
+      "platform": "HackerRank",
+      "problem_id": "salary-of-employees",
+      "rel_path": "hackerrank/select/salary-of-employees.sql",
+      "submission_id": "144243144",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582489924,
+      "title": "Employee Salaries",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/salary-of-employees/problem"
+    },
+    "hackerrank:save-the-prisoner": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:save-the-prisoner",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "save-the-prisoner",
+      "rel_path": "hackerrank/implementation/save-the-prisoner.cpp",
+      "submission_id": "58646008",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1510266382,
+      "title": "Save the Prisoner!",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/save-the-prisoner/problem"
+    },
+    "hackerrank:select-all-sql": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:select-all-sql",
+      "language": "oracle",
+      "platform": "HackerRank",
+      "problem_id": "select-all-sql",
+      "rel_path": "hackerrank/select/select-all-sql.sql",
+      "submission_id": "144239759",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582487574,
+      "title": "Select All",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/select-all-sql/problem"
+    },
+    "hackerrank:select-by-id": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:select-by-id",
+      "language": "oracle",
+      "platform": "HackerRank",
+      "problem_id": "select-by-id",
+      "rel_path": "hackerrank/select/select-by-id.sql",
+      "submission_id": "144239816",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582487609,
+      "title": "Select By ID",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/select-by-id/problem"
+    },
+    "hackerrank:separate-the-numbers": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:separate-the-numbers",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "separate-the-numbers",
+      "rel_path": "hackerrank/strings/separate-the-numbers.cpp",
+      "submission_id": "61762947",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1514267815,
+      "title": "Separate the Numbers",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/separate-the-numbers/problem"
+    },
+    "hackerrank:service-lane": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:service-lane",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "service-lane",
+      "rel_path": "hackerrank/implementation/service-lane.c",
+      "submission_id": "59958047",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511991528,
+      "title": "Service Lane",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/service-lane/problem"
+    },
+    "hackerrank:sherlock-and-anagrams": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:sherlock-and-anagrams",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "sherlock-and-anagrams",
+      "rel_path": "hackerrank/strings/sherlock-and-anagrams.cpp",
+      "submission_id": "136925541",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1578309612,
+      "title": "Sherlock and Anagrams",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/sherlock-and-anagrams/problem"
+    },
+    "hackerrank:sherlock-and-array": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:sherlock-and-array",
+      "language": "java",
+      "platform": "HackerRank",
+      "problem_id": "sherlock-and-array",
+      "rel_path": "hackerrank/search/sherlock-and-array.java",
+      "submission_id": "67307636",
+      "tags": [
+        "Search"
+      ],
+      "timestamp": 1520070009,
+      "title": "Sherlock and Array",
+      "track": "Search",
+      "url": "https://www.hackerrank.com/challenges/sherlock-and-array/problem"
+    },
+    "hackerrank:sherlock-and-gcd": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:sherlock-and-gcd",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "sherlock-and-gcd",
+      "rel_path": "hackerrank/number-theory/sherlock-and-gcd.cpp",
+      "submission_id": "125083334",
+      "tags": [
+        "Number Theory"
+      ],
+      "timestamp": 1569672287,
+      "title": "Sherlock and GCD",
+      "track": "Number Theory",
+      "url": "https://www.hackerrank.com/challenges/sherlock-and-gcd/problem"
+    },
+    "hackerrank:sherlock-and-pairs": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:sherlock-and-pairs",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "sherlock-and-pairs",
+      "rel_path": "hackerrank/combinatorics/sherlock-and-pairs.cpp",
+      "submission_id": "125811426",
+      "tags": [
+        "Combinatorics"
+      ],
+      "timestamp": 1570123551,
+      "title": "Sherlock and Pairs",
+      "track": "Combinatorics",
+      "url": "https://www.hackerrank.com/challenges/sherlock-and-pairs/problem"
+    },
+    "hackerrank:sherlock-and-squares": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:sherlock-and-squares",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "sherlock-and-squares",
+      "rel_path": "hackerrank/implementation/sherlock-and-squares.c",
+      "submission_id": "59704716",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511647554,
+      "title": "Sherlock and Squares",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/sherlock-and-squares/problem"
+    },
+    "hackerrank:sherlock-and-the-beast": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:sherlock-and-the-beast",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "sherlock-and-the-beast",
+      "rel_path": "hackerrank/greedy/sherlock-and-the-beast.cpp",
+      "submission_id": "88152579",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1539838317,
+      "title": "Sherlock and The Beast",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/sherlock-and-the-beast/problem"
+    },
+    "hackerrank:sherlock-and-valid-string": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:sherlock-and-valid-string",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "sherlock-and-valid-string",
+      "rel_path": "hackerrank/strings/sherlock-and-valid-string.cpp",
+      "submission_id": "137736463",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1578779391,
+      "title": "Sherlock and the Valid String",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/sherlock-and-valid-string/problem"
+    },
+    "hackerrank:simple-array-sum": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:simple-array-sum",
+      "language": "java",
+      "platform": "HackerRank",
+      "problem_id": "simple-array-sum",
+      "rel_path": "hackerrank/warmup/simple-array-sum.java",
+      "submission_id": "52617900",
+      "tags": [
+        "Warmup"
+      ],
+      "timestamp": 1503499645,
+      "title": "Simple Array Sum",
+      "track": "Warmup",
+      "url": "https://www.hackerrank.com/challenges/simple-array-sum/problem"
+    },
+    "hackerrank:simple-text-editor": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:simple-text-editor",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "simple-text-editor",
+      "rel_path": "hackerrank/stacks/simple-text-editor.cpp",
+      "submission_id": "82768528",
+      "tags": [
+        "Stacks"
+      ],
+      "timestamp": 1535401465,
+      "title": "Simple Text Editor",
+      "track": "Stacks",
+      "url": "https://www.hackerrank.com/challenges/simple-text-editor/problem"
+    },
+    "hackerrank:sock-merchant": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:sock-merchant",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "sock-merchant",
+      "rel_path": "hackerrank/implementation/sock-merchant.cpp",
+      "submission_id": "58206877",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509745559,
+      "title": "Sales by Match",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/sock-merchant/problem"
+    },
+    "hackerrank:solve-me-first": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:solve-me-first",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "solve-me-first",
+      "rel_path": "hackerrank/warmup/solve-me-first.c",
+      "submission_id": "52617225",
+      "tags": [
+        "Warmup"
+      ],
+      "timestamp": 1503499156,
+      "title": "Solve Me First",
+      "track": "Warmup",
+      "url": "https://www.hackerrank.com/challenges/solve-me-first/problem"
+    },
+    "hackerrank:sparse-arrays": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:sparse-arrays",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "sparse-arrays",
+      "rel_path": "hackerrank/arrays/sparse-arrays.c",
+      "submission_id": "62383717",
+      "tags": [
+        "Arrays"
+      ],
+      "timestamp": 1515015701,
+      "title": "Sparse Arrays",
+      "track": "Arrays",
+      "url": "https://www.hackerrank.com/challenges/sparse-arrays/problem"
+    },
+    "hackerrank:staircase": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:staircase",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "staircase",
+      "rel_path": "hackerrank/warmup/staircase.c",
+      "submission_id": "56775051",
+      "tags": [
+        "Warmup"
+      ],
+      "timestamp": 1508069559,
+      "title": "Staircase",
+      "track": "Warmup",
+      "url": "https://www.hackerrank.com/challenges/staircase/problem"
+    },
+    "hackerrank:strange-advertising": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:strange-advertising",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "strange-advertising",
+      "rel_path": "hackerrank/implementation/strange-advertising.c",
+      "submission_id": "58213234",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509756986,
+      "title": "Viral Advertising",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/strange-advertising/problem"
+    },
+    "hackerrank:strange-code": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:strange-code",
+      "language": "java",
+      "platform": "HackerRank",
+      "problem_id": "strange-code",
+      "rel_path": "hackerrank/implementation/strange-code.java",
+      "submission_id": "62933603",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1515614901,
+      "title": "Strange Counter",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/strange-code/problem"
+    },
+    "hackerrank:string-construction": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:string-construction",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "string-construction",
+      "rel_path": "hackerrank/strings/string-construction.c",
+      "submission_id": "61766325",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1514270693,
+      "title": "String Construction ",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/string-construction/problem"
+    },
+    "hackerrank:sum-numbers-c": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:sum-numbers-c",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "sum-numbers-c",
+      "rel_path": "hackerrank/c-introduction/sum-numbers-c.c",
+      "submission_id": "75758159",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1529445239,
+      "title": "Sum and Difference of Two Numbers",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/sum-numbers-c/problem"
+    },
+    "hackerrank:sum-of-digits-of-a-five-digit-number": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:sum-of-digits-of-a-five-digit-number",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "sum-of-digits-of-a-five-digit-number",
+      "rel_path": "hackerrank/c-conditionals-and-loops/sum-of-digits-of-a-five-digit-number.c",
+      "submission_id": "144243401",
+      "tags": [
+        "Conditionals and Loops"
+      ],
+      "timestamp": 1582490116,
+      "title": "Sum of Digits of a Five Digit Number",
+      "track": "Conditionals and Loops",
+      "url": "https://www.hackerrank.com/challenges/sum-of-digits-of-a-five-digit-number/problem"
+    },
+    "hackerrank:summing-the-n-series": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:summing-the-n-series",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "summing-the-n-series",
+      "rel_path": "hackerrank/fundamentals/summing-the-n-series.py",
+      "submission_id": "62847371",
+      "tags": [
+        "Fundamentals"
+      ],
+      "timestamp": 1515526465,
+      "title": "Summing the N series ",
+      "track": "Fundamentals",
+      "url": "https://www.hackerrank.com/challenges/summing-the-n-series/problem"
+    },
+    "hackerrank:swap-case": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:swap-case",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "swap-case",
+      "rel_path": "hackerrank/py-strings/swap-case.py",
+      "submission_id": "60785015",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1513087741,
+      "title": "sWAP cASE",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/swap-case/problem"
+    },
+    "hackerrank:taum-and-bday": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:taum-and-bday",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "taum-and-bday",
+      "rel_path": "hackerrank/implementation/taum-and-bday.c",
+      "submission_id": "59951169",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1511982432,
+      "title": "Taum and B'day",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/taum-and-bday/problem"
+    },
+    "hackerrank:text-alignment": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:text-alignment",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "text-alignment",
+      "rel_path": "hackerrank/py-strings/text-alignment.py",
+      "submission_id": "60788056",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1513090335,
+      "title": "Text Alignment",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/text-alignment/problem"
+    },
+    "hackerrank:text-wrap": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:text-wrap",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "text-wrap",
+      "rel_path": "hackerrank/py-strings/text-wrap.py",
+      "submission_id": "60786721",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1513089181,
+      "title": "Text Wrap",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/text-wrap/problem"
+    },
+    "hackerrank:the-birthday-bar": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:the-birthday-bar",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "the-birthday-bar",
+      "rel_path": "hackerrank/implementation/the-birthday-bar.c",
+      "submission_id": "58644388",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1510264311,
+      "title": "Subarray Division",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/the-birthday-bar/problem"
+    },
+    "hackerrank:the-grid-search": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:the-grid-search",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "the-grid-search",
+      "rel_path": "hackerrank/implementation/the-grid-search.cpp",
+      "submission_id": "64219364",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1516981389,
+      "title": "The Grid Search",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/the-grid-search/problem"
+    },
+    "hackerrank:the-hurdle-race": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:the-hurdle-race",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "the-hurdle-race",
+      "rel_path": "hackerrank/implementation/the-hurdle-race.c",
+      "submission_id": "58154227",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509690637,
+      "title": "The Hurdle Race",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/the-hurdle-race/problem"
+    },
+    "hackerrank:the-love-letter-mystery": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:the-love-letter-mystery",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "the-love-letter-mystery",
+      "rel_path": "hackerrank/strings/the-love-letter-mystery.py",
+      "submission_id": "61732536",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1514219805,
+      "title": "The Love-Letter Mystery",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/the-love-letter-mystery/problem"
+    },
+    "hackerrank:the-power-sum": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:the-power-sum",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "the-power-sum",
+      "rel_path": "hackerrank/recursion/the-power-sum.cpp",
+      "submission_id": "153180306",
+      "tags": [
+        "Recursion"
+      ],
+      "timestamp": 1586900126,
+      "title": "The Power Sum",
+      "track": "Recursion",
+      "url": "https://www.hackerrank.com/challenges/the-power-sum/problem"
+    },
+    "hackerrank:the-quickest-way-up": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:the-quickest-way-up",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "the-quickest-way-up",
+      "rel_path": "hackerrank/graph-theory/the-quickest-way-up.cpp",
+      "submission_id": "162186664",
+      "tags": [
+        "Graph Theory"
+      ],
+      "timestamp": 1591183947,
+      "title": "Snakes and Ladders: The Quickest Way Up",
+      "track": "Graph Theory",
+      "url": "https://www.hackerrank.com/challenges/the-quickest-way-up/problem"
+    },
+    "hackerrank:the-time-in-words": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:the-time-in-words",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "the-time-in-words",
+      "rel_path": "hackerrank/implementation/the-time-in-words.c",
+      "submission_id": "60079446",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1512155793,
+      "title": "The Time in Words",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/the-time-in-words/problem"
+    },
+    "hackerrank:time-conversion": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:time-conversion",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "time-conversion",
+      "rel_path": "hackerrank/warmup/time-conversion.cpp",
+      "submission_id": "59579060",
+      "tags": [
+        "Warmup"
+      ],
+      "timestamp": 1508328810,
+      "title": "Time Conversion",
+      "track": "Warmup",
+      "url": "https://www.hackerrank.com/challenges/time-conversion/problem"
+    },
+    "hackerrank:torque-and-development": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:torque-and-development",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "torque-and-development",
+      "rel_path": "hackerrank/graph-theory/torque-and-development.cpp",
+      "submission_id": "153934458",
+      "tags": [
+        "Graph Theory"
+      ],
+      "timestamp": 1587236917,
+      "title": "Roads and Libraries",
+      "track": "Graph Theory",
+      "url": "https://www.hackerrank.com/challenges/torque-and-development/problem"
+    },
+    "hackerrank:tree-height-of-a-binary-tree": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:tree-height-of-a-binary-tree",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "tree-height-of-a-binary-tree",
+      "rel_path": "hackerrank/trees/tree-height-of-a-binary-tree.cpp",
+      "submission_id": "150884463",
+      "tags": [
+        "Trees"
+      ],
+      "timestamp": 1536781569,
+      "title": "Tree: Height of a Binary Tree",
+      "track": "Trees",
+      "url": "https://www.hackerrank.com/challenges/tree-height-of-a-binary-tree/problem"
+    },
+    "hackerrank:tree-huffman-decoding": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:tree-huffman-decoding",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "tree-huffman-decoding",
+      "rel_path": "hackerrank/trees/tree-huffman-decoding.cpp",
+      "submission_id": "150906957",
+      "tags": [
+        "Trees"
+      ],
+      "timestamp": 1585860305,
+      "title": "Tree: Huffman Decoding ",
+      "track": "Trees",
+      "url": "https://www.hackerrank.com/challenges/tree-huffman-decoding/problem"
+    },
+    "hackerrank:tree-inorder-traversal": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:tree-inorder-traversal",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "tree-inorder-traversal",
+      "rel_path": "hackerrank/trees/tree-inorder-traversal.cpp",
+      "submission_id": "85110281",
+      "tags": [
+        "Trees"
+      ],
+      "timestamp": 1536516793,
+      "title": "Tree: Inorder Traversal",
+      "track": "Trees",
+      "url": "https://www.hackerrank.com/challenges/tree-inorder-traversal/problem"
+    },
+    "hackerrank:tree-level-order-traversal": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:tree-level-order-traversal",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "tree-level-order-traversal",
+      "rel_path": "hackerrank/trees/tree-level-order-traversal.cpp",
+      "submission_id": "150886206",
+      "tags": [
+        "Trees"
+      ],
+      "timestamp": 1536517650,
+      "title": "Tree: Level Order Traversal",
+      "track": "Trees",
+      "url": "https://www.hackerrank.com/challenges/tree-level-order-traversal/problem"
+    },
+    "hackerrank:tree-postorder-traversal": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:tree-postorder-traversal",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "tree-postorder-traversal",
+      "rel_path": "hackerrank/trees/tree-postorder-traversal.cpp",
+      "submission_id": "84091840",
+      "tags": [
+        "Trees"
+      ],
+      "timestamp": 1536516684,
+      "title": "Tree: Postorder Traversal",
+      "track": "Trees",
+      "url": "https://www.hackerrank.com/challenges/tree-postorder-traversal/problem"
+    },
+    "hackerrank:tree-preorder-traversal": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:tree-preorder-traversal",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "tree-preorder-traversal",
+      "rel_path": "hackerrank/trees/tree-preorder-traversal.cpp",
+      "submission_id": "84091317",
+      "tags": [
+        "Trees"
+      ],
+      "timestamp": 1536516357,
+      "title": "Tree: Preorder Traversal",
+      "track": "Trees",
+      "url": "https://www.hackerrank.com/challenges/tree-preorder-traversal/problem"
+    },
+    "hackerrank:tree-top-view": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:tree-top-view",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "tree-top-view",
+      "rel_path": "hackerrank/trees/tree-top-view.cpp",
+      "submission_id": "165289590",
+      "tags": [
+        "Trees"
+      ],
+      "timestamp": 1592862178,
+      "title": "Tree : Top View",
+      "track": "Trees",
+      "url": "https://www.hackerrank.com/challenges/tree-top-view/problem"
+    },
+    "hackerrank:triple-sum": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:triple-sum",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "triple-sum",
+      "rel_path": "hackerrank/general/triple-sum.cpp",
+      "submission_id": "137990184",
+      "tags": [
+        "general"
+      ],
+      "timestamp": 1578945814,
+      "title": "Triple sum",
+      "track": "general",
+      "url": "https://www.hackerrank.com/challenges/triple-sum/problem"
+    },
+    "hackerrank:tutorial-intro": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:tutorial-intro",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "tutorial-intro",
+      "rel_path": "hackerrank/arrays-and-sorting/tutorial-intro.c",
+      "submission_id": "60808236",
+      "tags": [
+        "Sorting"
+      ],
+      "timestamp": 1513107663,
+      "title": "Intro to Tutorial Challenges",
+      "track": "Sorting",
+      "url": "https://www.hackerrank.com/challenges/tutorial-intro/problem"
+    },
+    "hackerrank:two-arrays": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:two-arrays",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "two-arrays",
+      "rel_path": "hackerrank/greedy/two-arrays.cpp",
+      "submission_id": "153240590",
+      "tags": [
+        "Greedy"
+      ],
+      "timestamp": 1586937381,
+      "title": "Permuting Two Arrays",
+      "track": "Greedy",
+      "url": "https://www.hackerrank.com/challenges/two-arrays/problem"
+    },
+    "hackerrank:two-strings": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:two-strings",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "two-strings",
+      "rel_path": "hackerrank/strings/two-strings.cpp",
+      "submission_id": "136440073",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1577987661,
+      "title": "Two Strings",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/two-strings/problem"
+    },
+    "hackerrank:utopian-tree": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:utopian-tree",
+      "language": "c",
+      "platform": "HackerRank",
+      "problem_id": "utopian-tree",
+      "rel_path": "hackerrank/implementation/utopian-tree.c",
+      "submission_id": "58207552",
+      "tags": [
+        "Implementation"
+      ],
+      "timestamp": 1509746453,
+      "title": "Utopian Tree",
+      "track": "Implementation",
+      "url": "https://www.hackerrank.com/challenges/utopian-tree/problem"
+    },
+    "hackerrank:variable-sized-arrays": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:variable-sized-arrays",
+      "language": "cpp14",
+      "platform": "HackerRank",
+      "problem_id": "variable-sized-arrays",
+      "rel_path": "hackerrank/cpp-introduction/variable-sized-arrays.cpp",
+      "submission_id": "81194563",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1534105773,
+      "title": "Variable Sized Arrays",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/variable-sized-arrays/problem"
+    },
+    "hackerrank:vector-erase": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:vector-erase",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "vector-erase",
+      "rel_path": "hackerrank/stl/vector-erase.cpp",
+      "submission_id": "63737217",
+      "tags": [
+        "STL"
+      ],
+      "timestamp": 1516518697,
+      "title": "Vector-Erase",
+      "track": "STL",
+      "url": "https://www.hackerrank.com/challenges/vector-erase/problem"
+    },
+    "hackerrank:vector-sort": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:vector-sort",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "vector-sort",
+      "rel_path": "hackerrank/stl/vector-sort.cpp",
+      "submission_id": "63736229",
+      "tags": [
+        "STL"
+      ],
+      "timestamp": 1516517819,
+      "title": "Vector-Sort",
+      "track": "STL",
+      "url": "https://www.hackerrank.com/challenges/vector-sort/problem"
+    },
+    "hackerrank:virtual-functions": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:virtual-functions",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "virtual-functions",
+      "rel_path": "hackerrank/classes/virtual-functions.cpp",
+      "submission_id": "90490444",
+      "tags": [
+        "Classes"
+      ],
+      "timestamp": 1542134896,
+      "title": "Virtual Functions",
+      "track": "Classes",
+      "url": "https://www.hackerrank.com/challenges/virtual-functions/problem"
+    },
+    "hackerrank:weather-observation-station-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:weather-observation-station-1",
+      "language": "oracle",
+      "platform": "HackerRank",
+      "problem_id": "weather-observation-station-1",
+      "rel_path": "hackerrank/select/weather-observation-station-1.sql",
+      "submission_id": "144240165",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582487830,
+      "title": "Weather Observation Station 1",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/weather-observation-station-1/problem"
+    },
+    "hackerrank:weather-observation-station-10": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:weather-observation-station-10",
+      "language": "tsql",
+      "platform": "HackerRank",
+      "problem_id": "weather-observation-station-10",
+      "rel_path": "hackerrank/select/weather-observation-station-10.sql",
+      "submission_id": "144703849",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582728165,
+      "title": "Weather Observation Station 10",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/weather-observation-station-10/problem"
+    },
+    "hackerrank:weather-observation-station-11": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:weather-observation-station-11",
+      "language": "mysql",
+      "platform": "HackerRank",
+      "problem_id": "weather-observation-station-11",
+      "rel_path": "hackerrank/select/weather-observation-station-11.sql",
+      "submission_id": "144705712",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582728864,
+      "title": "Weather Observation Station 11",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/weather-observation-station-11/problem"
+    },
+    "hackerrank:weather-observation-station-3": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:weather-observation-station-3",
+      "language": "oracle",
+      "platform": "HackerRank",
+      "problem_id": "weather-observation-station-3",
+      "rel_path": "hackerrank/select/weather-observation-station-3.sql",
+      "submission_id": "144240391",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582487969,
+      "title": "Weather Observation Station 3",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/weather-observation-station-3/problem"
+    },
+    "hackerrank:weather-observation-station-4": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:weather-observation-station-4",
+      "language": "oracle",
+      "platform": "HackerRank",
+      "problem_id": "weather-observation-station-4",
+      "rel_path": "hackerrank/select/weather-observation-station-4.sql",
+      "submission_id": "144240775",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582488222,
+      "title": "Weather Observation Station 4",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/weather-observation-station-4/problem"
+    },
+    "hackerrank:weather-observation-station-5": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:weather-observation-station-5",
+      "language": "mysql",
+      "platform": "HackerRank",
+      "problem_id": "weather-observation-station-5",
+      "rel_path": "hackerrank/select/weather-observation-station-5.sql",
+      "submission_id": "144241999",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582489059,
+      "title": "Weather Observation Station 5",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/weather-observation-station-5/problem"
+    },
+    "hackerrank:weather-observation-station-6": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:weather-observation-station-6",
+      "language": "mysql",
+      "platform": "HackerRank",
+      "problem_id": "weather-observation-station-6",
+      "rel_path": "hackerrank/select/weather-observation-station-6.sql",
+      "submission_id": "144239667",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582487518,
+      "title": "Weather Observation Station 6",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/weather-observation-station-6/problem"
+    },
+    "hackerrank:weather-observation-station-7": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:weather-observation-station-7",
+      "language": "mysql",
+      "platform": "HackerRank",
+      "problem_id": "weather-observation-station-7",
+      "rel_path": "hackerrank/select/weather-observation-station-7.sql",
+      "submission_id": "144242180",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582489199,
+      "title": "Weather Observation Station 7",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/weather-observation-station-7/problem"
+    },
+    "hackerrank:weather-observation-station-8": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:weather-observation-station-8",
+      "language": "tsql",
+      "platform": "HackerRank",
+      "problem_id": "weather-observation-station-8",
+      "rel_path": "hackerrank/select/weather-observation-station-8.sql",
+      "submission_id": "144242517",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582489472,
+      "title": "Weather Observation Station 8",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/weather-observation-station-8/problem"
+    },
+    "hackerrank:weather-observation-station-9": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:weather-observation-station-9",
+      "language": "tsql",
+      "platform": "HackerRank",
+      "problem_id": "weather-observation-station-9",
+      "rel_path": "hackerrank/select/weather-observation-station-9.sql",
+      "submission_id": "144242750",
+      "tags": [
+        "Basic Select"
+      ],
+      "timestamp": 1582489637,
+      "title": "Weather Observation Station 9",
+      "track": "Basic Select",
+      "url": "https://www.hackerrank.com/challenges/weather-observation-station-9/problem"
+    },
+    "hackerrank:weighted-uniform-string": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:weighted-uniform-string",
+      "language": "cpp",
+      "platform": "HackerRank",
+      "problem_id": "weighted-uniform-string",
+      "rel_path": "hackerrank/strings/weighted-uniform-string.cpp",
+      "submission_id": "61731619",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1514218590,
+      "title": "Weighted Uniform Strings",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/weighted-uniform-string/problem"
+    },
+    "hackerrank:what-type-of-triangle": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:what-type-of-triangle",
+      "language": "mysql",
+      "platform": "HackerRank",
+      "problem_id": "what-type-of-triangle",
+      "rel_path": "hackerrank/advanced-select/what-type-of-triangle.sql",
+      "submission_id": "144706307",
+      "tags": [
+        "Advanced Select"
+      ],
+      "timestamp": 1582729096,
+      "title": "Type of Triangle",
+      "track": "Advanced Select",
+      "url": "https://www.hackerrank.com/challenges/what-type-of-triangle/problem"
+    },
+    "hackerrank:whats-your-name": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:whats-your-name",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "whats-your-name",
+      "rel_path": "hackerrank/py-strings/whats-your-name.py",
+      "submission_id": "60785263",
+      "tags": [
+        "Strings"
+      ],
+      "timestamp": 1513087949,
+      "title": "What's Your Name?",
+      "track": "Strings",
+      "url": "https://www.hackerrank.com/challenges/whats-your-name/problem"
+    },
+    "hackerrank:write-a-function": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerrank:write-a-function",
+      "language": "python3",
+      "platform": "HackerRank",
+      "problem_id": "write-a-function",
+      "rel_path": "hackerrank/py-introduction/write-a-function.py",
+      "submission_id": "60778120",
+      "tags": [
+        "Introduction"
+      ],
+      "timestamp": 1513081676,
+      "title": "Write a function",
+      "track": "Introduction",
+      "url": "https://www.hackerrank.com/challenges/write-a-function/problem"
     },
     "leetcode:01-matrix": {
       "committed": true,
