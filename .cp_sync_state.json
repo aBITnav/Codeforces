@@ -1,0 +1,221 @@
+{
+  "stats": {
+    "atcoder": {
+      "ac_submissions": 190,
+      "latest_ts": 1635597545,
+      "unique_solved": 184
+    },
+    "codechef": {
+      "unique_solved": 11
+    },
+    "codeforces": {
+      "ac_submissions": 923,
+      "latest_ts": 1632719824,
+      "max_problem_rating": 2200,
+      "unique_solved": 915
+    },
+    "leetcode": {
+      "All": 804,
+      "Easy": 211,
+      "Hard": 85,
+      "Medium": 508
+    }
+  },
+  "submissions": {
+    "codechef:COOK127B/CONDEL": {
+      "committed": true,
+      "contest": "COOK127B",
+      "downloaded": true,
+      "key": "codechef:COOK127B/CONDEL",
+      "language": "C++",
+      "platform": "CodeChef",
+      "problem_id": "CONDEL",
+      "rel_path": "codechef/COOK127B/CONDEL.cpp",
+      "submission_id": "43994233",
+      "tags": [
+        "COOK127B"
+      ],
+      "time_str": "10:24 PM 21/03/21",
+      "timestamp": 1616345640,
+      "title": "CONDEL",
+      "url": "https://www.codechef.com/COOK127B/problems/CONDEL"
+    },
+    "codechef:COOK127B/GUESSIT": {
+      "committed": true,
+      "contest": "COOK127B",
+      "downloaded": true,
+      "key": "codechef:COOK127B/GUESSIT",
+      "language": "C++",
+      "platform": "CodeChef",
+      "problem_id": "GUESSIT",
+      "rel_path": "codechef/COOK127B/GUESSIT.cpp",
+      "submission_id": "43970642",
+      "tags": [
+        "COOK127B"
+      ],
+      "time_str": "09:40 PM 21/03/21",
+      "timestamp": 1616343000,
+      "title": "GUESSIT",
+      "url": "https://www.codechef.com/COOK127B/problems/GUESSIT"
+    },
+    "codechef:COOK133B/ADJHATE": {
+      "committed": true,
+      "contest": "COOK133B",
+      "downloaded": true,
+      "key": "codechef:COOK133B/ADJHATE",
+      "language": "C++",
+      "platform": "CodeChef",
+      "problem_id": "ADJHATE",
+      "rel_path": "codechef/COOK133B/ADJHATE.cpp",
+      "submission_id": "51282306",
+      "tags": [
+        "COOK133B"
+      ],
+      "time_str": "09:40 PM 19/09/21",
+      "timestamp": 1632067800,
+      "title": "ADJHATE",
+      "url": "https://www.codechef.com/COOK133B/problems/ADJHATE"
+    },
+    "codechef:COOK133B/FAKESWAP": {
+      "committed": true,
+      "contest": "COOK133B",
+      "downloaded": true,
+      "key": "codechef:COOK133B/FAKESWAP",
+      "language": "C++",
+      "platform": "CodeChef",
+      "problem_id": "FAKESWAP",
+      "rel_path": "codechef/COOK133B/FAKESWAP.cpp",
+      "submission_id": "51318896",
+      "tags": [
+        "COOK133B"
+      ],
+      "time_str": "11:09 PM 19/09/21",
+      "timestamp": 1632073140,
+      "title": "FAKESWAP",
+      "url": "https://www.codechef.com/COOK133B/problems/FAKESWAP"
+    },
+    "codechef:LTIME100B/ALBOFACE": {
+      "contest": "LTIME100B",
+      "downloaded": false,
+      "key": "codechef:LTIME100B/ALBOFACE",
+      "language": "C++",
+      "platform": "CodeChef",
+      "problem_id": "ALBOFACE",
+      "rel_path": "codechef/LTIME100B/ALBOFACE.cpp",
+      "submission_id": "51593321",
+      "tags": [
+        "LTIME100B"
+      ],
+      "time_str": "08:48 PM 25/09/21",
+      "timestamp": 1632583080,
+      "title": "ALBOFACE",
+      "url": "https://www.codechef.com/LTIME100B/problems/ALBOFACE"
+    },
+    "codechef:LTIME100B/SOD3": {
+      "contest": "LTIME100B",
+      "downloaded": false,
+      "key": "codechef:LTIME100B/SOD3",
+      "language": "C++",
+      "platform": "CodeChef",
+      "problem_id": "SOD3",
+      "rel_path": "codechef/LTIME100B/SOD3.cpp",
+      "submission_id": "51537804",
+      "tags": [
+        "LTIME100B"
+      ],
+      "time_str": "06:53 PM 25/09/21",
+      "timestamp": 1632576180,
+      "title": "SOD3",
+      "url": "https://www.codechef.com/LTIME100B/problems/SOD3"
+    },
+    "codechef:LTIME100B/UNQEQ": {
+      "contest": "LTIME100B",
+      "downloaded": false,
+      "key": "codechef:LTIME100B/UNQEQ",
+      "language": "C++",
+      "platform": "CodeChef",
+      "problem_id": "UNQEQ",
+      "rel_path": "codechef/LTIME100B/UNQEQ.cpp",
+      "submission_id": "51535809",
+      "tags": [
+        "LTIME100B"
+      ],
+      "time_str": "06:50 PM 25/09/21",
+      "timestamp": 1632576000,
+      "title": "UNQEQ",
+      "url": "https://www.codechef.com/LTIME100B/problems/UNQEQ"
+    },
+    "codechef:LTIME95B/ARRROT": {
+      "committed": true,
+      "contest": "LTIME95B",
+      "downloaded": true,
+      "key": "codechef:LTIME95B/ARRROT",
+      "language": "C++",
+      "platform": "CodeChef",
+      "problem_id": "ARRROT",
+      "rel_path": "codechef/LTIME95B/ARRROT.cpp",
+      "submission_id": "45562154",
+      "tags": [
+        "LTIME95B"
+      ],
+      "time_str": "07:52 PM 30/04/21",
+      "timestamp": 1619792520,
+      "title": "ARRROT",
+      "url": "https://www.codechef.com/LTIME95B/problems/ARRROT"
+    },
+    "codechef:LTIME95B/BENCHP": {
+      "committed": true,
+      "contest": "LTIME95B",
+      "downloaded": true,
+      "key": "codechef:LTIME95B/BENCHP",
+      "language": "C++",
+      "platform": "CodeChef",
+      "problem_id": "BENCHP",
+      "rel_path": "codechef/LTIME95B/BENCHP.cpp",
+      "submission_id": "45571228",
+      "tags": [
+        "LTIME95B"
+      ],
+      "time_str": "08:00 PM 30/04/21",
+      "timestamp": 1619793000,
+      "title": "BENCHP",
+      "url": "https://www.codechef.com/LTIME95B/problems/BENCHP"
+    },
+    "codechef:LTIME95B/CCHEAVEN": {
+      "committed": true,
+      "contest": "LTIME95B",
+      "downloaded": true,
+      "key": "codechef:LTIME95B/CCHEAVEN",
+      "language": "C++",
+      "platform": "CodeChef",
+      "problem_id": "CCHEAVEN",
+      "rel_path": "codechef/LTIME95B/CCHEAVEN.cpp",
+      "submission_id": "45546476",
+      "tags": [
+        "LTIME95B"
+      ],
+      "time_str": "07:36 PM 30/04/21",
+      "timestamp": 1619791560,
+      "title": "CCHEAVEN",
+      "url": "https://www.codechef.com/LTIME95B/problems/CCHEAVEN"
+    },
+    "codechef:LTIME95B/SPTREE": {
+      "committed": true,
+      "contest": "LTIME95B",
+      "downloaded": true,
+      "key": "codechef:LTIME95B/SPTREE",
+      "language": "C++",
+      "platform": "CodeChef",
+      "problem_id": "SPTREE",
+      "rel_path": "codechef/LTIME95B/SPTREE.cpp",
+      "submission_id": "45651235",
+      "tags": [
+        "LTIME95B"
+      ],
+      "time_str": "09:33 PM 30/04/21",
+      "timestamp": 1619798580,
+      "title": "SPTREE",
+      "url": "https://www.codechef.com/LTIME95B/problems/SPTREE"
+    }
+  }
+}

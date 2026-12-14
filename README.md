@@ -1,22 +1,63 @@
-Submissions
-======================
-> *Auto-generated with ❤ using [Harwest](https://github.com/nileshsah/harwest-tool)*
+# Competitive Programming Solutions (`abitnav`)
 
-## Introduction
+Unified, historically backdated archive of accepted solutions across **Codeforces**, **LeetCode**, **AtCoder**, and **CodeChef**.
 
-A repository to keep track of problem solving practice, containing solutions from platforms:
-* Codeforces &nbsp; [![Codeforces](https://img.shields.io/badge/Codeforces-abitnav-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/abitnav)
-* AtCoder &nbsp; [![AtCoder](https://img.shields.io/badge/AtCoder-abitnav-222222?style=flat-square)](https://atcoder.jp/users/abitnav)
+![Competitive Programming Stats](./assets/cp_stats.svg)
 
-## Summary & Quick Stats
+> Looking for visual algorithm breakdowns and animated GIF explanations? Check out [`aBITnav/Algorithms`](https://github.com/aBITnav/Algorithms).
 
-| Metric | Count / Details |
-| :--- | :--- |
-| **Total Solutions** | **796** (`Sep 2018 – Oct 2021`) |
-| **Codeforces** | **612** solutions across **312** contests ([`./codeforces`](./codeforces)) |
-| **AtCoder** | **184** solutions across **41** contests ([`./atcoder`](./atcoder)) |
-| **Languages** | **795** C++ (`.cpp`), **1** Python (`.py` — [`atcoder/abc185/C.py`](./atcoder/abc185/C.py)) |
-| **Submission Metadata** | **808** records tracked in [`submissions.json`](./submissions.json) |
+---
+
+## Platform Overview
+
+| Platform | Handle | Unique Solved | Directory | Profile |
+| :--- | :--- | :---: | :--- | :--- |
+| **Codeforces** | `abitnav` | **915** (612 archived locally) | [`./codeforces`](./codeforces) | [codeforces.com/profile/abitnav](https://codeforces.com/profile/abitnav) |
+| **LeetCode** | `abitnav` | **804** (211E / 508M / 85H) | [`./leetcode`](./leetcode) | [leetcode.com/u/abitnav](https://leetcode.com/u/abitnav/) |
+| **AtCoder** | `abitnav` | **184** (184 archived locally) | [`./atcoder`](./atcoder) | [atcoder.jp/users/abitnav](https://atcoder.jp/users/abitnav) |
+| **CodeChef** | `abitnav` | **11** (8 synced locally) | [`./codechef`](./codechef) | [codechef.com/users/abitnav](https://www.codechef.com/users/abitnav) |
+
+---
+
+## Backfilling & Backdating Locally
+
+Every synced solution is committed with its **exact original submission timestamp** (`GIT_AUTHOR_DATE` and `GIT_COMMITTER_DATE`) so Git history and the GitHub contribution graph accurately reflect when each problem was solved.
+
+```bash
+# 1. Backfill all CodeChef solutions (public, no login needed!) + refresh stats
+python3 scripts/sync_cp.py --platforms codechef,stats
+
+# 2. Backfill all 800+ LeetCode solutions (copy cookies from logged-in browser DevTools)
+export LEETCODE_SESSION='<your_LEETCODE_SESSION_cookie>'
+export LEETCODE_CSRF_TOKEN='<your_csrftoken_cookie>'
+python3 scripts/sync_cp.py --platforms leetcode
+
+# 3. Regenerate the local dark-mode SVG stats card & README tables
+python3 scripts/render_stats_svg.py
+```
+
+For hands-free weekly updates going forward, copy [`docs/ci/sync-cp.yml`](./docs/ci/sync-cp.yml) to `.github/workflows/sync-cp.yml` and add `LEETCODE_SESSION` and `LEETCODE_CSRF_TOKEN` under **Settings → Secrets and variables → Actions**.
+
+---
+
+## CodeChef Solutions (8 Synced)
+
+| # | Problem | Contest | Language | Solution | Submitted |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | [FAKESWAP](https://www.codechef.com/COOK133B/problems/FAKESWAP) | `COOK133B` | `C++` | [`FAKESWAP.cpp`](./codechef/COOK133B/FAKESWAP.cpp) | 2021-09-19 |
+| 2 | [ADJHATE](https://www.codechef.com/COOK133B/problems/ADJHATE) | `COOK133B` | `C++` | [`ADJHATE.cpp`](./codechef/COOK133B/ADJHATE.cpp) | 2021-09-19 |
+| 3 | [SPTREE](https://www.codechef.com/LTIME95B/problems/SPTREE) | `LTIME95B` | `C++` | [`SPTREE.cpp`](./codechef/LTIME95B/SPTREE.cpp) | 2021-04-30 |
+| 4 | [BENCHP](https://www.codechef.com/LTIME95B/problems/BENCHP) | `LTIME95B` | `C++` | [`BENCHP.cpp`](./codechef/LTIME95B/BENCHP.cpp) | 2021-04-30 |
+| 5 | [ARRROT](https://www.codechef.com/LTIME95B/problems/ARRROT) | `LTIME95B` | `C++` | [`ARRROT.cpp`](./codechef/LTIME95B/ARRROT.cpp) | 2021-04-30 |
+| 6 | [CCHEAVEN](https://www.codechef.com/LTIME95B/problems/CCHEAVEN) | `LTIME95B` | `C++` | [`CCHEAVEN.cpp`](./codechef/LTIME95B/CCHEAVEN.cpp) | 2021-04-30 |
+| 7 | [CONDEL](https://www.codechef.com/COOK127B/problems/CONDEL) | `COOK127B` | `C++` | [`CONDEL.cpp`](./codechef/COOK127B/CONDEL.cpp) | 2021-03-21 |
+| 8 | [GUESSIT](https://www.codechef.com/COOK127B/problems/GUESSIT) | `COOK127B` | `C++` | [`GUESSIT.cpp`](./codechef/COOK127B/GUESSIT.cpp) | 2021-03-21 |
+
+---
+
+<!-- HARWEST_ARCHIVE_START -->
+<details>
+<summary><strong>Codeforces & AtCoder Archive (796 Solutions — Sep 2018 – Oct 2021)</strong></summary>
 
 ## Contents
 
@@ -817,4 +858,6 @@ A repository to keep track of problem solving practice, containing solutions fro
 4 | [A - Helpful Maths](https://codeforces.com/contest/339/problem/A) | [GNU C++14](./codeforces/339/A.cpp) | `greedy` `implementation` `sortings` `strings` `*800` | Sep/26/2018 02:02 | 
 3 | [A - Bit++](https://codeforces.com/contest/282/problem/A) | [GNU C++14](./codeforces/282/A.cpp) | `implementation` `*800` | Sep/26/2018 01:32 | 
 2 | [A - String Task](https://codeforces.com/contest/118/problem/A) | [GNU C++14](./codeforces/118/A.cpp) | `implementation` `strings` `*1000` | Sep/24/2018 22:41 | 
-1 | [A - Way Too Long Words](https://codeforces.com/contest/71/problem/A) | [GNU C++14](./codeforces/71/A.cpp) | `strings` `*800` | Sep/12/2018 14:18 | 
+1 | [A - Way Too Long Words](https://codeforces.com/contest/71/problem/A) | [GNU C++14](./codeforces/71/A.cpp) | `strings` `*800` | Sep/12/2018 14:18 |
+
+</details>
