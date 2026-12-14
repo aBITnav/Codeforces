@@ -1,10 +1,10 @@
 # Competitive Programming Solutions (`abitnav`)
 
-Unified, historically backdated archive of accepted solutions across **Codeforces**, **LeetCode**, **AtCoder**, and **CodeChef**.
+Unified, historically backdated archive of accepted solutions across **Codeforces**, **LeetCode**, **HackerRank**, **AtCoder**, **HackerEarth**, and **CodeChef**.
 
 ![Competitive Programming Stats](./assets/cp_stats.svg)
 
-> Looking for visual algorithm breakdowns and animated GIF explanations? Check out [`aBITnav/Algorithms`](https://github.com/aBITnav/Algorithms).
+> **Powered by [`aBITnav/cp-sync`](https://github.com/aBITnav/cp-sync)** — my standalone zero-dependency 6-platform extractor, historical Git backdater, and agentic sync workflow. Looking for visual algorithm breakdowns with custom animated GIFs? See **[`aBITnav/Algorithms`](https://github.com/aBITnav/Algorithms)**.
 
 ---
 
@@ -12,35 +12,123 @@ Unified, historically backdated archive of accepted solutions across **Codeforce
 
 | Platform | Handle | Unique Solved | Directory | Profile |
 | :--- | :--- | :---: | :--- | :--- |
-| **Codeforces** | `abitnav` | **915** (612 archived locally) | [`./codeforces`](./codeforces) | [codeforces.com/profile/abitnav](https://codeforces.com/profile/abitnav) |
-| **LeetCode** | `abitnav` | **804** (211E / 508M / 85H) | [`./leetcode`](./leetcode) | [leetcode.com/u/abitnav](https://leetcode.com/u/abitnav/) |
-| **AtCoder** | `abitnav` | **184** (184 archived locally) | [`./atcoder`](./atcoder) | [atcoder.jp/users/abitnav](https://atcoder.jp/users/abitnav) |
-| **CodeChef** | `abitnav` | **38** (38 synced locally) | [`./codechef`](./codechef) | [codechef.com/users/abitnav](https://www.codechef.com/users/abitnav) |
+| **Codeforces** | `abitnav` | **915** (612 archived) | [`./codeforces`](./codeforces) | [codeforces.com/profile/abitnav](https://codeforces.com/profile/abitnav) |
+| **LeetCode** | `abitnav` | **804** (211E / 508M / 85H · 803 synced) | [`./leetcode`](./leetcode) | [leetcode.com/u/abitnav](https://leetcode.com/u/abitnav/) |
+| **HackerRank** | `aBITnav` | **319** (6★ Problem Solving) | `./hackerrank` | [hackerrank.com/profile/aBITnav](https://www.hackerrank.com/profile/aBITnav) |
+| **AtCoder** | `abitnav` | **184** (184 archived) | [`./atcoder`](./atcoder) | [atcoder.jp/users/abitnav](https://atcoder.jp/users/abitnav) |
+| **HackerEarth** | `abitnav` | **86** (86 synced) | [`./hackerearth`](./hackerearth) | [hackerearth.com/@abitnav](https://www.hackerearth.com/@abitnav/) |
+| **CodeChef** | `abitnav` | **38** (38 synced) | [`./codechef`](./codechef) | [codechef.com/users/abitnav](https://www.codechef.com/users/abitnav) |
 
 ---
 
-## Backfilling & Backdating Locally
+## How This Archive Is Synced
 
-Every synced solution is committed with its **exact original submission timestamp** (`GIT_AUTHOR_DATE` and `GIT_COMMITTER_DATE`) so Git history and the GitHub contribution graph accurately reflect when each problem was solved.
+All historical commits in this repository are automatically extracted and backdated to their exact online judge submission timestamps (`GIT_AUTHOR_DATE` + `GIT_COMMITTER_DATE`) using **[`aBITnav/cp-sync`](https://github.com/aBITnav/cp-sync)**:
 
 ```bash
-# 1. Backfill all CodeChef solutions (public, no login needed!) + refresh stats
-python3 scripts/sync_cp.py --platforms codechef,stats
-
-# 2. Backfill all 800+ LeetCode solutions (copy cookies from logged-in browser DevTools)
-export LEETCODE_SESSION='<your_LEETCODE_SESSION_cookie>'
-export LEETCODE_CSRF_TOKEN='<your_csrftoken_cookie>'
-python3 scripts/sync_cp.py --platforms leetcode
-
-# 3. Regenerate the local dark-mode SVG stats card & README tables
-python3 scripts/render_stats_svg.py
+git clone https://github.com/aBITnav/cp-sync.git
+python3 -m cp_sync.cli --target /path/to/competitive-programming --render-svg
 ```
-
-For hands-free weekly updates going forward, copy [`docs/ci/sync-cp.yml`](./docs/ci/sync-cp.yml) to `.github/workflows/sync-cp.yml` and add `LEETCODE_SESSION` and `LEETCODE_CSRF_TOKEN` under **Settings → Secrets and variables → Actions**.
 
 ---
 
-## CodeChef Solutions (38 Synced)
+<details>
+<summary><strong>HackerEarth Solutions (86 Synced)</strong></summary>
+
+| # | Problem | Track | Language | Solution | Submitted |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | [Shortest Path Revisited](https://www.hackerearth.com/practice/algorithms/graphs/shortest-path-algorithms/practice-problems/algorithm/shortest-path-revisited-9e1091ea/) | `algorithms-graphs` | `C++17` | [`shortest-path-revisited-9e1091ea.cpp`](./hackerearth/algorithms-graphs/shortest-path-revisited-9e1091ea.cpp) | 2021-09-24 |
+| 2 | [Topological Sort](https://www.hackerearth.com/practice/algorithms/graphs/topological-sort/practice-problems/algorithm/topological-sorttutorial/) | `algorithms-graphs` | `C++17` | [`topological-sorttutorial.cpp`](./hackerearth/algorithms-graphs/topological-sorttutorial.cpp) | 2021-09-18 |
+| 3 | [Explosion](https://www.hackerearth.com/practice/algorithms/graphs/depth-first-search/practice-problems/algorithm/explosion-2-5f6ef62e/) | `algorithms-graphs` | `C++17` | [`explosion-2-5f6ef62e.cpp`](./hackerearth/algorithms-graphs/explosion-2-5f6ef62e.cpp) | 2021-05-01 |
+| 4 | [Odd subsequences](https://www.hackerearth.com/practice/algorithms/dynamic-programming/2-dimensional/practice-problems/algorithm/explosions-810e1162/) | `algorithms-dynamic-programming` | `C++17` | [`explosions-810e1162.cpp`](./hackerearth/algorithms-dynamic-programming/explosions-810e1162.cpp) | 2021-05-01 |
+| 5 | [Filling stones](https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/practice-problems/algorithm/filling-stones-078c792f/) | `algorithms-greedy` | `C++17` | [`filling-stones-078c792f.cpp`](./hackerearth/algorithms-greedy/filling-stones-078c792f.cpp) | 2021-05-01 |
+| 6 | [A XOR challenge](https://www.hackerearth.com/practice/basic-programming/bit-manipulation/basics-of-bit-manipulation/practice-problems/algorithm/xor-challenge-2420f189/) | `basic-programming-bit-manipulation` | `C++17` | [`xor-challenge-2420f189.cpp`](./hackerearth/basic-programming-bit-manipulation/xor-challenge-2420f189.cpp) | 2021-05-01 |
+| 7 | [Pairs of elements](https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/practice-problems/algorithm/t-rex-and-the-pairs-0a045ce2/) | `data-structures-hash-tables` | `C++17` | [`t-rex-and-the-pairs-0a045ce2.cpp`](./hackerearth/data-structures-hash-tables/t-rex-and-the-pairs-0a045ce2.cpp) | 2021-05-01 |
+| 8 | [A maximum path](https://www.hackerearth.com/practice/algorithms/dynamic-programming/2-dimensional/practice-problems/algorithm/path-maximum-bb1a923a/) | `algorithms-dynamic-programming` | `C++14` | [`path-maximum-bb1a923a.cpp`](./hackerearth/algorithms-dynamic-programming/path-maximum-bb1a923a.cpp) | 2021-04-10 |
+| 9 | [Alice's library](https://www.hackerearth.com/practice/data-structures/stacks/basics-of-stacks/practice-problems/algorithm/katrina-and-library-c2ed51f3/) | `data-structures-stacks` | `C++14` | [`katrina-and-library-c2ed51f3.cpp`](./hackerearth/data-structures-stacks/katrina-and-library-c2ed51f3.cpp) | 2021-04-10 |
+| 10 | [Equalize strings](https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/practice-problems/algorithm/string-equalizer-d4a539ba/) | `algorithms-greedy` | `C++14` | [`string-equalizer-d4a539ba.cpp`](./hackerearth/algorithms-greedy/string-equalizer-d4a539ba.cpp) | 2021-04-10 |
+| 11 | [Digit cube](https://www.hackerearth.com/practice/basic-programming/implementation/basics-of-implementation/practice-problems/algorithm/digit-cube-1cc1e002/) | `basic-programming-implementation` | `C++14` | [`digit-cube-1cc1e002.cpp`](./hackerearth/basic-programming-implementation/digit-cube-1cc1e002.cpp) | 2021-04-03 |
+| 12 | [The weighted graph](https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/practice-problems/algorithm/weighted-graph-8e6b1122/) | `algorithms-greedy` | `C++14` | [`weighted-graph-8e6b1122.cpp`](./hackerearth/algorithms-greedy/weighted-graph-8e6b1122.cpp) | 2021-04-03 |
+| 13 | [The loop problem](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/loop-problem-db615209/) | `algorithms-dynamic-programming` | `C++14` | [`loop-problem-db615209.cpp`](./hackerearth/algorithms-dynamic-programming/loop-problem-db615209.cpp) | 2021-04-03 |
+| 14 | [Special sequences](https://www.hackerearth.com/practice/algorithms/dynamic-programming/2-dimensional/practice-problems/algorithm/special-subsequence-2-4c6a2c2b/) | `algorithms-dynamic-programming` | `C++14` | [`special-subsequence-2-4c6a2c2b.cpp`](./hackerearth/algorithms-dynamic-programming/special-subsequence-2-4c6a2c2b.cpp) | 2021-03-06 |
+| 15 | [The maximum set](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/inverse-graph-4c5729e8/) | `algorithms-dynamic-programming` | `C++14` | [`inverse-graph-4c5729e8.cpp`](./hackerearth/algorithms-dynamic-programming/inverse-graph-4c5729e8.cpp) | 2021-03-06 |
+| 16 | [Special palindromes](https://www.hackerearth.com/practice/algorithms/string-algorithm/string-searching/practice-problems/algorithm/special-palindrome-11f52457/) | `algorithms-string-algorithm` | `C++14` | [`special-palindrome-11f52457.cpp`](./hackerearth/algorithms-string-algorithm/special-palindrome-11f52457.cpp) | 2021-03-06 |
+| 17 | [Maximize the modulo function](https://www.hackerearth.com/practice/data-structures/arrays/1-d/practice-problems/algorithm/maximize-modulo-2-0cb15ded/) | `data-structures-arrays` | `C++14` | [`maximize-modulo-2-0cb15ded.cpp`](./hackerearth/data-structures-arrays/maximize-modulo-2-0cb15ded.cpp) | 2021-03-06 |
+| 18 | [A bitwise pair](https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/practice-problems/algorithm/bitwise-pair-c50c40d8/) | `algorithms-greedy` | `C++14` | [`bitwise-pair-c50c40d8.cpp`](./hackerearth/algorithms-greedy/bitwise-pair-c50c40d8.cpp) | 2021-03-06 |
+| 19 | [Little Shino and Pairs](https://www.hackerearth.com/practice/data-structures/stacks/basics-of-stacks/practice-problems/algorithm/little-shino-and-pairs/) | `data-structures-stacks` | `C++14` | [`little-shino-and-pairs.cpp`](./hackerearth/data-structures-stacks/little-shino-and-pairs.cpp) | 2021-01-02 |
+| 20 | [Special numbers](https://www.hackerearth.com/practice/math/number-theory/primality-tests/practice-problems/algorithm/bob-and-gems-f8226fbd/) | `math-number-theory` | `C++14` | [`bob-and-gems-f8226fbd.cpp`](./hackerearth/math-number-theory/bob-and-gems-f8226fbd.cpp) | 2020-12-30 |
+| 21 | [Ashu and Prime Factors](https://www.hackerearth.com/practice/math/number-theory/basic-number-theory-2/practice-problems/algorithm/ashu-and-prime-factors-4/) | `math-number-theory` | `C++14` | [`ashu-and-prime-factors-4.cpp`](./hackerearth/math-number-theory/ashu-and-prime-factors-4.cpp) | 2020-12-29 |
+| 22 | [Nearest Prime](https://www.hackerearth.com/challenges/college/algomaniac-prelims/algorithm/nearest-prime-a828361b/) | `algomaniac-prelims` | `C++14` | [`nearest-prime-a828361b.cpp`](./hackerearth/algomaniac-prelims/nearest-prime-a828361b.cpp) | 2020-12-26 |
+| 23 | [Determining numbers](https://www.hackerearth.com/practice/basic-programming/bit-manipulation/basics-of-bit-manipulation/practice-problems/algorithm/find-the-numbers-75f24949/) | `basic-programming-bit-manipulation` | `C++14` | [`find-the-numbers-75f24949.cpp`](./hackerearth/basic-programming-bit-manipulation/find-the-numbers-75f24949.cpp) | 2020-12-26 |
+| 24 | [Help Ashu](https://www.hackerearth.com/practice/data-structures/advanced-data-structures/fenwick-binary-indexed-trees/practice-problems/algorithm/help-ashu-1/) | `data-structures-advanced-data-structures` | `C++14` | [`help-ashu-1.cpp`](./hackerearth/data-structures-advanced-data-structures/help-ashu-1.cpp) | 2020-12-25 |
+| 25 | [Maximum occurrence](https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/practice-problems/algorithm/maximum-occurrence-9/) | `data-structures-hash-tables` | `C++14` | [`maximum-occurrence-9.cpp`](./hackerearth/data-structures-hash-tables/maximum-occurrence-9.cpp) | 2020-12-22 |
+| 26 | [Rest in peace - 21-1!](https://www.hackerearth.com/practice/algorithms/searching/linear-search/practice-problems/algorithm/rest-in-peace-21-1/) | `algorithms-searching` | `C++14` | [`rest-in-peace-21-1.cpp`](./hackerearth/algorithms-searching/rest-in-peace-21-1.cpp) | 2020-12-07 |
+| 27 | [Search Engine](https://www.hackerearth.com/practice/data-structures/advanced-data-structures/trie-keyword-tree/practice-problems/algorithm/search-engine-1/) | `data-structures-advanced-data-structures` | `C++14` | [`search-engine-1.cpp`](./hackerearth/data-structures-advanced-data-structures/search-engine-1.cpp) | 2020-07-04 |
+| 28 | [City and Campers](https://www.hackerearth.com/practice/data-structures/disjoint-data-strutures/basics-of-disjoint-data-structures/practice-problems/algorithm/city-and-campers/) | `data-structures-disjoint-data-strutures` | `C++14` | [`city-and-campers.cpp`](./hackerearth/data-structures-disjoint-data-strutures/city-and-campers.cpp) | 2020-04-27 |
+| 29 | [Owl Fight](https://www.hackerearth.com/challenges/competitive/codemania-20/algorithm/owl-fight/) | `codemania-20` | `C++14` | [`owl-fight.cpp`](./hackerearth/codemania-20/owl-fight.cpp) | 2020-04-27 |
+| 30 | [City and Flood](https://www.hackerearth.com/practice/data-structures/disjoint-data-strutures/basics-of-disjoint-data-structures/practice-problems/algorithm/city-and-flood-1/) | `data-structures-disjoint-data-strutures` | `C++14` | [`city-and-flood-1.cpp`](./hackerearth/data-structures-disjoint-data-strutures/city-and-flood-1.cpp) | 2020-04-27 |
+| 31 | [A plane journey](https://www.hackerearth.com/practice/algorithms/searching/binary-search/practice-problems/algorithm/people-carrying-6dd467ed/) | `algorithms-searching` | `C++14` | [`people-carrying-6dd467ed.cpp`](./hackerearth/algorithms-searching/people-carrying-6dd467ed.cpp) | 2020-04-24 |
+| 32 | [Happy segments](https://www.hackerearth.com/problem/algorithm/happy-segments-e290faa6/) | `practice` | `C++14` | [`happy-segments-e290faa6.cpp`](./hackerearth/practice/happy-segments-e290faa6.cpp) | 2020-04-21 |
+| 33 | [Changes in a string](https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/practice-problems/algorithm/ab-string-5f6b213a/) | `algorithms-greedy` | `C++14` | [`ab-string-5f6b213a.cpp`](./hackerearth/algorithms-greedy/ab-string-5f6b213a.cpp) | 2020-04-21 |
+| 34 | [Cyclic shifts](https://www.hackerearth.com/practice/basic-programming/bit-manipulation/basics-of-bit-manipulation/practice-problems/algorithm/lets-shift-2-36d90caa/) | `basic-programming-bit-manipulation` | `C++14` | [`lets-shift-2-36d90caa.cpp`](./hackerearth/basic-programming-bit-manipulation/lets-shift-2-36d90caa.cpp) | 2020-04-21 |
+| 35 | [Marriage Problem](https://www.hackerearth.com/challenges/competitive/code-monk-disjoint-set-union-union-find/algorithm/marriage-problem/) | `code-monk-disjoint-set-union-union-find` | `C++14` | [`marriage-problem.cpp`](./hackerearth/code-monk-disjoint-set-union-union-find/marriage-problem.cpp) | 2020-04-20 |
+| 36 | [Teacher's Dilemma](https://www.hackerearth.com/challenges/competitive/code-monk-disjoint-set-union-union-find/algorithm/teachers-dilemma-3/) | `code-monk-disjoint-set-union-union-find` | `C++14` | [`teachers-dilemma-3.cpp`](./hackerearth/code-monk-disjoint-set-union-union-find/teachers-dilemma-3.cpp) | 2020-04-20 |
+| 37 | [Count Friends](https://www.hackerearth.com/challenges/competitive/code-monk-disjoint-set-union-union-find/algorithm/count-friends/) | `code-monk-disjoint-set-union-union-find` | `C++14` | [`count-friends.cpp`](./hackerearth/code-monk-disjoint-set-union-union-find/count-friends.cpp) | 2020-04-20 |
+| 38 | [Monk's birthday treat](https://www.hackerearth.com/practice/algorithms/graphs/depth-first-search/practice-problems/algorithm/monks-birthday-treat/) | `algorithms-graphs` | `C++14` | [`monks-birthday-treat.cpp`](./hackerearth/algorithms-graphs/monks-birthday-treat.cpp) | 2020-04-18 |
+| 39 | [Kingdom Of Monkeys](https://www.hackerearth.com/practice/algorithms/graphs/depth-first-search/practice-problems/algorithm/kingdom-of-monkeys/) | `algorithms-graphs` | `C++14` | [`kingdom-of-monkeys.cpp`](./hackerearth/algorithms-graphs/kingdom-of-monkeys.cpp) | 2020-04-18 |
+| 40 | [Uniformity](https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/uniformity-794d7bdc/) | `algorithms-graphs` | `C++14` | [`uniformity-794d7bdc.cpp`](./hackerearth/algorithms-graphs/uniformity-794d7bdc.cpp) | 2020-04-17 |
+| 41 | [Build a graph](https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/build-a-graph-5f5c6b4a/) | `algorithms-graphs` | `C++14` | [`build-a-graph-5f5c6b4a.cpp`](./hackerearth/algorithms-graphs/build-a-graph-5f5c6b4a.cpp) | 2020-04-17 |
+| 42 | [So NP](https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/so-np-c559f406/) | `algorithms-graphs` | `C++14` | [`so-np-c559f406.cpp`](./hackerearth/algorithms-graphs/so-np-c559f406.cpp) | 2020-04-17 |
+| 43 | [Monk and Xor Tree](https://www.hackerearth.com/challenges/competitive/codemonk-graph-theory-part-i/algorithm/monk-and-xor-tree/) | `codemonk-graph-theory-part-i` | `C++14` | [`monk-and-xor-tree.cpp`](./hackerearth/codemonk-graph-theory-part-i/monk-and-xor-tree.cpp) | 2020-04-17 |
+| 44 | [Little Monk and Edge Count](https://www.hackerearth.com/challenges/competitive/codemonk-graph-theory-part-i/algorithm/little-monk-and-edge-count/) | `codemonk-graph-theory-part-i` | `C++14` | [`little-monk-and-edge-count.cpp`](./hackerearth/codemonk-graph-theory-part-i/little-monk-and-edge-count.cpp) | 2020-04-16 |
+| 45 | [Monk and Graph Problem](https://www.hackerearth.com/challenges/competitive/codemonk-graph-theory-part-i/algorithm/monk-and-graph-problem/) | `codemonk-graph-theory-part-i` | `C++14` | [`monk-and-graph-problem.cpp`](./hackerearth/codemonk-graph-theory-part-i/monk-and-graph-problem.cpp) | 2020-04-15 |
+| 46 | [Monk and the Islands](https://www.hackerearth.com/practice/algorithms/graphs/breadth-first-search/practice-problems/algorithm/monk-and-the-islands/) | `algorithms-graphs` | `C++14` | [`monk-and-the-islands.cpp`](./hackerearth/algorithms-graphs/monk-and-the-islands.cpp) | 2020-04-15 |
+| 47 | [Vaishu and Tower Arrangements](https://www.hackerearth.com/challenges/competitive/codemonk-dynamic-programming-part-i/algorithm/vaishu-and-tower-arrangements/) | `codemonk-dynamic-programming-part-i` | `C++14` | [`vaishu-and-tower-arrangements.cpp`](./hackerearth/codemonk-dynamic-programming-part-i/vaishu-and-tower-arrangements.cpp) | 2019-12-30 |
+| 48 | [Joseph and Array](https://www.hackerearth.com/practice/math/number-theory/basic-number-theory-1/practice-problems/algorithm/joseph-and-arrayaugclash/) | `math-number-theory` | `C++14` | [`joseph-and-arrayaugclash.cpp`](./hackerearth/math-number-theory/joseph-and-arrayaugclash.cpp) | 2019-10-28 |
+| 49 | [Little Monk and Library](https://www.hackerearth.com/challenges/competitive/codemonk-greedy-technique/algorithm/little-monk-and-library/) | `codemonk-greedy-technique` | `C++14` | [`little-monk-and-library.cpp`](./hackerearth/codemonk-greedy-technique/little-monk-and-library.cpp) | 2019-10-21 |
+| 50 | [Arjit and Printing Press](https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/practice-problems/algorithm/arjit-and-printing-press/) | `algorithms-greedy` | `C++14` | [`arjit-and-printing-press.cpp`](./hackerearth/algorithms-greedy/arjit-and-printing-press.cpp) | 2019-10-21 |
+| 51 | [Sum of Primes](https://www.hackerearth.com/practice/math/number-theory/basic-number-theory-2/practice-problems/algorithm/sum-of-primes-7/) | `math-number-theory` | `C++14` | [`sum-of-primes-7.cpp`](./hackerearth/math-number-theory/sum-of-primes-7.cpp) | 2019-10-14 |
+| 52 | [Number of Primes](https://www.hackerearth.com/practice/math/number-theory/basic-number-theory-2/practice-problems/algorithm/number-of-primes/) | `math-number-theory` | `C++17` | [`number-of-primes.cpp`](./hackerearth/math-number-theory/number-of-primes.cpp) | 2019-10-03 |
+| 53 | [The Confused Monk](https://www.hackerearth.com/practice/math/number-theory/basic-number-theory-1/practice-problems/algorithm/the-confused-monk/) | `math-number-theory` | `C++14` | [`the-confused-monk.cpp`](./hackerearth/math-number-theory/the-confused-monk.cpp) | 2019-09-26 |
+| 54 | [Chandu and his Interns](https://www.hackerearth.com/problem/algorithm/chandu-and-his-interns/) | `practice` | `C++14` | [`chandu-and-his-interns.cpp`](./hackerearth/practice/chandu-and-his-interns.cpp) | 2019-09-26 |
+| 55 | [The Magical Shop](https://www.hackerearth.com/problem/algorithm/the-magical-shop/) | `practice` | `C++14` | [`the-magical-shop.cpp`](./hackerearth/practice/the-magical-shop.cpp) | 2019-09-26 |
+| 56 | [Difference between arrays](https://www.hackerearth.com/challenges/hiring/american-express-intern-hiring-challenge-2021-batch/algorithm/array-easy-difference-genesis-batch-1-69562230/) | `american-express-intern-hiring-challenge-2021-batch` | `C++17` | [`array-easy-difference-genesis-batch-1-69562230.cpp`](./hackerearth/american-express-intern-hiring-challenge-2021-batch/array-easy-difference-genesis-batch-1-69562230.cpp) | 2019-09-08 |
+| 57 | [Number in a special set](https://www.hackerearth.com/challenges/hiring/american-express-intern-hiring-challenge-2021-batch/algorithm/kth-number-c4cd41c6/) | `american-express-intern-hiring-challenge-2021-batch` | `C++17` | [`kth-number-c4cd41c6.cpp`](./hackerearth/american-express-intern-hiring-challenge-2021-batch/kth-number-c4cd41c6.cpp) | 2019-09-08 |
+| 58 | [String construction](https://www.hackerearth.com/challenges/hiring/american-express-intern-hiring-challenge-2021-batch/algorithm/string-construction-14-dd57e7da/) | `american-express-intern-hiring-challenge-2021-batch` | `C++17` | [`string-construction-14-dd57e7da.cpp`](./hackerearth/american-express-intern-hiring-challenge-2021-batch/string-construction-14-dd57e7da.cpp) | 2019-09-08 |
+| 59 | [Edge Existence](https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/graph-representation-problem/) | `algorithms-graphs` | `C++14` | [`graph-representation-problem.cpp`](./hackerearth/algorithms-graphs/graph-representation-problem.cpp) | 2019-07-29 |
+| 60 | [Learning Graph](https://www.hackerearth.com/challenges/competitive/codemonk-graph-theory-part-i/algorithm/monk-learning-graph-3/) | `codemonk-graph-theory-part-i` | `C++14` | [`monk-learning-graph-3.cpp`](./hackerearth/codemonk-graph-theory-part-i/monk-learning-graph-3.cpp) | 2019-03-10 |
+| 61 | [Monk in the real estate](https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/monk-in-the-real-estate/) | `algorithms-graphs` | `C++14` | [`monk-in-the-real-estate.cpp`](./hackerearth/algorithms-graphs/monk-in-the-real-estate.cpp) | 2019-03-01 |
+| 62 | [Monk at the Graph Factory](https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/monk-at-the-graph-factory/) | `algorithms-graphs` | `C++14` | [`monk-at-the-graph-factory.cpp`](./hackerearth/algorithms-graphs/monk-at-the-graph-factory.cpp) | 2019-03-01 |
+| 63 | [Monk and the Magical Candy Bags](https://www.hackerearth.com/practice/data-structures/trees/heapspriority-queues/practice-problems/algorithm/monk-and-the-magical-candy-bags/) | `data-structures-trees` | `C++14` | [`monk-and-the-magical-candy-bags.cpp`](./hackerearth/data-structures-trees/monk-and-the-magical-candy-bags.cpp) | 2019-02-05 |
+| 64 | [The Monk and Class Marks](https://www.hackerearth.com/problem/algorithm/the-monk-and-class-marks/) | `practice` | `C++14` | [`the-monk-and-class-marks.cpp`](./hackerearth/practice/the-monk-and-class-marks.cpp) | 2019-02-05 |
+| 65 | [Monk's Birthday Party](https://www.hackerearth.com/problem/algorithm/monks-birthday-party/) | `practice` | `C++14` | [`monks-birthday-party.cpp`](./hackerearth/practice/monks-birthday-party.cpp) | 2019-02-05 |
+| 66 | [Monk and his Friends](https://www.hackerearth.com/practice/data-structures/trees/binary-search-tree/practice-problems/algorithm/monk-and-his-friends/) | `data-structures-trees` | `C++14` | [`monk-and-his-friends.cpp`](./hackerearth/data-structures-trees/monk-and-his-friends.cpp) | 2019-01-30 |
+| 67 | [Tower of Hanoi](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/tower-of-hanoi-17/) | `algorithms-dynamic-programming` | `C++14` | [`tower-of-hanoi-17.cpp`](./hackerearth/algorithms-dynamic-programming/tower-of-hanoi-17.cpp) | 2019-01-29 |
+| 68 | [Choosing the Judges](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/choosing-the-judges-7/) | `algorithms-dynamic-programming` | `C++14` | [`choosing-the-judges-7.cpp`](./hackerearth/algorithms-dynamic-programming/choosing-the-judges-7.cpp) | 2019-01-28 |
+| 69 | [Accommodation](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/accomodation-a5c006f3/) | `algorithms-dynamic-programming` | `C++14` | [`accomodation-a5c006f3.cpp`](./hackerearth/algorithms-dynamic-programming/accomodation-a5c006f3.cpp) | 2019-01-28 |
+| 70 | [Monk Takes a Walk](https://www.hackerearth.com/challenges/competitive/codemonk-searching/algorithm/monk-takes-a-walk/) | `codemonk-searching` | `C++14` | [`monk-takes-a-walk.cpp`](./hackerearth/codemonk-searching/monk-takes-a-walk.cpp) | 2019-01-27 |
+| 71 | [Number of R's](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/number-of-rs-1/) | `algorithms-dynamic-programming` | `C++14` | [`number-of-rs-1.cpp`](./hackerearth/algorithms-dynamic-programming/number-of-rs-1.cpp) | 2019-01-27 |
+| 72 | [Once upon a time in Time-Land](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/once-upon-a-time-in-time-land/) | `algorithms-dynamic-programming` | `C++14` | [`once-upon-a-time-in-time-land.cpp`](./hackerearth/algorithms-dynamic-programming/once-upon-a-time-in-time-land.cpp) | 2019-01-26 |
+| 73 | [Leaf and Limelight Attack](https://www.hackerearth.com/challenges/competitive/june-circuits/algorithm/leaf-and-limelight-attack-circuit/) | `june-circuits` | `C++14` | [`leaf-and-limelight-attack-circuit.cpp`](./hackerearth/june-circuits/leaf-and-limelight-attack-circuit.cpp) | 2019-01-25 |
+| 74 | [Equal Array](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/equal-array-84cf6c5f/) | `algorithms-dynamic-programming` | `C++14` | [`equal-array-84cf6c5f.cpp`](./hackerearth/algorithms-dynamic-programming/equal-array-84cf6c5f.cpp) | 2019-01-24 |
+| 75 | [Let's Begin!](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/lets-begin/) | `algorithms-dynamic-programming` | `C++14` | [`lets-begin.cpp`](./hackerearth/algorithms-dynamic-programming/lets-begin.cpp) | 2019-01-24 |
+| 76 | [Xsquare And Chocolates Bars](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/xsquare-and-chocolates-bars-2/) | `algorithms-dynamic-programming` | `C++14` | [`xsquare-and-chocolates-bars-2.cpp`](./hackerearth/algorithms-dynamic-programming/xsquare-and-chocolates-bars-2.cpp) | 2019-01-23 |
+| 77 | [Xsquare And Coin Collection](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/xsquare-and-coin-collection-2/) | `algorithms-dynamic-programming` | `C++14` | [`xsquare-and-coin-collection-2.cpp`](./hackerearth/algorithms-dynamic-programming/xsquare-and-coin-collection-2.cpp) | 2019-01-23 |
+| 78 | [Tablets](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/tablets/) | `algorithms-dynamic-programming` | `C++14` | [`tablets.cpp`](./hackerearth/algorithms-dynamic-programming/tablets.cpp) | 2019-01-23 |
+| 79 | [Odd-Even Subarrays](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/odd-even-subarrays-72ad69db/) | `algorithms-dynamic-programming` | `C++14` | [`odd-even-subarrays-72ad69db.cpp`](./hackerearth/algorithms-dynamic-programming/odd-even-subarrays-72ad69db.cpp) | 2019-01-14 |
+| 80 | [Prateek and theories](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/prateek-and-theories-3/) | `algorithms-dynamic-programming` | `C++14` | [`prateek-and-theories-3.cpp`](./hackerearth/algorithms-dynamic-programming/prateek-and-theories-3.cpp) | 2019-01-10 |
+| 81 | [Wacky Workouts](https://www.hackerearth.com/challenges/competitive/programmers-parliament/algorithm/angry-neighbours/) | `programmers-parliament` | `C++14` | [`angry-neighbours.cpp`](./hackerearth/programmers-parliament/angry-neighbours.cpp) | 2019-01-10 |
+| 82 | [Xsquare And Balanced Strings](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/xsquare-and-balanced-strings/) | `algorithms-dynamic-programming` | `C++14` | [`xsquare-and-balanced-strings.cpp`](./hackerearth/algorithms-dynamic-programming/xsquare-and-balanced-strings.cpp) | 2018-12-16 |
+| 83 | [Xsquare And Two Arrays](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/xsquare-and-two-arrays/) | `algorithms-dynamic-programming` | `C++14` | [`xsquare-and-two-arrays.cpp`](./hackerearth/algorithms-dynamic-programming/xsquare-and-two-arrays.cpp) | 2018-12-16 |
+| 84 | [Rhezo and Prime Problems](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/rhezo-and-prime-problems/) | `algorithms-dynamic-programming` | `C++14` | [`rhezo-and-prime-problems.cpp`](./hackerearth/algorithms-dynamic-programming/rhezo-and-prime-problems.cpp) | 2018-12-16 |
+| 85 | [Intelligent Girl](https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/intelligent-girl-1/) | `algorithms-dynamic-programming` | `C++14` | [`intelligent-girl-1.cpp`](./hackerearth/algorithms-dynamic-programming/intelligent-girl-1.cpp) | 2018-12-11 |
+| 86 | [Roy and Profile Picture](https://www.hackerearth.com/practice/basic-programming/input-output/basics-of-input-output/practice-problems/algorithm/roy-and-profile-picture/) | `basic-programming-input-output` | `C` | [`roy-and-profile-picture.c`](./hackerearth/basic-programming-input-output/roy-and-profile-picture.c) | 2018-01-25 |
+
+</details>
+
+
+<details>
+<summary><strong>CodeChef Solutions (38 Synced)</strong></summary>
 
 | # | Problem | Contest | Language | Solution | Submitted |
 | :-: | :--- | :--- | :--- | :--- | :--- |
@@ -83,9 +171,11 @@ For hands-free weekly updates going forward, copy [`docs/ci/sync-cp.yml`](./docs
 | 37 | [COVIDLQ](https://www.codechef.com/APRIL20B/problems/COVIDLQ) | `APRIL20B` | `C++` | [`COVIDLQ.cpp`](./codechef/APRIL20B/COVIDLQ.cpp) | 2020-04-03 |
 | 38 | [CARSELL](https://www.codechef.com/APRIL20B/problems/CARSELL) | `APRIL20B` | `C++` | [`CARSELL.cpp`](./codechef/APRIL20B/CARSELL.cpp) | 2020-04-03 |
 
----
+</details>
 
-## LeetCode Solutions (803 Synced)
+
+<details>
+<summary><strong>LeetCode Solutions (803 Synced)</strong></summary>
 
 | # | Problem | Difficulty | Tags | Solution | Submitted |
 | :-: | :--- | :---: | :--- | :--- | :--- |
@@ -892,6 +982,9 @@ For hands-free weekly updates going forward, copy [`docs/ci/sync-cp.yml`](./docs
 | 0134 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium | `Array`, `Greedy` | [`solution`](./leetcode/0134-gas-station/solution.cpp) | 2020-04-23 |
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | `Array`, `Hash Table` | [`solution`](./leetcode/0001-two-sum/solution.cpp) | 2020-03-18 |
 | 0041 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | `Array`, `Hash Table` | [`solution`](./leetcode/0041-first-missing-positive/solution.cpp) | 2020-03-18 |
+
+</details>
+
 
 ---
 
@@ -1707,3 +1800,4 @@ For hands-free weekly updates going forward, copy [`docs/ci/sync-cp.yml`](./docs
 
 
 </details>
+

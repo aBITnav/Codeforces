@@ -14,6 +14,12 @@
       "max_problem_rating": 2200,
       "unique_solved": 915
     },
+    "hackerearth": {
+      "unique_solved": 86
+    },
+    "hackerrank": {
+      "unique_solved": 319
+    },
     "leetcode": {
       "All": 804,
       "Easy": 211,
@@ -705,6 +711,1468 @@
       "timestamp": 1619798580,
       "title": "SPTREE",
       "url": "https://www.codechef.com/LTIME95B/problems/SPTREE"
+    },
+    "hackerearth:ab-string-5f6b213a": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:ab-string-5f6b213a",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "ab-string-5f6b213a",
+      "rel_path": "hackerearth/algorithms-greedy/ab-string-5f6b213a.cpp",
+      "submission_id": "40820152",
+      "tags": [
+        "algorithms-greedy"
+      ],
+      "timestamp": 1587430858,
+      "title": "Changes in a string",
+      "track": "algorithms-greedy",
+      "url": "https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/practice-problems/algorithm/ab-string-5f6b213a/"
+    },
+    "hackerearth:accomodation-a5c006f3": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:accomodation-a5c006f3",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "accomodation-a5c006f3",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/accomodation-a5c006f3.cpp",
+      "submission_id": "23386418",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1548642597,
+      "title": "Accommodation",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/accomodation-a5c006f3/"
+    },
+    "hackerearth:angry-neighbours": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:angry-neighbours",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "angry-neighbours",
+      "rel_path": "hackerearth/programmers-parliament/angry-neighbours.cpp",
+      "submission_id": "22942853",
+      "tags": [
+        "programmers-parliament"
+      ],
+      "timestamp": 1547088080,
+      "title": "Wacky Workouts",
+      "track": "programmers-parliament",
+      "url": "https://www.hackerearth.com/challenges/competitive/programmers-parliament/algorithm/angry-neighbours/"
+    },
+    "hackerearth:arjit-and-printing-press": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:arjit-and-printing-press",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "arjit-and-printing-press",
+      "rel_path": "hackerearth/algorithms-greedy/arjit-and-printing-press.cpp",
+      "submission_id": "32770916",
+      "tags": [
+        "algorithms-greedy"
+      ],
+      "timestamp": 1571663054,
+      "title": "Arjit and Printing Press",
+      "track": "algorithms-greedy",
+      "url": "https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/practice-problems/algorithm/arjit-and-printing-press/"
+    },
+    "hackerearth:array-easy-difference-genesis-batch-1-69562230": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:array-easy-difference-genesis-batch-1-69562230",
+      "language": "C++17",
+      "platform": "HackerEarth",
+      "problem_id": "array-easy-difference-genesis-batch-1-69562230",
+      "rel_path": "hackerearth/american-express-intern-hiring-challenge-2021-batch/array-easy-difference-genesis-batch-1-69562230.cpp",
+      "submission_id": "30698156",
+      "tags": [
+        "american-express-intern-hiring-challenge-2021-batch"
+      ],
+      "timestamp": 1567964083,
+      "title": "Difference between arrays",
+      "track": "american-express-intern-hiring-challenge-2021-batch",
+      "url": "https://www.hackerearth.com/challenges/hiring/american-express-intern-hiring-challenge-2021-batch/algorithm/array-easy-difference-genesis-batch-1-69562230/"
+    },
+    "hackerearth:ashu-and-prime-factors-4": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:ashu-and-prime-factors-4",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "ashu-and-prime-factors-4",
+      "rel_path": "hackerearth/math-number-theory/ashu-and-prime-factors-4.cpp",
+      "submission_id": "51756585",
+      "tags": [
+        "math-number-theory"
+      ],
+      "timestamp": 1609276062,
+      "title": "Ashu and Prime Factors",
+      "track": "math-number-theory",
+      "url": "https://www.hackerearth.com/practice/math/number-theory/basic-number-theory-2/practice-problems/algorithm/ashu-and-prime-factors-4/"
+    },
+    "hackerearth:bitwise-pair-c50c40d8": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:bitwise-pair-c50c40d8",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "bitwise-pair-c50c40d8",
+      "rel_path": "hackerearth/algorithms-greedy/bitwise-pair-c50c40d8.cpp",
+      "submission_id": "54716430",
+      "tags": [
+        "algorithms-greedy"
+      ],
+      "timestamp": 1615004038,
+      "title": "A bitwise pair",
+      "track": "algorithms-greedy",
+      "url": "https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/practice-problems/algorithm/bitwise-pair-c50c40d8/"
+    },
+    "hackerearth:bob-and-gems-f8226fbd": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:bob-and-gems-f8226fbd",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "bob-and-gems-f8226fbd",
+      "rel_path": "hackerearth/math-number-theory/bob-and-gems-f8226fbd.cpp",
+      "submission_id": "51768488",
+      "tags": [
+        "math-number-theory"
+      ],
+      "timestamp": 1609332176,
+      "title": "Special numbers",
+      "track": "math-number-theory",
+      "url": "https://www.hackerearth.com/practice/math/number-theory/primality-tests/practice-problems/algorithm/bob-and-gems-f8226fbd/"
+    },
+    "hackerearth:build-a-graph-5f5c6b4a": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:build-a-graph-5f5c6b4a",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "build-a-graph-5f5c6b4a",
+      "rel_path": "hackerearth/algorithms-graphs/build-a-graph-5f5c6b4a.cpp",
+      "submission_id": "40650996",
+      "tags": [
+        "algorithms-graphs"
+      ],
+      "timestamp": 1587140212,
+      "title": "Build a graph",
+      "track": "algorithms-graphs",
+      "url": "https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/build-a-graph-5f5c6b4a/"
+    },
+    "hackerearth:chandu-and-his-interns": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:chandu-and-his-interns",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "chandu-and-his-interns",
+      "rel_path": "hackerearth/practice/chandu-and-his-interns.cpp",
+      "submission_id": "31625963",
+      "tags": [
+        "practice"
+      ],
+      "timestamp": 1569524115,
+      "title": "Chandu and his Interns",
+      "track": "practice",
+      "url": "https://www.hackerearth.com/problem/algorithm/chandu-and-his-interns/"
+    },
+    "hackerearth:choosing-the-judges-7": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:choosing-the-judges-7",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "choosing-the-judges-7",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/choosing-the-judges-7.cpp",
+      "submission_id": "23386793",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1548645684,
+      "title": "Choosing the Judges",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/choosing-the-judges-7/"
+    },
+    "hackerearth:city-and-campers": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:city-and-campers",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "city-and-campers",
+      "rel_path": "hackerearth/data-structures-disjoint-data-strutures/city-and-campers.cpp",
+      "submission_id": "41143734",
+      "tags": [
+        "data-structures-disjoint-data-strutures"
+      ],
+      "timestamp": 1588004313,
+      "title": "City and Campers",
+      "track": "data-structures-disjoint-data-strutures",
+      "url": "https://www.hackerearth.com/practice/data-structures/disjoint-data-strutures/basics-of-disjoint-data-structures/practice-problems/algorithm/city-and-campers/"
+    },
+    "hackerearth:city-and-flood-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:city-and-flood-1",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "city-and-flood-1",
+      "rel_path": "hackerearth/data-structures-disjoint-data-strutures/city-and-flood-1.cpp",
+      "submission_id": "41120436",
+      "tags": [
+        "data-structures-disjoint-data-strutures"
+      ],
+      "timestamp": 1587974651,
+      "title": "City and Flood",
+      "track": "data-structures-disjoint-data-strutures",
+      "url": "https://www.hackerearth.com/practice/data-structures/disjoint-data-strutures/basics-of-disjoint-data-structures/practice-problems/algorithm/city-and-flood-1/"
+    },
+    "hackerearth:count-friends": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:count-friends",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "count-friends",
+      "rel_path": "hackerearth/code-monk-disjoint-set-union-union-find/count-friends.cpp",
+      "submission_id": "40784005",
+      "tags": [
+        "code-monk-disjoint-set-union-union-find"
+      ],
+      "timestamp": 1587371911,
+      "title": "Count Friends",
+      "track": "code-monk-disjoint-set-union-union-find",
+      "url": "https://www.hackerearth.com/challenges/competitive/code-monk-disjoint-set-union-union-find/algorithm/count-friends/"
+    },
+    "hackerearth:digit-cube-1cc1e002": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:digit-cube-1cc1e002",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "digit-cube-1cc1e002",
+      "rel_path": "hackerearth/basic-programming-implementation/digit-cube-1cc1e002.cpp",
+      "submission_id": "55931763",
+      "tags": [
+        "basic-programming-implementation"
+      ],
+      "timestamp": 1617430098,
+      "title": "Digit cube",
+      "track": "basic-programming-implementation",
+      "url": "https://www.hackerearth.com/practice/basic-programming/implementation/basics-of-implementation/practice-problems/algorithm/digit-cube-1cc1e002/"
+    },
+    "hackerearth:equal-array-84cf6c5f": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:equal-array-84cf6c5f",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "equal-array-84cf6c5f",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/equal-array-84cf6c5f.cpp",
+      "submission_id": "23293627",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1548341593,
+      "title": "Equal Array",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/equal-array-84cf6c5f/"
+    },
+    "hackerearth:explosion-2-5f6ef62e": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:explosion-2-5f6ef62e",
+      "language": "C++17",
+      "platform": "HackerEarth",
+      "problem_id": "explosion-2-5f6ef62e",
+      "rel_path": "hackerearth/algorithms-graphs/explosion-2-5f6ef62e.cpp",
+      "submission_id": "56955851",
+      "tags": [
+        "algorithms-graphs"
+      ],
+      "timestamp": 1619846829,
+      "title": "Explosion",
+      "track": "algorithms-graphs",
+      "url": "https://www.hackerearth.com/practice/algorithms/graphs/depth-first-search/practice-problems/algorithm/explosion-2-5f6ef62e/"
+    },
+    "hackerearth:explosions-810e1162": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:explosions-810e1162",
+      "language": "C++17",
+      "platform": "HackerEarth",
+      "problem_id": "explosions-810e1162",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/explosions-810e1162.cpp",
+      "submission_id": "56951823",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1619845517,
+      "title": "Odd subsequences",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/2-dimensional/practice-problems/algorithm/explosions-810e1162/"
+    },
+    "hackerearth:filling-stones-078c792f": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:filling-stones-078c792f",
+      "language": "C++17",
+      "platform": "HackerEarth",
+      "problem_id": "filling-stones-078c792f",
+      "rel_path": "hackerearth/algorithms-greedy/filling-stones-078c792f.cpp",
+      "submission_id": "56951250",
+      "tags": [
+        "algorithms-greedy"
+      ],
+      "timestamp": 1619844650,
+      "title": "Filling stones",
+      "track": "algorithms-greedy",
+      "url": "https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/practice-problems/algorithm/filling-stones-078c792f/"
+    },
+    "hackerearth:find-the-numbers-75f24949": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:find-the-numbers-75f24949",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "find-the-numbers-75f24949",
+      "rel_path": "hackerearth/basic-programming-bit-manipulation/find-the-numbers-75f24949.cpp",
+      "submission_id": "51666334",
+      "tags": [
+        "basic-programming-bit-manipulation"
+      ],
+      "timestamp": 1608985395,
+      "title": "Determining numbers",
+      "track": "basic-programming-bit-manipulation",
+      "url": "https://www.hackerearth.com/practice/basic-programming/bit-manipulation/basics-of-bit-manipulation/practice-problems/algorithm/find-the-numbers-75f24949/"
+    },
+    "hackerearth:graph-representation-problem": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:graph-representation-problem",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "graph-representation-problem",
+      "rel_path": "hackerearth/algorithms-graphs/graph-representation-problem.cpp",
+      "submission_id": "28758402",
+      "tags": [
+        "algorithms-graphs"
+      ],
+      "timestamp": 1564381442,
+      "title": "Edge Existence",
+      "track": "algorithms-graphs",
+      "url": "https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/graph-representation-problem/"
+    },
+    "hackerearth:happy-segments-e290faa6": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:happy-segments-e290faa6",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "happy-segments-e290faa6",
+      "rel_path": "hackerearth/practice/happy-segments-e290faa6.cpp",
+      "submission_id": "41021606",
+      "tags": [
+        "practice"
+      ],
+      "timestamp": 1587472577,
+      "title": "Happy segments",
+      "track": "practice",
+      "url": "https://www.hackerearth.com/problem/algorithm/happy-segments-e290faa6/"
+    },
+    "hackerearth:help-ashu-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:help-ashu-1",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "help-ashu-1",
+      "rel_path": "hackerearth/data-structures-advanced-data-structures/help-ashu-1.cpp",
+      "submission_id": "51653179",
+      "tags": [
+        "data-structures-advanced-data-structures"
+      ],
+      "timestamp": 1608933435,
+      "title": "Help Ashu",
+      "track": "data-structures-advanced-data-structures",
+      "url": "https://www.hackerearth.com/practice/data-structures/advanced-data-structures/fenwick-binary-indexed-trees/practice-problems/algorithm/help-ashu-1/"
+    },
+    "hackerearth:intelligent-girl-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:intelligent-girl-1",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "intelligent-girl-1",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/intelligent-girl-1.cpp",
+      "submission_id": "22353654",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1544567830,
+      "title": "Intelligent Girl",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/intelligent-girl-1/"
+    },
+    "hackerearth:inverse-graph-4c5729e8": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:inverse-graph-4c5729e8",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "inverse-graph-4c5729e8",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/inverse-graph-4c5729e8.cpp",
+      "submission_id": "54720909",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1615010149,
+      "title": "The maximum set",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/inverse-graph-4c5729e8/"
+    },
+    "hackerearth:joseph-and-arrayaugclash": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:joseph-and-arrayaugclash",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "joseph-and-arrayaugclash",
+      "rel_path": "hackerearth/math-number-theory/joseph-and-arrayaugclash.cpp",
+      "submission_id": "33072059",
+      "tags": [
+        "math-number-theory"
+      ],
+      "timestamp": 1572269386,
+      "title": "Joseph and Array",
+      "track": "math-number-theory",
+      "url": "https://www.hackerearth.com/practice/math/number-theory/basic-number-theory-1/practice-problems/algorithm/joseph-and-arrayaugclash/"
+    },
+    "hackerearth:katrina-and-library-c2ed51f3": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:katrina-and-library-c2ed51f3",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "katrina-and-library-c2ed51f3",
+      "rel_path": "hackerearth/data-structures-stacks/katrina-and-library-c2ed51f3.cpp",
+      "submission_id": "56275062",
+      "tags": [
+        "data-structures-stacks"
+      ],
+      "timestamp": 1618028990,
+      "title": "Alice's library",
+      "track": "data-structures-stacks",
+      "url": "https://www.hackerearth.com/practice/data-structures/stacks/basics-of-stacks/practice-problems/algorithm/katrina-and-library-c2ed51f3/"
+    },
+    "hackerearth:kingdom-of-monkeys": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:kingdom-of-monkeys",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "kingdom-of-monkeys",
+      "rel_path": "hackerearth/algorithms-graphs/kingdom-of-monkeys.cpp",
+      "submission_id": "40662197",
+      "tags": [
+        "algorithms-graphs"
+      ],
+      "timestamp": 1587169077,
+      "title": "Kingdom Of Monkeys",
+      "track": "algorithms-graphs",
+      "url": "https://www.hackerearth.com/practice/algorithms/graphs/depth-first-search/practice-problems/algorithm/kingdom-of-monkeys/"
+    },
+    "hackerearth:kth-number-c4cd41c6": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:kth-number-c4cd41c6",
+      "language": "C++17",
+      "platform": "HackerEarth",
+      "problem_id": "kth-number-c4cd41c6",
+      "rel_path": "hackerearth/american-express-intern-hiring-challenge-2021-batch/kth-number-c4cd41c6.cpp",
+      "submission_id": "30698157",
+      "tags": [
+        "american-express-intern-hiring-challenge-2021-batch"
+      ],
+      "timestamp": 1567963769,
+      "title": "Number in a special set",
+      "track": "american-express-intern-hiring-challenge-2021-batch",
+      "url": "https://www.hackerearth.com/challenges/hiring/american-express-intern-hiring-challenge-2021-batch/algorithm/kth-number-c4cd41c6/"
+    },
+    "hackerearth:leaf-and-limelight-attack-circuit": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:leaf-and-limelight-attack-circuit",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "leaf-and-limelight-attack-circuit",
+      "rel_path": "hackerearth/june-circuits/leaf-and-limelight-attack-circuit.cpp",
+      "submission_id": "23318336",
+      "tags": [
+        "june-circuits"
+      ],
+      "timestamp": 1548419189,
+      "title": "Leaf and Limelight Attack",
+      "track": "june-circuits",
+      "url": "https://www.hackerearth.com/challenges/competitive/june-circuits/algorithm/leaf-and-limelight-attack-circuit/"
+    },
+    "hackerearth:lets-begin": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:lets-begin",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "lets-begin",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/lets-begin.cpp",
+      "submission_id": "23290692",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1548331754,
+      "title": "Let's Begin!",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/lets-begin/"
+    },
+    "hackerearth:lets-shift-2-36d90caa": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:lets-shift-2-36d90caa",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "lets-shift-2-36d90caa",
+      "rel_path": "hackerearth/basic-programming-bit-manipulation/lets-shift-2-36d90caa.cpp",
+      "submission_id": "40819943",
+      "tags": [
+        "basic-programming-bit-manipulation"
+      ],
+      "timestamp": 1587427658,
+      "title": "Cyclic shifts",
+      "track": "basic-programming-bit-manipulation",
+      "url": "https://www.hackerearth.com/practice/basic-programming/bit-manipulation/basics-of-bit-manipulation/practice-problems/algorithm/lets-shift-2-36d90caa/"
+    },
+    "hackerearth:little-monk-and-edge-count": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:little-monk-and-edge-count",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "little-monk-and-edge-count",
+      "rel_path": "hackerearth/codemonk-graph-theory-part-i/little-monk-and-edge-count.cpp",
+      "submission_id": "40614097",
+      "tags": [
+        "codemonk-graph-theory-part-i"
+      ],
+      "timestamp": 1587028624,
+      "title": "Little Monk and Edge Count",
+      "track": "codemonk-graph-theory-part-i",
+      "url": "https://www.hackerearth.com/challenges/competitive/codemonk-graph-theory-part-i/algorithm/little-monk-and-edge-count/"
+    },
+    "hackerearth:little-monk-and-library": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:little-monk-and-library",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "little-monk-and-library",
+      "rel_path": "hackerearth/codemonk-greedy-technique/little-monk-and-library.cpp",
+      "submission_id": "32781853",
+      "tags": [
+        "codemonk-greedy-technique"
+      ],
+      "timestamp": 1571674232,
+      "title": "Little Monk and Library",
+      "track": "codemonk-greedy-technique",
+      "url": "https://www.hackerearth.com/challenges/competitive/codemonk-greedy-technique/algorithm/little-monk-and-library/"
+    },
+    "hackerearth:little-shino-and-pairs": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:little-shino-and-pairs",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "little-shino-and-pairs",
+      "rel_path": "hackerearth/data-structures-stacks/little-shino-and-pairs.cpp",
+      "submission_id": "51827199",
+      "tags": [
+        "data-structures-stacks"
+      ],
+      "timestamp": 1609573052,
+      "title": "Little Shino and Pairs",
+      "track": "data-structures-stacks",
+      "url": "https://www.hackerearth.com/practice/data-structures/stacks/basics-of-stacks/practice-problems/algorithm/little-shino-and-pairs/"
+    },
+    "hackerearth:loop-problem-db615209": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:loop-problem-db615209",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "loop-problem-db615209",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/loop-problem-db615209.cpp",
+      "submission_id": "55925786",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1617425540,
+      "title": "The loop problem",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/loop-problem-db615209/"
+    },
+    "hackerearth:marriage-problem": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:marriage-problem",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "marriage-problem",
+      "rel_path": "hackerearth/code-monk-disjoint-set-union-union-find/marriage-problem.cpp",
+      "submission_id": "41120082",
+      "tags": [
+        "code-monk-disjoint-set-union-union-find"
+      ],
+      "timestamp": 1587399929,
+      "title": "Marriage Problem",
+      "track": "code-monk-disjoint-set-union-union-find",
+      "url": "https://www.hackerearth.com/challenges/competitive/code-monk-disjoint-set-union-union-find/algorithm/marriage-problem/"
+    },
+    "hackerearth:maximize-modulo-2-0cb15ded": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:maximize-modulo-2-0cb15ded",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "maximize-modulo-2-0cb15ded",
+      "rel_path": "hackerearth/data-structures-arrays/maximize-modulo-2-0cb15ded.cpp",
+      "submission_id": "54718708",
+      "tags": [
+        "data-structures-arrays"
+      ],
+      "timestamp": 1615006261,
+      "title": "Maximize the modulo function",
+      "track": "data-structures-arrays",
+      "url": "https://www.hackerearth.com/practice/data-structures/arrays/1-d/practice-problems/algorithm/maximize-modulo-2-0cb15ded/"
+    },
+    "hackerearth:maximum-occurrence-9": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:maximum-occurrence-9",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "maximum-occurrence-9",
+      "rel_path": "hackerearth/data-structures-hash-tables/maximum-occurrence-9.cpp",
+      "submission_id": "51510210",
+      "tags": [
+        "data-structures-hash-tables"
+      ],
+      "timestamp": 1608612851,
+      "title": "Maximum occurrence",
+      "track": "data-structures-hash-tables",
+      "url": "https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/practice-problems/algorithm/maximum-occurrence-9/"
+    },
+    "hackerearth:monk-and-graph-problem": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:monk-and-graph-problem",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "monk-and-graph-problem",
+      "rel_path": "hackerearth/codemonk-graph-theory-part-i/monk-and-graph-problem.cpp",
+      "submission_id": "40614150",
+      "tags": [
+        "codemonk-graph-theory-part-i"
+      ],
+      "timestamp": 1586992243,
+      "title": "Monk and Graph Problem",
+      "track": "codemonk-graph-theory-part-i",
+      "url": "https://www.hackerearth.com/challenges/competitive/codemonk-graph-theory-part-i/algorithm/monk-and-graph-problem/"
+    },
+    "hackerearth:monk-and-his-friends": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:monk-and-his-friends",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "monk-and-his-friends",
+      "rel_path": "hackerearth/data-structures-trees/monk-and-his-friends.cpp",
+      "submission_id": "23448145",
+      "tags": [
+        "data-structures-trees"
+      ],
+      "timestamp": 1548852805,
+      "title": "Monk and his Friends",
+      "track": "data-structures-trees",
+      "url": "https://www.hackerearth.com/practice/data-structures/trees/binary-search-tree/practice-problems/algorithm/monk-and-his-friends/"
+    },
+    "hackerearth:monk-and-the-islands": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:monk-and-the-islands",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "monk-and-the-islands",
+      "rel_path": "hackerearth/algorithms-graphs/monk-and-the-islands.cpp",
+      "submission_id": "40614168",
+      "tags": [
+        "algorithms-graphs"
+      ],
+      "timestamp": 1586957399,
+      "title": "Monk and the Islands",
+      "track": "algorithms-graphs",
+      "url": "https://www.hackerearth.com/practice/algorithms/graphs/breadth-first-search/practice-problems/algorithm/monk-and-the-islands/"
+    },
+    "hackerearth:monk-and-the-magical-candy-bags": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:monk-and-the-magical-candy-bags",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "monk-and-the-magical-candy-bags",
+      "rel_path": "hackerearth/data-structures-trees/monk-and-the-magical-candy-bags.cpp",
+      "submission_id": "23615521",
+      "tags": [
+        "data-structures-trees"
+      ],
+      "timestamp": 1549356649,
+      "title": "Monk and the Magical Candy Bags",
+      "track": "data-structures-trees",
+      "url": "https://www.hackerearth.com/practice/data-structures/trees/heapspriority-queues/practice-problems/algorithm/monk-and-the-magical-candy-bags/"
+    },
+    "hackerearth:monk-and-xor-tree": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:monk-and-xor-tree",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "monk-and-xor-tree",
+      "rel_path": "hackerearth/codemonk-graph-theory-part-i/monk-and-xor-tree.cpp",
+      "submission_id": "40632285",
+      "tags": [
+        "codemonk-graph-theory-part-i"
+      ],
+      "timestamp": 1587111377,
+      "title": "Monk and Xor Tree",
+      "track": "codemonk-graph-theory-part-i",
+      "url": "https://www.hackerearth.com/challenges/competitive/codemonk-graph-theory-part-i/algorithm/monk-and-xor-tree/"
+    },
+    "hackerearth:monk-at-the-graph-factory": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:monk-at-the-graph-factory",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "monk-at-the-graph-factory",
+      "rel_path": "hackerearth/algorithms-graphs/monk-at-the-graph-factory.cpp",
+      "submission_id": "24180637",
+      "tags": [
+        "algorithms-graphs"
+      ],
+      "timestamp": 1551410124,
+      "title": "Monk at the Graph Factory",
+      "track": "algorithms-graphs",
+      "url": "https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/monk-at-the-graph-factory/"
+    },
+    "hackerearth:monk-in-the-real-estate": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:monk-in-the-real-estate",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "monk-in-the-real-estate",
+      "rel_path": "hackerearth/algorithms-graphs/monk-in-the-real-estate.cpp",
+      "submission_id": "24180804",
+      "tags": [
+        "algorithms-graphs"
+      ],
+      "timestamp": 1551410653,
+      "title": "Monk in the real estate",
+      "track": "algorithms-graphs",
+      "url": "https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/monk-in-the-real-estate/"
+    },
+    "hackerearth:monk-learning-graph-3": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:monk-learning-graph-3",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "monk-learning-graph-3",
+      "rel_path": "hackerearth/codemonk-graph-theory-part-i/monk-learning-graph-3.cpp",
+      "submission_id": "40568539",
+      "tags": [
+        "codemonk-graph-theory-part-i"
+      ],
+      "timestamp": 1552181850,
+      "title": "Learning Graph",
+      "track": "codemonk-graph-theory-part-i",
+      "url": "https://www.hackerearth.com/challenges/competitive/codemonk-graph-theory-part-i/algorithm/monk-learning-graph-3/"
+    },
+    "hackerearth:monk-takes-a-walk": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:monk-takes-a-walk",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "monk-takes-a-walk",
+      "rel_path": "hackerearth/codemonk-searching/monk-takes-a-walk.cpp",
+      "submission_id": "23377777",
+      "tags": [
+        "codemonk-searching"
+      ],
+      "timestamp": 1548590490,
+      "title": "Monk Takes a Walk",
+      "track": "codemonk-searching",
+      "url": "https://www.hackerearth.com/challenges/competitive/codemonk-searching/algorithm/monk-takes-a-walk/"
+    },
+    "hackerearth:monks-birthday-party": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:monks-birthday-party",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "monks-birthday-party",
+      "rel_path": "hackerearth/practice/monks-birthday-party.cpp",
+      "submission_id": "23613509",
+      "tags": [
+        "practice"
+      ],
+      "timestamp": 1549353693,
+      "title": "Monk's Birthday Party",
+      "track": "practice",
+      "url": "https://www.hackerearth.com/problem/algorithm/monks-birthday-party/"
+    },
+    "hackerearth:monks-birthday-treat": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:monks-birthday-treat",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "monks-birthday-treat",
+      "rel_path": "hackerearth/algorithms-graphs/monks-birthday-treat.cpp",
+      "submission_id": "40681251",
+      "tags": [
+        "algorithms-graphs"
+      ],
+      "timestamp": 1587201466,
+      "title": "Monk's birthday treat",
+      "track": "algorithms-graphs",
+      "url": "https://www.hackerearth.com/practice/algorithms/graphs/depth-first-search/practice-problems/algorithm/monks-birthday-treat/"
+    },
+    "hackerearth:nearest-prime-a828361b": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:nearest-prime-a828361b",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "nearest-prime-a828361b",
+      "rel_path": "hackerearth/algomaniac-prelims/nearest-prime-a828361b.cpp",
+      "submission_id": "51677434",
+      "tags": [
+        "algomaniac-prelims"
+      ],
+      "timestamp": 1609014836,
+      "title": "Nearest Prime",
+      "track": "algomaniac-prelims",
+      "url": "https://www.hackerearth.com/challenges/college/algomaniac-prelims/algorithm/nearest-prime-a828361b/"
+    },
+    "hackerearth:number-of-primes": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:number-of-primes",
+      "language": "C++17",
+      "platform": "HackerEarth",
+      "problem_id": "number-of-primes",
+      "rel_path": "hackerearth/math-number-theory/number-of-primes.cpp",
+      "submission_id": "31934745",
+      "tags": [
+        "math-number-theory"
+      ],
+      "timestamp": 1570126322,
+      "title": "Number of Primes",
+      "track": "math-number-theory",
+      "url": "https://www.hackerearth.com/practice/math/number-theory/basic-number-theory-2/practice-problems/algorithm/number-of-primes/"
+    },
+    "hackerearth:number-of-rs-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:number-of-rs-1",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "number-of-rs-1",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/number-of-rs-1.cpp",
+      "submission_id": "23375971",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1548587337,
+      "title": "Number of R's",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/number-of-rs-1/"
+    },
+    "hackerearth:odd-even-subarrays-72ad69db": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:odd-even-subarrays-72ad69db",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "odd-even-subarrays-72ad69db",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/odd-even-subarrays-72ad69db.cpp",
+      "submission_id": "23018368",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1547440898,
+      "title": "Odd-Even Subarrays",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/odd-even-subarrays-72ad69db/"
+    },
+    "hackerearth:once-upon-a-time-in-time-land": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:once-upon-a-time-in-time-land",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "once-upon-a-time-in-time-land",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/once-upon-a-time-in-time-land.cpp",
+      "submission_id": "23331305",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1548470223,
+      "title": "Once upon a time in Time-Land",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/once-upon-a-time-in-time-land/"
+    },
+    "hackerearth:owl-fight": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:owl-fight",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "owl-fight",
+      "rel_path": "hackerearth/codemania-20/owl-fight.cpp",
+      "submission_id": "41135754",
+      "tags": [
+        "codemania-20"
+      ],
+      "timestamp": 1587993998,
+      "title": "Owl Fight",
+      "track": "codemania-20",
+      "url": "https://www.hackerearth.com/challenges/competitive/codemania-20/algorithm/owl-fight/"
+    },
+    "hackerearth:path-maximum-bb1a923a": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:path-maximum-bb1a923a",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "path-maximum-bb1a923a",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/path-maximum-bb1a923a.cpp",
+      "submission_id": "56278109",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1618031567,
+      "title": "A maximum path",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/2-dimensional/practice-problems/algorithm/path-maximum-bb1a923a/"
+    },
+    "hackerearth:people-carrying-6dd467ed": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:people-carrying-6dd467ed",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "people-carrying-6dd467ed",
+      "rel_path": "hackerearth/algorithms-searching/people-carrying-6dd467ed.cpp",
+      "submission_id": "41022315",
+      "tags": [
+        "algorithms-searching"
+      ],
+      "timestamp": 1587768202,
+      "title": "A plane journey",
+      "track": "algorithms-searching",
+      "url": "https://www.hackerearth.com/practice/algorithms/searching/binary-search/practice-problems/algorithm/people-carrying-6dd467ed/"
+    },
+    "hackerearth:prateek-and-theories-3": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:prateek-and-theories-3",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "prateek-and-theories-3",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/prateek-and-theories-3.cpp",
+      "submission_id": "22944465",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1547093682,
+      "title": "Prateek and theories",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/prateek-and-theories-3/"
+    },
+    "hackerearth:rest-in-peace-21-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:rest-in-peace-21-1",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "rest-in-peace-21-1",
+      "rel_path": "hackerearth/algorithms-searching/rest-in-peace-21-1.cpp",
+      "submission_id": "50971231",
+      "tags": [
+        "algorithms-searching"
+      ],
+      "timestamp": 1607351511,
+      "title": "Rest in peace - 21-1!",
+      "track": "algorithms-searching",
+      "url": "https://www.hackerearth.com/practice/algorithms/searching/linear-search/practice-problems/algorithm/rest-in-peace-21-1/"
+    },
+    "hackerearth:rhezo-and-prime-problems": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:rhezo-and-prime-problems",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "rhezo-and-prime-problems",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/rhezo-and-prime-problems.cpp",
+      "submission_id": "23446924",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1544951430,
+      "title": "Rhezo and Prime Problems",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/rhezo-and-prime-problems/"
+    },
+    "hackerearth:roy-and-profile-picture": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:roy-and-profile-picture",
+      "language": "C",
+      "platform": "HackerEarth",
+      "problem_id": "roy-and-profile-picture",
+      "rel_path": "hackerearth/basic-programming-input-output/roy-and-profile-picture.c",
+      "submission_id": "14602983",
+      "tags": [
+        "basic-programming-input-output"
+      ],
+      "timestamp": 1516890668,
+      "title": "Roy and Profile Picture",
+      "track": "basic-programming-input-output",
+      "url": "https://www.hackerearth.com/practice/basic-programming/input-output/basics-of-input-output/practice-problems/algorithm/roy-and-profile-picture/"
+    },
+    "hackerearth:search-engine-1": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:search-engine-1",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "search-engine-1",
+      "rel_path": "hackerearth/data-structures-advanced-data-structures/search-engine-1.cpp",
+      "submission_id": "43934801",
+      "tags": [
+        "data-structures-advanced-data-structures"
+      ],
+      "timestamp": 1593869025,
+      "title": "Search Engine",
+      "track": "data-structures-advanced-data-structures",
+      "url": "https://www.hackerearth.com/practice/data-structures/advanced-data-structures/trie-keyword-tree/practice-problems/algorithm/search-engine-1/"
+    },
+    "hackerearth:shortest-path-revisited-9e1091ea": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:shortest-path-revisited-9e1091ea",
+      "language": "C++17",
+      "platform": "HackerEarth",
+      "problem_id": "shortest-path-revisited-9e1091ea",
+      "rel_path": "hackerearth/algorithms-graphs/shortest-path-revisited-9e1091ea.cpp",
+      "submission_id": "63694738",
+      "tags": [
+        "algorithms-graphs"
+      ],
+      "timestamp": 1632460991,
+      "title": "Shortest Path Revisited",
+      "track": "algorithms-graphs",
+      "url": "https://www.hackerearth.com/practice/algorithms/graphs/shortest-path-algorithms/practice-problems/algorithm/shortest-path-revisited-9e1091ea/"
+    },
+    "hackerearth:so-np-c559f406": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:so-np-c559f406",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "so-np-c559f406",
+      "rel_path": "hackerearth/algorithms-graphs/so-np-c559f406.cpp",
+      "submission_id": "40647206",
+      "tags": [
+        "algorithms-graphs"
+      ],
+      "timestamp": 1587135504,
+      "title": "So NP",
+      "track": "algorithms-graphs",
+      "url": "https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/so-np-c559f406/"
+    },
+    "hackerearth:special-palindrome-11f52457": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:special-palindrome-11f52457",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "special-palindrome-11f52457",
+      "rel_path": "hackerearth/algorithms-string-algorithm/special-palindrome-11f52457.cpp",
+      "submission_id": "54719957",
+      "tags": [
+        "algorithms-string-algorithm"
+      ],
+      "timestamp": 1615008807,
+      "title": "Special palindromes",
+      "track": "algorithms-string-algorithm",
+      "url": "https://www.hackerearth.com/practice/algorithms/string-algorithm/string-searching/practice-problems/algorithm/special-palindrome-11f52457/"
+    },
+    "hackerearth:special-subsequence-2-4c6a2c2b": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:special-subsequence-2-4c6a2c2b",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "special-subsequence-2-4c6a2c2b",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/special-subsequence-2-4c6a2c2b.cpp",
+      "submission_id": "54725583",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1615013415,
+      "title": "Special sequences",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/2-dimensional/practice-problems/algorithm/special-subsequence-2-4c6a2c2b/"
+    },
+    "hackerearth:string-construction-14-dd57e7da": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:string-construction-14-dd57e7da",
+      "language": "C++17",
+      "platform": "HackerEarth",
+      "problem_id": "string-construction-14-dd57e7da",
+      "rel_path": "hackerearth/american-express-intern-hiring-challenge-2021-batch/string-construction-14-dd57e7da.cpp",
+      "submission_id": "30698154",
+      "tags": [
+        "american-express-intern-hiring-challenge-2021-batch"
+      ],
+      "timestamp": 1567963084,
+      "title": "String construction",
+      "track": "american-express-intern-hiring-challenge-2021-batch",
+      "url": "https://www.hackerearth.com/challenges/hiring/american-express-intern-hiring-challenge-2021-batch/algorithm/string-construction-14-dd57e7da/"
+    },
+    "hackerearth:string-equalizer-d4a539ba": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:string-equalizer-d4a539ba",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "string-equalizer-d4a539ba",
+      "rel_path": "hackerearth/algorithms-greedy/string-equalizer-d4a539ba.cpp",
+      "submission_id": "56274398",
+      "tags": [
+        "algorithms-greedy"
+      ],
+      "timestamp": 1618028012,
+      "title": "Equalize strings",
+      "track": "algorithms-greedy",
+      "url": "https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/practice-problems/algorithm/string-equalizer-d4a539ba/"
+    },
+    "hackerearth:sum-of-primes-7": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:sum-of-primes-7",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "sum-of-primes-7",
+      "rel_path": "hackerearth/math-number-theory/sum-of-primes-7.cpp",
+      "submission_id": "32431405",
+      "tags": [
+        "math-number-theory"
+      ],
+      "timestamp": 1571064600,
+      "title": "Sum of Primes",
+      "track": "math-number-theory",
+      "url": "https://www.hackerearth.com/practice/math/number-theory/basic-number-theory-2/practice-problems/algorithm/sum-of-primes-7/"
+    },
+    "hackerearth:t-rex-and-the-pairs-0a045ce2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:t-rex-and-the-pairs-0a045ce2",
+      "language": "C++17",
+      "platform": "HackerEarth",
+      "problem_id": "t-rex-and-the-pairs-0a045ce2",
+      "rel_path": "hackerearth/data-structures-hash-tables/t-rex-and-the-pairs-0a045ce2.cpp",
+      "submission_id": "56950183",
+      "tags": [
+        "data-structures-hash-tables"
+      ],
+      "timestamp": 1619842982,
+      "title": "Pairs of elements",
+      "track": "data-structures-hash-tables",
+      "url": "https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/practice-problems/algorithm/t-rex-and-the-pairs-0a045ce2/"
+    },
+    "hackerearth:tablets": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:tablets",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "tablets",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/tablets.cpp",
+      "submission_id": "23264760",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1548243460,
+      "title": "Tablets",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/tablets/"
+    },
+    "hackerearth:teachers-dilemma-3": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:teachers-dilemma-3",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "teachers-dilemma-3",
+      "rel_path": "hackerearth/code-monk-disjoint-set-union-union-find/teachers-dilemma-3.cpp",
+      "submission_id": "40798435",
+      "tags": [
+        "code-monk-disjoint-set-union-union-find"
+      ],
+      "timestamp": 1587389271,
+      "title": "Teacher's Dilemma",
+      "track": "code-monk-disjoint-set-union-union-find",
+      "url": "https://www.hackerearth.com/challenges/competitive/code-monk-disjoint-set-union-union-find/algorithm/teachers-dilemma-3/"
+    },
+    "hackerearth:the-confused-monk": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:the-confused-monk",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "the-confused-monk",
+      "rel_path": "hackerearth/math-number-theory/the-confused-monk.cpp",
+      "submission_id": "31629942",
+      "tags": [
+        "math-number-theory"
+      ],
+      "timestamp": 1569529168,
+      "title": "The Confused Monk",
+      "track": "math-number-theory",
+      "url": "https://www.hackerearth.com/practice/math/number-theory/basic-number-theory-1/practice-problems/algorithm/the-confused-monk/"
+    },
+    "hackerearth:the-magical-shop": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:the-magical-shop",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "the-magical-shop",
+      "rel_path": "hackerearth/practice/the-magical-shop.cpp",
+      "submission_id": "31624101",
+      "tags": [
+        "practice"
+      ],
+      "timestamp": 1569514986,
+      "title": "The Magical Shop",
+      "track": "practice",
+      "url": "https://www.hackerearth.com/problem/algorithm/the-magical-shop/"
+    },
+    "hackerearth:the-monk-and-class-marks": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:the-monk-and-class-marks",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "the-monk-and-class-marks",
+      "rel_path": "hackerearth/practice/the-monk-and-class-marks.cpp",
+      "submission_id": "23614919",
+      "tags": [
+        "practice"
+      ],
+      "timestamp": 1549355628,
+      "title": "The Monk and Class Marks",
+      "track": "practice",
+      "url": "https://www.hackerearth.com/problem/algorithm/the-monk-and-class-marks/"
+    },
+    "hackerearth:topological-sorttutorial": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:topological-sorttutorial",
+      "language": "C++17",
+      "platform": "HackerEarth",
+      "problem_id": "topological-sorttutorial",
+      "rel_path": "hackerearth/algorithms-graphs/topological-sorttutorial.cpp",
+      "submission_id": "63473048",
+      "tags": [
+        "algorithms-graphs"
+      ],
+      "timestamp": 1631979139,
+      "title": "Topological Sort",
+      "track": "algorithms-graphs",
+      "url": "https://www.hackerearth.com/practice/algorithms/graphs/topological-sort/practice-problems/algorithm/topological-sorttutorial/"
+    },
+    "hackerearth:tower-of-hanoi-17": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:tower-of-hanoi-17",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "tower-of-hanoi-17",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/tower-of-hanoi-17.cpp",
+      "submission_id": "23407040",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1548726273,
+      "title": "Tower of Hanoi",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/tower-of-hanoi-17/"
+    },
+    "hackerearth:uniformity-794d7bdc": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:uniformity-794d7bdc",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "uniformity-794d7bdc",
+      "rel_path": "hackerearth/algorithms-graphs/uniformity-794d7bdc.cpp",
+      "submission_id": "40651894",
+      "tags": [
+        "algorithms-graphs"
+      ],
+      "timestamp": 1587141764,
+      "title": "Uniformity",
+      "track": "algorithms-graphs",
+      "url": "https://www.hackerearth.com/practice/algorithms/graphs/graph-representation/practice-problems/algorithm/uniformity-794d7bdc/"
+    },
+    "hackerearth:vaishu-and-tower-arrangements": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:vaishu-and-tower-arrangements",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "vaishu-and-tower-arrangements",
+      "rel_path": "hackerearth/codemonk-dynamic-programming-part-i/vaishu-and-tower-arrangements.cpp",
+      "submission_id": "34688196",
+      "tags": [
+        "codemonk-dynamic-programming-part-i"
+      ],
+      "timestamp": 1577703786,
+      "title": "Vaishu and Tower Arrangements",
+      "track": "codemonk-dynamic-programming-part-i",
+      "url": "https://www.hackerearth.com/challenges/competitive/codemonk-dynamic-programming-part-i/algorithm/vaishu-and-tower-arrangements/"
+    },
+    "hackerearth:weighted-graph-8e6b1122": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:weighted-graph-8e6b1122",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "weighted-graph-8e6b1122",
+      "rel_path": "hackerearth/algorithms-greedy/weighted-graph-8e6b1122.cpp",
+      "submission_id": "55927263",
+      "tags": [
+        "algorithms-greedy"
+      ],
+      "timestamp": 1617427194,
+      "title": "The weighted graph",
+      "track": "algorithms-greedy",
+      "url": "https://www.hackerearth.com/practice/algorithms/greedy/basics-of-greedy-algorithms/practice-problems/algorithm/weighted-graph-8e6b1122/"
+    },
+    "hackerearth:xor-challenge-2420f189": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:xor-challenge-2420f189",
+      "language": "C++17",
+      "platform": "HackerEarth",
+      "problem_id": "xor-challenge-2420f189",
+      "rel_path": "hackerearth/basic-programming-bit-manipulation/xor-challenge-2420f189.cpp",
+      "submission_id": "56950596",
+      "tags": [
+        "basic-programming-bit-manipulation"
+      ],
+      "timestamp": 1619843790,
+      "title": "A XOR challenge",
+      "track": "basic-programming-bit-manipulation",
+      "url": "https://www.hackerearth.com/practice/basic-programming/bit-manipulation/basics-of-bit-manipulation/practice-problems/algorithm/xor-challenge-2420f189/"
+    },
+    "hackerearth:xsquare-and-balanced-strings": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:xsquare-and-balanced-strings",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "xsquare-and-balanced-strings",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/xsquare-and-balanced-strings.cpp",
+      "submission_id": "22460422",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1544998973,
+      "title": "Xsquare And Balanced Strings",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/xsquare-and-balanced-strings/"
+    },
+    "hackerearth:xsquare-and-chocolates-bars-2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:xsquare-and-chocolates-bars-2",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "xsquare-and-chocolates-bars-2",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/xsquare-and-chocolates-bars-2.cpp",
+      "submission_id": "23265956",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1548247093,
+      "title": "Xsquare And Chocolates Bars",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/xsquare-and-chocolates-bars-2/"
+    },
+    "hackerearth:xsquare-and-coin-collection-2": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:xsquare-and-coin-collection-2",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "xsquare-and-coin-collection-2",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/xsquare-and-coin-collection-2.cpp",
+      "submission_id": "23265144",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1548244817,
+      "title": "Xsquare And Coin Collection",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/xsquare-and-coin-collection-2/"
+    },
+    "hackerearth:xsquare-and-two-arrays": {
+      "committed": true,
+      "downloaded": true,
+      "key": "hackerearth:xsquare-and-two-arrays",
+      "language": "C++14",
+      "platform": "HackerEarth",
+      "problem_id": "xsquare-and-two-arrays",
+      "rel_path": "hackerearth/algorithms-dynamic-programming/xsquare-and-two-arrays.cpp",
+      "submission_id": "22460350",
+      "tags": [
+        "algorithms-dynamic-programming"
+      ],
+      "timestamp": 1544998228,
+      "title": "Xsquare And Two Arrays",
+      "track": "algorithms-dynamic-programming",
+      "url": "https://www.hackerearth.com/practice/algorithms/dynamic-programming/introduction-to-dynamic-programming-1/practice-problems/algorithm/xsquare-and-two-arrays/"
     },
     "leetcode:01-matrix": {
       "committed": true,

@@ -1,31 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" role="img" aria-label="Competitive Programming Stats for abitnav">
-  <rect x="1" y="1" width="758" height="348" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="436" viewBox="0 0 760 436" role="img" aria-label="6-Platform Competitive Programming Stats for abitnav">
+  <rect x="1" y="1" width="758" height="434" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
   <rect x="16" y="16" width="728" height="62" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-  <text x="36" y="45" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="700">Competitive Programming Archive — abitnav</text>
-  <text x="36" y="66" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">Codeforces · LeetCode · AtCoder · CodeChef  |  Synced 2026-12-14 UTC</text>
-  <rect x="602" y="28" width="124" height="38" rx="19" fill="#122d1d" stroke="#3fb950" stroke-width="1.5"/>
-  <text x="664" y="52" text-anchor="middle" fill="#3fb950" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" font-weight="700">1,941 Solved</text>
-  
-  <text x="36" y="112" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600">Codeforces</text>
-  <text x="36" y="130" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Max Rating Solved: 2200</text>
-  <rect x="270" y="100" width="360" height="16" rx="8" fill="#21262d"/>
-  <rect x="270" y="100" width="360" height="16" rx="8" fill="#58a6ff"/>
-  <text x="646" y="113" fill="#58a6ff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" font-weight="700">915</text>
-  <text x="36" y="168" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600">LeetCode</text>
-  <text x="36" y="186" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Easy 211 · Med 508 · Hard 85</text>
-  <rect x="270" y="156" width="360" height="16" rx="8" fill="#21262d"/>
-  <rect x="270" y="156" width="316" height="16" rx="8" fill="#f0883e"/>
-  <text x="646" y="169" fill="#f0883e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" font-weight="700">804</text>
-  <text x="36" y="224" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600">AtCoder</text>
-  <text x="36" y="242" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">ABC / ARC / Educational DP</text>
-  <rect x="270" y="212" width="360" height="16" rx="8" fill="#21262d"/>
-  <rect x="270" y="212" width="72" height="16" rx="8" fill="#bc8cff"/>
-  <text x="646" y="225" fill="#bc8cff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" font-weight="700">184</text>
-  <text x="36" y="280" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600">CodeChef</text>
-  <text x="36" y="298" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Long · Cook-Off · Lunchtime</text>
-  <rect x="270" y="268" width="360" height="16" rx="8" fill="#21262d"/>
-  <rect x="270" y="268" width="14" height="16" rx="8" fill="#3fb950"/>
-  <text x="646" y="281" fill="#3fb950" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" font-weight="700">38</text>
-  <line x1="36" y1="322" x2="724" y2="322" stroke="#21262d" stroke-width="1"/>
-  <text x="36" y="338" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">All historical commits backdated to original online judge submission timestamps via scripts/sync_cp.py</text>
+  <text x="36" y="44" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="700">Competitive Programming Archive — abitnav</text>
+  <text x="36" y="65" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5">Codeforces · LeetCode · HackerRank · AtCoder · HackerEarth · CodeChef  |  2026-12-14 UTC</text>
+  <rect x="592" y="28" width="136" height="38" rx="19" fill="#122d1d" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="660" y="52" text-anchor="middle" fill="#3fb950" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14.5" font-weight="700">2,346 Solved</text>
+  <text x="36" y="110" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Codeforces</text>
+  <text x="36" y="126" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Max Rating Solved: 2200</text>
+  <rect x="285" y="99" width="345" height="15" rx="7.5" fill="#21262d"/>
+  <rect x="285" y="99" width="345" height="15" rx="7.5" fill="#58a6ff"/>
+  <text x="646" y="111" fill="#58a6ff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="700">915</text>
+  <text x="36" y="160" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">LeetCode</text>
+  <text x="36" y="176" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Easy 211 · Med 508 · Hard 85</text>
+  <rect x="285" y="149" width="345" height="15" rx="7.5" fill="#21262d"/>
+  <rect x="285" y="149" width="303" height="15" rx="7.5" fill="#f0883e"/>
+  <text x="646" y="161" fill="#f0883e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="700">804</text>
+  <text x="36" y="210" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">HackerRank</text>
+  <text x="36" y="226" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">6★ Problem Solving · 5★ C++ & Stats</text>
+  <rect x="285" y="199" width="345" height="15" rx="7.5" fill="#21262d"/>
+  <rect x="285" y="199" width="120" height="15" rx="7.5" fill="#2ec866"/>
+  <text x="646" y="211" fill="#2ec866" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="700">319</text>
+  <text x="36" y="260" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">AtCoder</text>
+  <text x="36" y="276" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">ABC / ARC / Educational DP</text>
+  <rect x="285" y="249" width="345" height="15" rx="7.5" fill="#21262d"/>
+  <rect x="285" y="249" width="69" height="15" rx="7.5" fill="#bc8cff"/>
+  <text x="646" y="261" fill="#bc8cff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="700">184</text>
+  <text x="36" y="310" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">HackerEarth</text>
+  <text x="36" y="326" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Algorithms · Graphs · Circuits</text>
+  <rect x="285" y="299" width="345" height="15" rx="7.5" fill="#21262d"/>
+  <rect x="285" y="299" width="32" height="15" rx="7.5" fill="#f778ba"/>
+  <text x="646" y="311" fill="#f778ba" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="700">86</text>
+  <text x="36" y="360" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">CodeChef</text>
+  <text x="36" y="376" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Long · Cook-Off · Lunchtime</text>
+  <rect x="285" y="349" width="345" height="15" rx="7.5" fill="#21262d"/>
+  <rect x="285" y="349" width="14" height="15" rx="7.5" fill="#39c5cf"/>
+  <text x="646" y="361" fill="#39c5cf" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="700">38</text>
+  <line x1="36" y1="406" x2="724" y2="406" stroke="#21262d" stroke-width="1"/>
+  <text x="36" y="423" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Powered by aBITnav/cp-sync — all commits backdated to original online judge submission timestamps</text>
 </svg>
