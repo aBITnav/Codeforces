@@ -131,10 +131,23 @@ def fetch_codechef(handle: str, state: dict, max_pages=None, fetch_source=True, 
         if max_pages is not None and page >= max_pages:
             break
         url = f"https://www.codechef.com/recent/user?page={page}&user_handle={urllib.parse.quote(handle)}"
-        try:
-            data = json.loads(http_get(url))
-        except Exception as e:
-            print(f"  [warn] page {page} failed: {e}")
+        data = None
+        for attempt, backoff in enumerate((0, 4, 12, 25)):
+            if backoff:
+                time.sleep(backoff)
+            try:
+                data = json.loads(http_get(url))
+                break
+            except urllib.error.HTTPError as e:
+                if e.code == 429 and attempt < 3:
+                    print(f"  [CodeChef] page {page} 429 rate-limited, backing off...")
+                    continue
+                print(f"  [warn] page {page} failed: {e}")
+                break
+            except Exception as e:
+                print(f"  [warn] page {page} failed: {e}")
+                break
+        if data is None:
             break
         total_pages = int(data.get("max_page") or 1)
         tbody = data.get("content", "")
@@ -280,7 +293,30 @@ def fetch_leetcode_question_meta(slug: str, headers: dict) -> dict:
         return {"frontend_id": "0000", "title": slug, "difficulty": "Unknown", "tags": []}
 
 
-def fetch_leetcode(username: str, state: dict, limit_batches=None, delay=1.2):
+def fetch_leetcode_all_meta(headers: dict) -> dict:
+    """Fetch frontend_id, title, and difficulty for all LeetCode problems in 1 request."""
+    diff_map = {1: "Easy", 2: "Medium", 3: "Hard"}
+    try:
+        data = json.loads(http_get("https://leetcode.com/api/problems/all/", headers=headers))
+        out = {}
+        for item in data.get("stat_status_pairs", []):
+            st = item.get("stat", {})
+            slug = st.get("question__title_slug")
+            if slug:
+                out[slug] = {
+                    "frontend_id": str(st.get("frontend_question_id", "0")).zfill(4),
+                    "title": st.get("question__title") or slug,
+                    "difficulty": diff_map.get(item.get("difficulty", {}).get("level"), "Unknown"),
+                    "tags": [],
+                }
+        print(f"[LeetCode] Loaded metadata for {len(out)} problems in 1 request.")
+        return out
+    except Exception as e:
+        print(f"[LeetCode] Bulk metadata fetch failed ({e}); will fall back to slug.")
+        return {}
+
+
+def fetch_leetcode(username: str, state: dict, limit_batches=None, delay=0.55):
     session = os.environ.get("LEETCODE_SESSION", "").strip()
     csrf = os.environ.get("LEETCODE_CSRF_TOKEN", "").strip()
     try:
@@ -299,82 +335,178 @@ def fetch_leetcode(username: str, state: dict, limit_batches=None, delay=1.2):
         "Cookie": f"LEETCODE_SESSION={session}; csrftoken={csrf}",
         "x-csrftoken": csrf,
         "Referer": "https://leetcode.com/submissions/",
+        "Origin": "https://leetcode.com",
     }
 
+    # Step 1: Paginate GraphQL submissionList to collect all unique accepted submission IDs + earliest timestamps
+    list_query = """
+    query submissionList($offset: Int!, $limit: Int!) {
+      submissionList(offset: $offset, limit: $limit) {
+        hasNext
+        submissions { id title titleSlug statusDisplay lang timestamp }
+      }
+    }
+    """
     offset = 0
     batch = 0
     collected = {}
+    retries = 0
     while True:
         if limit_batches is not None and batch >= limit_batches:
             break
-        url = f"https://leetcode.com/api/submissions/?offset={offset}&limit=20"
         try:
-            data = json.loads(http_get(url, headers=headers))
+            res = http_post_json(
+                "https://leetcode.com/graphql",
+                {"query": list_query, "variables": {"offset": offset, "limit": 20}},
+                headers=headers,
+            )
+            retries = 0
         except urllib.error.HTTPError as e:
-            if e.code == 429:
-                print("  [LeetCode] Rate-limited (429); sleeping 10s...")
-                time.sleep(10)
+            if e.code in (429, 403, 502, 503) and retries < 5:
+                wait = 5 * (retries + 1)
+                print(f"  [LeetCode] HTTP {e.code} at offset {offset}; sleeping {wait}s...")
+                time.sleep(wait)
+                retries += 1
                 continue
-            print(f"  [LeetCode] HTTP {e.code} at offset {offset}: check cookies.")
+            print(f"  [LeetCode] HTTP {e.code} at offset {offset}: stopping pagination.")
             break
-        subs = data.get("submissions_dump", [])
+        except Exception as e:
+            if retries < 4:
+                time.sleep(4 * (retries + 1))
+                retries += 1
+                continue
+            print(f"  [LeetCode] Error at offset {offset}: {e}")
+            break
+
+        sl = (res.get("data") or {}).get("submissionList") or {}
+        subs = sl.get("submissions") or []
         if not subs:
             break
         for s in subs:
-            if s.get("status_display") != "Accepted":
+            if s.get("statusDisplay") != "Accepted":
                 continue
-            slug = s.get("title_slug")
+            slug = s.get("titleSlug")
             ts = int(s.get("timestamp", 0))
             key = f"leetcode:{slug}"
-            # Keep earliest accepted submission (or latest code with earliest timestamp)
-            if key not in collected or ts < collected[key]["timestamp"]:
+            if key not in collected:
                 collected[key] = {
                     "key": key,
                     "platform": "LeetCode",
                     "problem_id": slug,
                     "title": s.get("title", slug),
                     "url": f"https://leetcode.com/problems/{slug}/",
-                    "submission_id": str(s.get("id")),
+                    "submission_id": int(s["id"]),
                     "language": s.get("lang", "cpp"),
                     "timestamp": ts,
-                    "code": s.get("code", ""),
-                    "runtime": s.get("runtime", ""),
-                    "memory": s.get("memory", ""),
                 }
-        offset += 20
+            elif ts < collected[key]["timestamp"]:
+                collected[key]["timestamp"] = ts
+
+        offset += len(subs)
         batch += 1
-        if not data.get("has_next"):
+        if batch % 15 == 0:
+            print(f"  [LeetCode] Scanned {offset} submissions ({len(collected)} unique AC problems so far)...")
+        if not sl.get("hasNext"):
             break
         time.sleep(delay)
 
-    print(f"[LeetCode] Fetched {len(collected)} unique accepted problems across {batch} batches.")
-    saved = 0
-    for key, rec in sorted(collected.items(), key=lambda kv: kv[1]["timestamp"]):
-        meta = fetch_leetcode_question_meta(rec["problem_id"], headers)
-        fid = str(meta["frontend_id"]).zfill(4)
-        ext = ext_for_lang(rec["language"])
-        rel_path = os.path.join("leetcode", f"{fid}-{sanitize(rec['problem_id'])}", f"solution.{ext}")
-        full_path = os.path.join(ROOT, rel_path)
-        os.makedirs(os.path.dirname(full_path), exist_ok=True)
-        with open(full_path, "w") as out:
-            out.write(rec["code"].replace("\r\n", "\n").rstrip() + "\n")
-        rec_clean = {k: v for k, v in rec.items() if k != "code"}
-        rec_clean.update({
-            "frontend_id": fid,
-            "title": meta["title"],
-            "difficulty": meta["difficulty"],
-            "tags": meta["tags"],
-            "rel_path": rel_path,
-            "downloaded": True,
-        })
-        state["submissions"][key] = rec_clean
-        saved += 1
-        if saved % 25 == 0:
-            save_state(state)
-            print(f"  [LeetCode] Saved {saved}/{len(collected)} solutions...")
-        time.sleep(0.35)
+    print(f"[LeetCode] Found {len(collected)} unique accepted problems across {offset} total submissions.")
+
+    # Persist all discovered submission IDs right away so interrupted runs can resume cleanly
+    for key, rec in collected.items():
+        existing = state["submissions"].get(key)
+        if not existing:
+            rec_copy = dict(rec)
+            rec_copy["submission_id"] = str(rec["submission_id"])
+            rec_copy["downloaded"] = False
+            state["submissions"][key] = rec_copy
+        elif rec["timestamp"] < existing.get("timestamp", rec["timestamp"]):
+            existing["timestamp"] = rec["timestamp"]
     save_state(state)
-    print(f"[LeetCode] Saved {saved} solutions.")
+
+    # Step 2: Fetch full source code + frontendId + difficulty + topicTags in GraphQL batches of 10
+    # Paced cleanly under LeetCode's ~60 submissionDetails/min rate limit.
+    to_fetch = []
+    for key, rec in sorted(state["submissions"].items(), key=lambda kv: kv[1].get("timestamp", 0)):
+        if rec.get("platform") != "LeetCode":
+            continue
+        if rec.get("downloaded") and rec.get("rel_path") and os.path.exists(os.path.join(ROOT, rec["rel_path"])):
+            continue
+        to_fetch.append((key, rec))
+
+    print(f"[LeetCode] Downloading source code for {len(to_fetch)} remaining problems (10/batch, paced for 60/min limit)...")
+    saved = 0
+    chunk_size = 10
+    for start in range(0, len(to_fetch), chunk_size):
+        chunk = to_fetch[start: start + chunk_size]
+        parts = []
+        for idx_c, (_, rec) in enumerate(chunk):
+            sid = int(rec["submission_id"])
+            parts.append(
+                f"s{idx_c}: submissionDetails(submissionId: {sid}) "
+                "{ code timestamp lang { name } question { questionFrontendId title titleSlug difficulty topicTags { name } } }"
+            )
+        batch_query = "query { " + " ".join(parts) + " }"
+        data_map = {}
+        for attempt in range(5):
+            try:
+                res = http_post_json("https://leetcode.com/graphql", {"query": batch_query}, headers=headers, timeout=30)
+                dm = (res or {}).get("data") or {}
+                got_any = any(dm.get(f"s{i}") and dm[f"s{i}"].get("code") for i in range(len(chunk)))
+                if got_any:
+                    data_map = dm
+                    break
+                wait = 25 + attempt * 15
+                print(f"  [LeetCode] Soft rate-limit on batch {start}; sleeping {wait}s (retry {attempt+1}/5)...")
+                time.sleep(wait)
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 403, 502, 503) and attempt < 4:
+                    wait = 20 * (attempt + 1)
+                    print(f"  [LeetCode] Batch {start} HTTP {e.code}; sleeping {wait}s...")
+                    time.sleep(wait)
+                    continue
+                print(f"  [LeetCode] Batch {start} failed: {e}")
+                break
+            except Exception as e:
+                if attempt < 3:
+                    time.sleep(10 * (attempt + 1))
+                    continue
+                print(f"  [LeetCode] Batch {start} error: {e}")
+                break
+
+        for idx_c, (key, rec) in enumerate(chunk):
+            det = data_map.get(f"s{idx_c}")
+            if not det or not det.get("code"):
+                continue
+            q = det.get("question") or {}
+            fid = str(q.get("questionFrontendId") or "0").zfill(4)
+            lang_name = (det.get("lang") or {}).get("name") or rec["language"]
+            ext = ext_for_lang(lang_name)
+            rel_path = os.path.join("leetcode", f"{fid}-{sanitize(rec['problem_id'])}", f"solution.{ext}")
+            full_path = os.path.join(ROOT, rel_path)
+            os.makedirs(os.path.dirname(full_path), exist_ok=True)
+            with open(full_path, "w") as out:
+                out.write(det["code"].replace("\r\n", "\n").rstrip() + "\n")
+            rec.update({
+                "submission_id": str(rec["submission_id"]),
+                "frontend_id": fid,
+                "title": q.get("title") or rec["title"],
+                "difficulty": q.get("difficulty") or "Unknown",
+                "tags": [t["name"] for t in (q.get("topicTags") or [])],
+                "language": lang_name,
+                "rel_path": rel_path,
+                "downloaded": True,
+            })
+            state["submissions"][key] = rec
+            saved += 1
+
+        save_state(state)
+        if saved and ((start // chunk_size) + 1) % 3 == 0:
+            print(f"  [LeetCode] Progress: {saved}/{len(to_fetch)} downloaded (total on disk: {120 + saved})...")
+        time.sleep(11.0)
+
+    save_state(state)
+    print(f"[LeetCode] Finished! Saved {saved} new solutions.")
     return collected
 
 
